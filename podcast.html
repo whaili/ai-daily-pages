@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 全栈每日播客</title>
+  <style>
+    :root { --bg:#0f1117; --card:#181c26; --card2:#202636; --text:#eef1f6; --muted:#8b95a7; --accent:#4f8cff; --border:#2a3142; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"HarmonyOS Sans SC","PingFang SC",sans-serif; background:var(--bg); color:var(--text); padding:16px 14px 40px; line-height:1.55; max-width:760px; margin-inline:auto; }
+    header { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+    header h1 { font-size:20px; margin:0; }
+    a.nav { color:#79adff; text-decoration:none; font-size:13px; background:var(--card2); padding:6px 12px; border-radius:10px; border:1px solid var(--border); }
+    .ep { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:14px; margin-bottom:12px; }
+    .ep-title { font-size:15px; font-weight:600; margin-bottom:6px; }
+    .ep-meta { font-size:12px; color:var(--muted); margin-bottom:10px; }
+    .ep-actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+    .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; border-radius:9px; padding:7px 14px; font-size:13px; font-weight:500; border:none; cursor:pointer; }
+    .btn.sec { background:var(--card2); color:var(--text); border:1px solid var(--border); }
+    .notes { display:none; margin-top:12px; padding-top:10px; border-top:1px solid var(--border); font-size:13px; color:#c7d0e0; white-space:pre-wrap; word-break:break-word; }
+    .notes.open { display:block; }
+    .notes a { color:#79adff; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎧 AI 全栈每日播客</h1>
+    <a class="nav" href="./">← 返回日报归档</a>
+  </header>
+  <div id="list">正在加载节目列表...</div>
+  <script>
+    const esc = s => (s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    const linkify = s => esc(s).replace(/(https?:\/\/[^\s)）]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+    function toggle(i) { document.getElementById('n-'+i)?.classList.toggle('open'); }
+    fetch('./feed.xml?t=' + Date.now()).then(r => r.text()).then(xml => {
+      const doc = new DOMParser().parseFromString(xml, 'text/xml');
+      const items = [...doc.querySelectorAll('item')];
+      if (!items.length) { document.getElementById('list').innerHTML = '<p style="color:#8b95a7">暂无节目</p>'; return; }
+      document.getElementById('list').innerHTML = items.map((it, i) => {
+        const title = it.querySelector('title')?.textContent || '未命名';
+        const pub = it.querySelector('pubDate')?.textContent || '';
+        const desc = it.querySelector('description')?.textContent || '';
+        const enc = it.querySelector('enclosure');
+        const url = enc?.getAttribute('url') || '';
+        const mb = enc?.getAttribute('length') ? (Number(enc.getAttribute('length')) / 1048576).toFixed(1) + ' MB' : '';
+        const d = new Date(pub);
+        const dt = isNaN(d.getTime()) ? pub : d.toLocaleString('zh-CN', {hour12:false});
+        return `<div class="ep">
+          <div class="ep-title">${esc(title)}</div>
+          <div class="ep-meta">${esc(dt)}${mb ? ' · ' + mb : ''}</div>
+          <div class="ep-actions">
+            <a class="btn" href="${esc(url)}" target="_blank" rel="noopener">▶ 打开 MP3 收听</a>
+            <button class="btn sec" onclick="toggle(${i})">展开文稿链接</button>
+          </div>
+          <div class="notes" id="n-${i}">${linkify(desc)}</div>
+        </div>`;
+      }).join('');
+    }).catch(e => { document.getElementById('list').innerHTML = '<p>加载失败: ' + esc(e.message) + '</p>'; });
+  </script>
+</body>
+</html>
