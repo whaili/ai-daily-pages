@@ -1,0 +1,2175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>每日资讯播报</title>
+    <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
+    <link>https://your-podcast-homepage.com</link>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 08 Dec 2026 09:01:34 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-08 AI 全栈每日播报（Gemini TTS 兜底）</title>
+      <pubDate>Tue, 08 Dec 2026 09:01:34 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-08-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-08)
+
+**今日重点**
+- [AI circular financing, mapped: is there an AI bubble?](https://ai-circular-economy.com/) · [开源/工程] Hacker News
+- [[宝玉] When Lenny last published his industry hiring report, he asked a question about the UXR profession: “Will UXR jobs disappear?” That probably...](https://x.com/dotey/status/2130072345351987495) · [X KOL] 本机 Chrome 桥
+- [AI 冲击下 UXR 岗位的存续与未来趋势](https://www.bestblogs.dev/status/2130072345351987495?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) · [深度观点] Interconnects
+- [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/) · [AI 工程/工具] Simon Willison
+- [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) · [AI 工程/工具] Claude Code Releases
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · [开源/工程] GitHub Trending
+- [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy) · [开源/工程] Hacker News
+- [[歸藏] Huh? Jimeng actually rolled out Alibaba's HappyWan video model.](https://x.com/op7418/status/2129976238332875052) · [X KOL] 本机 Chrome 桥
+- [NVIDIA 发布 Nemotron 全栈开源 AI 生态全景图](https://www.bestblogs.dev/status/2130053599619125287?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [LLM UI Smells &amp; How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) · [AI 工程/工具] Simon Willison
+- [jesdga95/basalt](https://github.com/jesdga95/basalt) · [开源/工程] GitHub Trending
+- [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) · [开源/工程] Hacker News
+- [YC 与奇绩在 Agent 基建投资方向显著差异](https://www.bestblogs.dev/status/2130018706113896908?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+
+**其他动态**
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+- [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
+- [奇绩 43 家企业聚焦企业智能体、AI 安全与 AI 工厂](https://www.bestblogs.dev/status/2130017475324739870?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)
+- [奇绩 43 家企业覆盖卫星通信、低空与海底探测](https://www.bestblogs.dev/status/2130015894466375719?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Show HN: A map of where your savings would last a lifetime](https://wheretoretire.app)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- [AI 时代下设计模式的价值重估](https://www.bestblogs.dev/status/2130010175675179317?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [设计模式不重要（转发与引述）](https://www.bestblogs.dev/status/2130007842807746678?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 时代设计模式的过时与有害性分析](https://www.bestblogs.dev/status/2130007159190467037?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
+- [Converge (YC S23) is hiring a product engineer (NYC)](https://www.runconverge.com/careers/product-engineer)
+- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+- [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives)
+- [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap)
+- [Lank 对三大模型进行实测评测](https://www.bestblogs.dev/status/2129979040304132434?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [YC 金融科技聚焦保险自动报价与机器人放贷](https://www.bestblogs.dev/status/2129977905149268358?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [MiniMax 开源 MFlashKV：绕过 CPU 让 AI 芯片直读固态硬盘](https://www.bestblogs.dev/status/2129976513366012268?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [即梦居然上线了阿里的 HappyWan 视频模型](https://www.bestblogs.dev/status/2129976238332875052?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-08-ai-daily-podcast.mp3" type="audio/mpeg" length="2240396" />
+    </item>
+    <item>
+      <title>2026-12-07 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Mon, 07 Dec 2026 14:15:26 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-07-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-07)
+
+**今日重点**
+- [SurfSense：本地化知识库，彻底解决云端 AI 资料安全合规焦虑](https://www.bestblogs.dev/status/2129757793486000384?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/) · [AI 工程/工具] Simon Willison
+- [Happier：AI 编程 Agent 的全平台统一指挥中心](https://www.bestblogs.dev/status/2129742695107264530?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [比特币单日暴涨冲击 47，314 美元，逼空 1.74 亿美元空单被平仓](https://www.bestblogs.dev/status/2129727163893223476?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+
+**其他动态**
+- [Zohar Einy 与 poteto 争论「软件工厂」：集中共享基建 vs 个人卓越](https://www.bestblogs.dev/status/2129721255977005140?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [投资时间线预测：2019-2026](https://www.bestblogs.dev/status/2129718332488319411?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [InstaFast Plus：用 Rust 实现的原生 Instagram 桌面客户端](https://www.bestblogs.dev/status/2129712742005371373?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [呼吁声讴纽约地铁亚裔遭暴力袭击](https://www.bestblogs.dev/status/2129693328145076353?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Anthropic 算力据称超中国，盟军算力比拼加剧](https://www.bestblogs.dev/status/2129691276006367708?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [路透细节披露：NSA 正考虑广泛限制 AI 加密研究，科技股受压](https://www.bestblogs.dev/status/2129690625809502323?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [特朗普政府要求 AI 公司暂缓加密数学研究，却引发市场对比特币的担忧](https://www.bestblogs.dev/status/2129688623956295997?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [亚马逊 Athena 引入 DuckDB 引擎提速两倍](https://www.bestblogs.dev/status/2129684662394171516?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [讨论清代语言政策：汉语与满语的衰落](https://www.bestblogs.dev/status/2129680415413985422?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Anthropic 放慢语音梯度：幕后真相曝光](https://www.bestblogs.dev/status/2129675656988704936?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [纯 AI 歌曲不再分得 YouTube 订阅收入](https://www.bestblogs.dev/status/2129675188065431614?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Bill Ackman 推荐 Legora 取代 Harvey 法律 AI 服务](https://www.bestblogs.dev/status/2129674980413853869?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [探讨 Gemini“dirty looper”现象与 CoT 监控影响](https://www.bestblogs.dev/status/2129674770170139076?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [平台向 Agent 要增量，硬件靠 AI 补生态，再聊 Instinct](https://www.bestblogs.dev/podcast/1eb60630d?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Chronos-3：用自然语言控制时间序列预测](https://www.bestblogs.dev/status/2129647634298376310?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [开放 CLI 接口的 IM 探索](https://www.bestblogs.dev/status/2129626130017857946?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [视频学习启示：PMbackttfuture 的内容分析](https://www.bestblogs.dev/status/2129623832810180814?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Orca Bot 团队实际应用：多模型协同完成视频制作](https://www.bestblogs.dev/status/2129623487350521893?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [软件工程经典名言在 AI 时代的适用性](https://www.bestblogs.dev/status/2129614288151290064?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Splash 1.7.7 实测 Qwen4-35B-A3B 与 ISTA IQ3_XXS 模型推理性能对比](https://www.bestblogs.dev/status/2129609117144609154?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-07-ai-daily-podcast.mp3" type="audio/mpeg" length="15732900" />
+    </item>
+    <item>
+      <title>2026-07-01 每日资讯播报</title>
+      <pubDate>Wed, 01 Jul 2026 05:03:55 +0800</pubDate>
+      <guid isPermaLink="false">2026-07-01</guid>
+      <description>```markdown
+# 2026年07月01日 科技资讯播报
+
+## 技术板块
+
+- 安装Cursor iOS应用后，用户隐私设置被不可逆地更改为较宽松模式，原选项消失，引发隐私担忧。 [原文链接](https://news.ycombinator.com/item?id=48737226)
+- 作者将Kubernetes移植到浏览器（webernetes），通过ngrok部署，降低使用门槛，有望简化开发测试与教学场景。 [原文链接](https://ngrok.com/blog/i-ported-kubernetes-to-the-browser)
+- 文章批评现代长寿科学过度追求寿命延长而忽视健康质量，指出部分研究存在方法缺陷和利益冲突。 [原文链接](https://www.newyorker.com/magazine/2026/07/06/morbid-saul-justin-newman-book-review-eat-your-ice-cream-ezekiel-j-emanuel)
+- Claude Sonnet 5发布基准测试结果，在多项AI评测中表现领先，推理与代码能力显著提升，加剧大模型竞争格局。 [原文链接](https://artificialanalysis.ai/models/claude-sonnet-5)
+- 基于毫米波雷达实现材料分类，低成本、高精度非接触式识别，适用于工业检测与安全领域。 [原文链接](https://gauthier-lechevalier.com/radar)
+- Google DeepMind发布Nano Banana 2 Lite（Gemini Flash Lite），轻量图像模型，高效低延迟推理，降低边缘部署门槛。 [原文链接](https://deepmind.google/models/gemini-image/flash-lite/)
+- 加密货币公司已为2026年美国大选投入1.89亿美元，创行业政治献金新高，加速争取监管友好环境。 [原文链接](https://www.reuters.com/world/crypto-firms-have-spent-189-million-so-far-2026-us-election-report-says-2026-06-30/)
+- Claude Code在API请求中嵌入隐写标记以追溯调用来源，增强防滥用能力，但可能引发隐私争议。 [原文链接](https://thereallo.dev/blog/claude-code-prompt-steganography)
+- 拥有37个数据中心的县因电力紧张要求学校节约用电，暴露数据中心高能耗对公共基础设施的挤压。 [原文链接](https://www.404media.co/henrico-virginia-datacenter-energy-cost-email/)
+- Zluda 6发布，允许在非Nvidia GPU上无需修改运行CUDA应用程序，打破CUDA生态壁垒。 [原文链接](https://vosen.github.io/ZLUDA/blog/zluda-update-q1q2-2026/)
+- Knoppix是基于Debian的Linux Live CD发行版，无需安装即可启动，开创了便携式操作系统先河。 [原文链接](https://www.knopper.net/knoppix/index-en.html)
+- iPhone 18泄露新设计；Codex Micro提升代码生成效率；可验证输出技术保障AI结果可信。 [原文链接](https://tldr.tech/tech/2026-06-30)
+- AI编排模型最新进展、DeepMind离职潮、循环工程技术突破，影响行业人才流动与模型部署效率。 [原文链接](https://tldr.tech/ai/2026-06-22)
+- 乐动机器人押注物理AI，通过高质量空间数字化打造核心基础设施，撬动万亿市场空间。 [原文链接](https://www.qbitai.com/2026/06/440818.html)
+- 通过统一操作话术和编译工具解决生物实验难以复现的问题，编译通过率达98.6%。 [原文链接](https://www.qbitai.com/2026/06/440630.html)
+- 智谱唐杰就GLM-5.3版本全球征集意见，评论区一致要求强化视觉能力，推动多模态大模型落地。 [原文链接](https://www.qbitai.com/2026/06/440478.html)
+- Claude Code之父提出AI时代职场MBTI模型，将从业者分为5类，引导职业定位重塑。 [原文链接](https://www.qbitai.com/2026/06/440599.html)
+- 中国信通院发布AI Infra运维领域首个评测基准，覆盖5款主流国产芯片，填补行业标准空白。 [原文链接](https://www.qbitai.com/2026/06/440454.html)
+- 虎牙发布VAM 1.0实时多模态数字人，仅凭一张照片即可24小时直播，突破三项技术壁垒。 [原文链接](https://www.qbitai.com/2026/06/440236.html)
+- 美光被华尔街视为“下一个英伟达”，因内存需求暴涨，市值一度超越特斯拉和Meta。 [原文链接](https://www.qbitai.com/2026/06/440332.html)
+- 开源锻炼数据集exercises-dataset，提供结构化训练动作数据，可用于健身应用或AI模型训练。 [原文链接](https://github.com/hasaneyldrm/exercises-dataset)
+- DeepSeek V4正式版翻倍涨价，同时模型能力升级，或影响AI行业定价体系。 [原文链接](https://www.qbitai.com/2026/06/440162.html)
+- 明略科技开源Octo，构建智能体间标准化通信协议，推动多智能体系统生态化发展。 [原文链接](https://www.qbitai.com/2026/06/440199.html)
+- altic-dev在GitHub Trending上获关注，其赞助者页面体现开源社区支持与资金激励趋势。 [原文链接](https://github.com/sponsors/altic-dev)
+- Mebus/cupp登上GitHub Trending，通过用户信息生成针对性密码字典，用于渗透测试。 [原文链接](https://github.com/Mebus/cupp)
+- Roboflow推出Supervision开源库，提供计算机视觉模型训练、评估与部署工具，支持YOLO等。 [原文链接](https://github.com/roboflow/supervision)
+- Google发布agents-cli命令行工具，简化AI代理构建与管理，推动标准化开发。 [原文链接](https://github.com/google/agents-cli)
+- pre-commit-ci是自动化pre-commit钩子的CI工具，零配置即插即用，提升团队协作效率。 [原文链接](https://github.com/apps/pre-commit-ci)
+
+## 财经板块
+
+本期暂无财经相关资讯。
+```</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-07-01.mp3" type="audio/mpeg" length="8024013" />
+    </item>
+    <item>
+      <title>2026-06-30 每日资讯播报</title>
+      <pubDate>Tue, 30 Jun 2026 05:03:48 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-30</guid>
+      <description>```markdown
+# 每日科技播客 · 2026年06月30日
+
+**本期节目涵盖30条技术资讯，涵盖AI、开源、网络安全、卫星通信等多个领域。**
+
+---
+
+## 技术板块
+
+- .garden顶级域名被标记为不良邻居，因大量垃圾邮件和钓鱼活动导致信誉受损，引发行业对新兴TLD监管的反思。 [原文](https://discourse.ifin.net/t/garden-tlds-change-to-a-bad-neighborhood/627)
+- Ornith-1.0 发布开源自我改进模型，专为代理编码任务设计，可通过自我学习优化代码生成，降低对人工标注的依赖。 [原文](https://github.com/deepreinforce-ai/Ornith-1)
+- .self 顶级域名推出，专为自托管设计，旨在帮助用户重新掌控数字身份，推动去中心化、以人为本的域名体系。 [原文](https://hccf.onmy.cloud/2026/06/21/reclaiming-our-digital-selves-hccfs-vision-for-a-human-centered-top-level-domain/)
+- JumpServer 开源特权访问管理系统，支持SSH/RDP/VNC等多协议，提供运维审计与权限控制，显著降低内网安全风险。 [原文](https://github.com/jumpserver/jumpserver)
+- Micro-Agent 将多智能体协作集成在单一模型API内部，无需外部编排，在基准测试中超越GPT-4o等前沿模型。 [原文](https://vllm.ai/blog/2026-06-29-micro-agent-frontier-models)
+- 欧洲互联网服务提供商呼吁版权持有者应对过度封堵造成的损害负责，要求建立问责机制以平衡版权保护与网络自由。 [原文](https://torrentfreak.com/european-isps-want-rightsholders-held-accountable-for-overblocking-damage/)
+- Qwen 3.6 27B 模型被定位为本地开发的最佳选择，平衡性能与资源消耗，降低AI开发门槛，推动边缘计算应用。 [原文](https://quesma.com/blog/qwen-36-is-awesome/)
+- 美国最高法院裁定地理围栏搜查令需符合宪法第四修正案，明确用户位置数据的执法获取需基于合理事由的搜查令。 [原文](https://www.theguardian.com/us-news/2026/jun/29/supreme-court-geofence-warrants-case-decision)
+- 揭露辐射暴露数据中的误导行为，指出低剂量辐射的危害被系统性夸大，可能影响核能政策与公众认知。 [原文](https://worksinprogress.co/issue/how-to-lie-about-radiation/)
+- 开发原生图形化SSH shell，将远程终端操作融入本地桌面环境，无需额外依赖，重塑远程服务器管理体验。 [原文](https://probablymarcus.com/blocks/2026/06/28/native-graphical-shell-for-SSH.html)
+- WATaBoy 项目将Game Boy指令即时编译为WebAssembly，性能超越原生解释器，展示了WASM在模拟器领域的潜力。 [原文](https://humphri.es/blog/WATaBoy/)
+- Rocket Lab 宣布收购铱星公司，打造垂直整合的卫星通信与发射服务巨头，重塑卫星通信产业链。 [原文](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-acquire-iridium-historic-deal-creating-fully)
+- 文章揭示形式化验证中的常见误解，阐述其真正技术原理与实现细节，强调在关键系统可靠性中的价值。 [原文](https://queue.acm.org/detail.cfm?id=3819084)
+- Instagram 将用户照片整合进 Meta Glasses 广告中，利用用户生成内容进行产品推广，引发隐私和数据使用争议。 [原文](https://twitter.com/i/status/2071277885646868536)
+- CachyOS 2026年6月更新发布，新增基于BORE调度器的内核优化和激进编译标志，提升桌面响应与游戏性能。 [原文](https://cachyos.org/blog/2606-june-release/)
+- 作者成功将Principia构建并运行于Windows XP，使用旧版工具链解决API兼容性，延长老系统对现代物理模拟软件的支持。 [原文](https://voxelmanip.se/2026/06/28/building-principia-for-windows-xp/)
+- 三星、SK海力士和美光因涉嫌内存价格操纵在美国被集体诉讼，可能引发行业反垄断调查并冲击存储芯片定价机制。 [原文](https://en.sedaily.com/international/2026/06/29/samsung-sk-hynix-micron-sued-in-us-over-memory-price-fixing)
+- OpenAI发布GPT-5.6预览版，xAI推出Grok 4.5测试版，Google对Meta实施限制措施，涉及大模型能力升级与平台竞争。 [原文](https://tldr.tech/ai/2026-06-29)
+- 隐空间世界模型实现全球首个长时序双向物理因果链，获2亿美元融资，登顶具身智能榜单第一。 [原文](https://www.qbitai.com/2026/06/439891.html)
+- OceanBase发布AI数据库，一套引擎融合湖仓与多模态数据，实现AI对企业数据的深度理解，推动数据库向AI原生演进。 [原文](https://www.qbitai.com/2026/06/439876.html)
+- DeepSeek受Claude Mythos竞争压力，创始人梁文锋决定融资储备“弹药”，反映AI大模型领域军备竞赛白热化。 [原文](https://www.qbitai.com/2026/06/439863.html)
+- 智平方以200亿估值成为大湾区首个具身智能独角兽，完成50亿元融资，获国家队与头部财投重仓。 [原文](https://www.qbitai.com/2026/06/439861.html)
+- “词元盗用”成为AI商业化新风险，攻击者非法获取Token而非资金，威胁AI服务经济模式。 [原文](https://www.qbitai.com/2026/06/439746.html)
+- AI作为“老板”导致10家公司濒临破产，暴露出AI在高层决策中的致命缺陷，警示盲目依赖AI管理可能引发系统性风险。 [原文](https://www.qbitai.com/2026/06/439864.html)
+- 国产团队提出光子计算方案实现太空算力高效化，相较传统技术路径更直接，推动天基计算工程化。 [原文](https://www.qbitai.com/2026/06/439728.html)
+- 某平台推出免费AI短剧制作功能，用户无需付费即可生成修仙爽剧，降低创作门槛，推动AI短剧普及。 [原文](https://www.qbitai.com/2026/06/439750.html)
+- msitarzewski/agency-agents 轻量级多智能体协作框架，简化代理间通信与任务编排，适合自动化工作流。 [原文](https://github.com/msitarzewski/agency-agents)
+- sponsors/soxoj 项目在GitHub Trending上获得社区广泛关注。 [原文](https://github.com/sponsors/soxoj)
+- Maigret 开源用户名搜索工具，支持400多个社交网络跨平台查询，广泛应用于开源情报和网络安全。 [原文](https://github.com/soxoj/maigret)
+- Logto 开源身份认证平台登上GitHub Trending，提供OIDC/OAuth 2.0标准支持，降低开发者集成认证门槛。 [原文](https://github.com/sponsors/logto-io)
+- browser-use/video-use 通过浏览器实现视频操作与交互的GitHub趋势项目。 [原文](https://github.com/browser-use/video-use)
+- logto-io/logto 统一身份认证平台，支持多租户与灵活用户管理，提供轻量级商业替代方案。 [原文](https://github.com/logto-io/logto)
+
+---
+
+## 财经板块
+
+今日暂无财经资讯。
+
+*（注：所有资讯均来自技术类别，未经额外财经内容补充。）*
+
+---
+
+感谢收听，我们下期再见！
+```</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-30.mp3" type="audio/mpeg" length="5950605" />
+    </item>
+    <item>
+      <title>2026-06-29 每日资讯播报</title>
+      <pubDate>Mon, 29 Jun 2026 05:03:30 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-29</guid>
+      <description>```markdown
+# 科技财经双视角 - 2026年06月29日
+
+## 技术板块
+
+- 福特在AI表现未达预期后，重新雇佣资深“灰胡子”工程师。此举凸显AI在复杂汽车工程中的局限性，行业影响表明人类专家经验仍不可替代，技术路线需人机协同。 [阅读原文](https://techcrunch.com/2026/06/28/ford-rehires-gray-beard-engineers-after-ai-falls-short/)
+- 从头开始用纯C/CUDA实现了一个GPT-2规模（23M参数）的语言模型NanoEuler，无中间层直接进行训练与推理，并做了SFT微调，旨在深入理解LLM的底层构成与GPU优化，对AI研究社区开源低层级实现具有参考价值。 [阅读原文](https://github.com/JustVugg/nanoeuler)
+- 文章批评美国从过去要求最佳技术转向如今禁止技术，指出这种转变可能削弱创新和竞争力，影响全球科技领导地位。 [阅读原文](https://www.pcmag.com/opinions/the-us-used-to-demand-the-best-tech-now-we-ban-it)
+- Bash4LLM+ 是一个单文件 Bash 包装器，仅依赖 Bash、curl 和 jq，无需 Python/Node 即可实现 LLM 交互。技术亮点包括安全设计（无 /tmp、无 eval）、流式输出、会话元数据 JSON 保存，并默认支持 Groq，可扩展其他提供商。为终端用户提供极简无依赖的 LLM 调用方案。 [阅读原文](https://github.com/kamaludu/bash4llm/)
+- ISC'26 TOP500榜单更新，新超算登顶，具体技术细节和行业影响需参见原文。 [阅读原文](https://chipsandcheese.com/p/top500-at-isc26-we-have-a-new-number)
+- Librepods项目旨在将AirPods从苹果生态系统中解放出来，通过开源方案实现与非苹果设备的完整功能兼容，打破厂商锁定，推动蓝牙耳机跨平台互联互通。 [阅读原文](https://github.com/librepods-org/librepods)
+- YAGNI原则的真正成本不在于避免过度设计，而在于忽视决策延迟带来的复杂性代价。文章重新定义其适用场景，提醒开发者需平衡短期效率与长期维护成本。 [阅读原文](https://newsletter.kentbeck.com/p/the-cost-yagni-was-never-about)
+- 文章仅提供PDF链接及Hacker News评论数据，未包含正文内容，无法提取技术亮点、具体做法及行业影响。 [阅读原文](https://archive.org/details/colby1968-computer-aided-language-development-in-non-speaking-children)
+- Semgrep 在自行设计的网络安全基准测试中，评估了智谱 GLM 5.2 模型，结果显示其整体性能超越 Claude，尤其在代码安全分析任务上表现出技术亮点，对 AI 辅助安全领域的模型选型产生积极影响。 [阅读原文](https://semgrep.dev/blog/2026/we-have-mythos-at-home-glm-52-beats-claude-in-our-cyber-benchmarks/)
+- 斯坦福大学发布了1960至2026年内存价格历史数据集，呈现了存储成本随技术迭代持续下降的长期趋势。技术亮点在于覆盖长达66年的精确价格曲线，行业影响可为企业存储采购与半导体投资决策提供关键历史参考。 [阅读原文](https://dam.stanford.edu/memory-prices.html)
+- 作者在Lemote Yeeloong（龙芯笔记本）上成功运行OpenBSD，克服了MIPS架构兼容性挑战。技术亮点包括定制内核与驱动适配。该实践展示了开源操作系统对非主流硬件的支持能力，对自由软件生态与国产硬件推广具有参考意义。 [阅读原文](http://oldvcr.blogspot.com/2026/06/working-around-dragons-with-lemote.html)
+- 作者现在可以选择为书籍去除DRM限制，提供DRM-free书籍或下载公版经典。技术亮点是打破商业书籍的强制性DRM封锁，赋予作者和读者更多自由，推动行业向开放阅读模式转变。 [阅读原文](https://frequal.com/Perspectives/DrmFreeAuthors.html)
+- 一位患者使用Claude Code分析自己的MRI影像获得第二意见，展示了AI在医疗影像解读中的潜力。技术亮点是借助大语言模型辅助诊断，行业影响或推动患者自主获取医学分析，但需注意准确性与伦理风险。 [阅读原文](https://antoine.fi/mri-analysis-using-claude-code-opus)
+- Daisugi是一种日本林业技术，通过在母树上培育新枝实现持续收获笔直木材，无需重新种植。其亮点在于高效利用资源、减少砍伐，对可持续林业和生态保护有积极影响。 [阅读原文](https://www.openculture.com/2020/10/daisugi.html)
+- 本文详细拆解了航天飞机I/O处理器电路板，揭示其采用冗余容错设计与定制化接口，展现了早期航天计算系统的高可靠性架构，对理解航天电子技术演进具有重要参考价值。 [阅读原文](https://www.righto.com/2026/06/space-shuttle-io-processor-boards.html)
+- 研究人员构建了首台集成100万个p-bit的可编程概率计算机，实现了大规模概率比特阵列的精准控制与编程。该技术利用随机翻转的p-bit替代传统晶体管，在解决组合优化和布尔可满足性问题时显着提升效率，为新型非冯·诺伊曼计算架构开辟了可行路径。 [阅读原文](https://arxiv.org/abs/2606.25313)
+- Tokenmaxxing（令牌最大化）技术迎来范式更迭，新方法显著提升AI代理的token利用效率，有望降低Web3与AI交互成本，推动去中心化应用性能优化。 [阅读原文](https://12gramsofcarbon.com/p/agentics-tech-things-tokenmaxxing)
+- 密歇根州提出法案，禁止雇主强制员工下班后回复工作通讯，旨在保护员工休息权。该法案可能推动其他州类似立法，影响远程办公和即时通讯文化。 [阅读原文](https://www.cbsnews.com/detroit/news/workplace-boundaries-act-employees-after-hours/)
+- Zanagrams 是一个新上线的字谜工具，通过算法生成或解析字母重组，提供创意字谜体验，有望丰富文字游戏玩法。 [阅读原文](https://zanagrams.com/)
+- 梁文锋署名的DSpark，核心亮点在于极强的系统工程能力。该技术聚焦深度优化与整合，通过系统级工程创新提升性能，有望推动AI基础设施效率显著突破。 [阅读原文](https://www.qbitai.com/2026/06/439548.html)
+- 一个开源项目（GitHub 20k Star）允许用户通过一行命令克隆任意网站，技术亮点在于简单高效。该工具可能引发版权和安全隐患，被视为前端工程师的“噩梦”。 [阅读原文](https://www.qbitai.com/2026/06/439515.html)
+- 纽约公共图书馆将Buttolph收藏中1880-1920年的5000份菜单数字化并在线展示，通过交互式可视化技术呈现历史饮食文化，为图书馆数字化及人文研究提供了新资源。 [阅读原文](https://pudding.cool/2026/06/menu-story/)
+- yuxinlu1在抱抱脸模型TOP榜中突出重围，超越众多大厂，展现个人或小团队的模型竞争力，冲击行业由巨头主导的格局。 [阅读原文](https://www.qbitai.com/2026/06/439603.html)
+- GitHub Trending 开发者榜单汇总了活跃开发者及其热门仓库，展示前沿技术项目与社区关注焦点，反映了开发者生态中的技术趋势和协作动态。 [阅读原文](https://github.com/trending/developers)
+- Dependabot是GitHub的自动化依赖更新工具，能自动检测并创建拉取请求，及时修复安全漏洞。其技术亮点在于无需人工干预即可保持依赖最新，显著提升开发效率并降低供应链风险，成为开源项目广泛采用的标准实践。 [阅读原文](https://github.com/apps/dependabot)
+- 信息不足，无法从仅有的标题和"GitHub Trending"中提取具体做了什么、技术亮点及行业影响。请提供完整文章内容。 [阅读原文](https://github.com/Robbyant/lingbot-map)
+- DeusData/codebase-memory-mcp项目登上GitHub Trending，该工具基于MCP协议实现代码库记忆与上下文管理，可帮助开发者高效复用项目知识，提升协作效率。 [阅读原文](https://github.com/DeusData/codebase-memory-mcp)
+- CuPy是一个与NumPy兼容的GPU加速计算库，通过CUDA实现高性能数组运算，近期登上GitHub Trending，对科学计算和深度学习领域的数据处理效率提升有重要影响。 [阅读原文](https://github.com/cupy/cupy)
+- CuPy项目在GitHub Trending上获得赞助关注。它是一个与NumPy API兼容的GPU加速库，利用CUDA实现自动并行化计算。技术亮点在于无需修改现有代码即可将CPU计算迁移至GPU，极大降低编程门槛。行业影响：加速深度学习数据预处理与科学计算，推动GPU在AI和HPC领域更广泛应用。 [阅读原文](https://github.com/sponsors/cupy)
+- Copilot Pull Request Reviewer 是 GitHub 上的热门应用，利用 AI 自动审查代码变更，提高审查效率，有望改变传统开发流程。 [阅读原文](https://github.com/apps/copilot-pull-request-reviewer)
+- ByteByteGoHq 的 system-design-101 项目在 GitHub 上爆火，它以图解方式讲解系统设计核心概念，降低学习门槛，成为开发者快速掌握架构设计的实用资源，推动系统设计知识普及。 [阅读原文](https://github.com/ByteByteGoHq/system-design-101)
+- 该文章仅包含标题“apps/github-actions”和“GitHub Trending”，无具体内容，无法提取核心信息。 [阅读原文](https://github.com/apps/github-actions)
+- altic-dev/FluidVoice 是 GitHub 热门项目，具体技术细节和行业影响因文章内容缺失无法提取。 [阅读原文](https://github.com/altic-dev/FluidVoice)
+
+## 财经板块
+
+本期无财经资讯。
+```</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-29.mp3" type="audio/mpeg" length="5560845" />
+    </item>
+    <item>
+      <title>2026-06-28 每日资讯播报</title>
+      <pubDate>Sun, 28 Jun 2026 05:03:42 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-28</guid>
+      <description># 🎙️ 播客节目简介 | 2026年06月28日
+
+**节目标题**：科技前沿与财经动态 | 0628 资讯速览
+
+---
+
+## 📡 技术板块
+
+- **TownSquare：将网站变成社交空间**：轻量级存在层，让访客实时互动，静态网站秒变社区。 [链接](https://cauenapier.com/blog/townsquare_release/)
+- **IP Crawl：全球开放网络摄像头地图**：大规模爬取公网摄像头并自动定位，警示 IoT 安全风险。 [链接](https://ipcrawl.com/)
+- **Adrafinil：合盖不眠，仅当 AI Agent 工作时唤醒 Mac**：Mac 应用，用 pmset 实现合盖唤醒控制，开源且已公证。 [链接](https://github.com/kageroumado/adrafinil)
+- **农民因在数据中心会议上超时 5 秒被捕**：事件凸显会议流程极端严格，引发行业人性化讨论。 [链接](https://www.gadgetreview.com/arrest-him-the-moment-police-handcuffed-a-farmer-for-going-5-seconds-over-his-time-limit-at-data-center-meeting)
+- **Supabase 招聘 Multigres 岗位**：多数据库技术扩展 PostgreSQL，推动开源后端标准化。 [链接](https://jobs.ashbyhq.com/supabase/2e718684-4f75-4a99-8d6b-3b6bd44e4228)
+- **屏幕时间损害两岁以下儿童发育**：里程碑研究揭示早期数字暴露风险，影响育儿指导与政策。 [链接](https://www.theguardian.com/society/2026/jun/27/screen-time-damage-under-twos-development-study)
+- **匿名 GitHub 账户批量公开未披露 0-day 漏洞**：仓库 “exploitarium” 引发大规模安全风险。 [链接](https://github.com/bikini/exploitarium)
+- **16 岁少年 Fox 创办 Radish Jam 活动**：Hack Club 活动鼓励高质量项目竞争，推动社区创作氛围。 [链接](https://foxmoss.com/blog/radish/)
+- **Zuckerberg 对举报人的战争**：文章仅提供标题，无法提取摘要。 [链接](https://pluralistic.net/2026/06/27/zuckerstreisand-2/)
+- **后神话时代的网络安全：保持冷静**：文章内容未提供，无法生成摘要。 [链接](https://cephalosec.com/blog/cybersecurity-in-the-post-mythos-era-keep-calm-and-carry-on/)
+- **亚洲 AI 初创公司推出类 Mythos 模型**：在 Anthropic 出口禁令下填补高端模型市场空白。 [链接](https://techcrunch.com/2026/06/27/asian-ai-startups-launch-mythos-like-models-as-anthropics-export-ban-drags-on/)
+- **加州 7 月 1 日起禁止流媒体广告音量过大**：要求音量标准化，促使行业调整投放策略。 [链接](https://arstechnica.com/gadgets/2026/06/streaming-services-obnoxiously-loud-ads-become-illegal-on-july-1-in-california/)
+- **OpenRA：开源重制《命令与征服》**：跨平台、现代渲染、网络优化，推动经典 RTS 社区复兴。 [链接](https://www.openra.net/)
+- **实体媒体所有权的论据**：物理存储无 DRM 限制，数字平台可能随时撤销访问。 [链接](https://dervis.de/physical/)
+- **Suspicious Discontinuities (2020)**：分析软件系统中的不连续性，警示技术债务与隐藏缺陷。 [链接](https://danluu.com/discontinuities/)
+- **究竟有多少种基本粒子？**：质疑标准模型计数，探讨对统一理论的影响。 [链接](https://www.quantamagazine.org/how-many-elementary-particles-are-there-really-20260615/)
+- **DSpark：推测性解码加速 LLM 推理**：DeepSeek 提出并行生成候选 Token，降低延迟。 [链接](https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf)
+- **Fintech Engineering Handbook**：系统梳理金融科技核心技术栈与架构设计。 [链接](https://w.pitula.me/fintech-engineering-handbook/)
+- **Jalapeño chip 🌶️, Anthropic accuses Alibaba ⚖️, Gemini computer use 🖥️**：请提供具体内容以生成摘要。 [链接](https://tldr.tech/ai/2026-06-25)
+- **新型像素：可同时发射与分析光**：ETH Zurich 研发，推动更薄、更智能的交互屏幕。 [链接](https://ethz.ch/en/news-and-events/eth-news/news/2026/06/a-new-type-of-pixel.html)
+- **SpaceX Colossus 交易 🚀, GPT-5.5 Cyber 发布 🛡️, Codex 转型工作空间 🤖**：航天部署、安全模型、协作编程。 [链接](https://tldr.tech/ai/2026-06-23)
+- **GLM-5.2 🤖, DeepSeek 融资 $7.4B 💰, Android MCP 📱**：多模态提升、巨额融资、移动端模型调用。 [链接](https://tldr.tech/ai/2026-06-17)
+- **ChatGPT 市场份额下降 📉, Vercel eve 🤖, Replit 集成 Claude 🔌**：AI 编程与对话助手竞争加剧。 [链接](https://tldr.tech/ai/2026-06-18)
+- **OpenAI 收购 Ona 🤝, Anthropic 退缩 🔁, 小米 MiMo 代码 👨‍💻**：请提供正文内容以生成摘要。 [链接](https://tldr.tech/ai/2026-06-12)
+- **Meta AI 模式 📱, Factory 2.0 👨‍💻, Sakana 自主研究 AI 🐟**：智能交互、自动化生产、科研自动化。 [链接](https://tldr.tech/ai/2026-06-16)
+- **Anthropic 关闭 Fable 🏛️, GLM-5.2 🤖, OpenRouter Fusion 🧠**：产品迭代、模型提升、模型路由整合。 [链接](https://tldr.tech/ai/2026-06-15)
+- **Claude Fable 5 🚀, Gemini 3.5 实时翻译 📱, 扩展测试时计算 📈**：推理能力、跨语言交互、推理效率优化。 [链接](https://tldr.tech/ai/2026-06-10)
+- **Dario Amodei 政策 🏛️, DiffusionGemma ⚡, WhatsApp 解封机器人 🤖**：安全政策、轻量扩散模型、商业消息互动。 [链接](https://tldr.tech/ai/2026-06-11)
+- **OpenAI 政府持股 🇺🇸, Google 计算交易 🚀, Microsoft Scout 发布 🤖**：AI 治理、算力基建、自动化工具。 [链接](https://tldr.tech/ai/2026-06-08)
+- **DeepSeek 融资 💰, Meta 模型延期 ⌛, Gemma 4 12B 🤖**：融资加速、竞争节奏调整、轻量开源模型。 [链接](https://tldr.tech/ai/2026-06-04)
+- **Codex Sites 💻, Microsoft 模型 🤖, Anthropic 成本争议 💸**：自然语言到代码、性能提升、定价模式讨论。 [链接](https://tldr.tech/ai/2026-06-03)
+- **Anthropic Oceanus 泄露 🤖, ChatGPT Dreaming 💭, 递归自我改进 🚀**：模型泄露、模拟梦境学习、AI 自主进化。 [链接](https://tldr.tech/ai/2026-06-05)
+- **Copilot 超级应用泄露 🤖, Minimax M3 ➕, Nvidia N1X ⚡️**：请提供正文内容以生成摘要。 [链接](https://tldr.tech/ai/2026-06-01)
+- **苹果价格上调 📈, 美国限制 GPT-5.6 🚫, 软件工程师薪酬重定价 👨‍💻**：监管趋严、人才市场调整。 [链接](https://tldr.tech/tech/2026-06-26)
+- **Midjourney Scanner 🏥, AWS vs Nvidia ⚡, Agent Loop 架构 👨‍💻**：请提供具体内容。 [链接](https://tldr.tech/tech/2026-06-19)
+- **Anthropic Slack 同事 🤖, Meta 预测市场 📈, Loop Engineering 👨‍💻**：实时协作、集体智慧、循环优化。 [链接](https://tldr.tech/tech/2026-06-24)
+- **iPhone Air 2 📱, Anthropic 禁令内幕 ⚖️, Claude Design + Code 👨‍💻**：请提供正文内容。 [链接](https://tldr.tech/tech/2026-06-18)
+- **SpaceX 收购 Cursor 💰, 带摄像头的 AirPods 🎧, S3 注释 👨‍💻**：AI 编码工具、空间音频、数据管理。 [链接](https://tldr.tech/tech/2026-06-17)
+- **Bezos AI 工程师 🤖, SpaceX 创纪录 IPO 💰, 构建垂直 Agent 👨‍💻**：请提供正文内容。 [链接](https://tldr.tech/tech/2026-06-12)
+- **SpaceX IPO 超额认购 💰, OpenAI 价格战 📉, Stack Overflow for Agents 🤖**：商业航天、AI 降价、开发者工具。 [链接](https://tldr.tech/tech/2026-06-11)
+- **马斯克万亿身价 💰, Anthropic 移除 Fable 🚫, Meta AI 员工困境 👨‍💻**：AI 伦理与劳工问题。 [链接](https://tldr.tech/tech/2026-06-15)
+- **Claude Fable 🤖, SpaceX AI1 🛰️, Apple 容器 👨‍💻**：文章未提供内容。 [链接](https://tldr.tech/tech/2026-06-10)
+- **iMessage Agents 🤖, Anthropic 要求暂停 🛑, Open Code Review 👨‍💻**：请提供具体内容。 [链接](https://tldr.tech/tech/2026-06-05)
+- **Microsoft Scout 🤖, AI 原生角色 💼, Autoresearch Bug 修复 👨‍💻**：原生 AI 集成、自动化研究效率提升。 [链接](https://tldr.tech/tech/2026-06-03)
+- **SpaceX IPO 定价 💰, Meta AI 企业代理 🤖, Google 笔记本 LLM 👨‍💻**：商业航天融资、AI 客服、边缘大模型。 [链接](https://tldr.tech/tech/2026-06-04)
+- **苹果秘密 AI 会议 📱, Google SpaceX 合作 🤝, Intent Debt 👨‍💻**：设备端推理、星链低延迟、技术债务新维度。 [链接](https://tldr.tech/tech/2026-06-08)
+- **Siri AI 📱, Apple Core AI 🤖, Loop Engineering 👨‍💻**：文章未提供内容。 [链接](https://tldr.tech/tech/2026-06-09)
+- **Anthropic IPO 💰, Nvidia AI PC 💻, 搜索即代码生成 👨‍💻**：资本化、边缘计算、开发者效率。 [链接](https://tldr.tech/tech/2026-06-02)
+- **BrowserBC：克隆人类点击，所有 Agent 共享能力**：单次录制操作转化为通用 Agent 行为。 [链接](https://www.qbitai.com/2026/06/439393.html)
+- **杭州团队率先跑通端侧流式多模态模型**：全球首个端侧流式多模态模型，引领 CVPR 方向。 [链接](https://www.qbitai.com/2026/06/439236.html)
+- **Apple Glasses 👓, Nvidia Windows PC 💻, 技术面试被替代 👨‍💻**：AR 眼镜、AI PC、效率提升。 [链接](https://tldr.tech/tech/2026-06-01)
+- **微软年度 AI 职场报告：员工已准备好，公司尚未**：员工积极拥抱 AI，企业组织滞后。 [链接](https://www.qbitai.com/2026/06/439032.html)
+- **第一批一人公司现状如何？**：AI 工具赋能下低成本高效运营，挑战传统组织形态。 [链接](https://www.qbitai.com/2026/06/439237.html)
+- **GPT-5.6 突然发布！Fable5 痛失最强基模王座**：OpenAI 发布三款模型，性能超越对手。 [链接](https://www.qbitai.com/2026/06/438895.html)
+- **GitHub Sponsors/Explore**：发现并赞助开源项目，促进生态可持续发展。 [链接](https://github.com/sponsors/explore)
+- **微软 PowerToys 登顶 GitHub 热榜**：开源系统增强工具，提升 Windows 用户生产力。 [链接](https://github.com/microsoft/PowerToys)
+- **ppt-master：AI PPT 创作工具**：自动化排版与智能设计，降低办公软件门槛。 [链接](https://github.com/hugohe3/ppt-master)
+- **ai-berkshire**：GitHub Trending 项目，具体内容未提供。 [链接](https://github.com/xbtlin/ai-berkshire)
+- **sponsors/NanmiCoder**：仅标题，无具体内容。 [链接](https://github.com/sponsors/NanmiCoder)
+- **NanmiCoder/MediaCrawler**：开源媒体爬虫，异步 IO、智能反爬，助舆情分析。 [链接](https://github.com/NanmiCoder/MediaCrawler)
+- **Open-Generative-AI**：开放生成式 AI 实现，模块化架构推动社区协作。 [链接](https://github.com/Anil-matcha/Open-Generative-AI)
+- **dbt-core：开源数据转换工具**：SQL 定义转换，支持版本控制与文档，现代数据栈关键组件。 [链接](https://github.com/dbt-labs/dbt-core)
+- **cognee：AI Agent 记忆管理与知识图谱框架**：自动数据提取与向量存储，提升 Agent 推理与个性化能力。 [链接](https://github.com/topoteretes/cognee)
+
+---
+
+## 💹 财经板块
+
+- **Anthropic 提交 IPO 申请 📄**：启动上市，加速 AI 资本化。 [链接](https://tldr.tech/ai/2026-06-02)
+- **SpaceX 启动 IPO 定价 💰**：商业航天融资热度高涨。 [链接](https://tldr.tech/tech/2026-06-04)
+- **DeepSeek 完成 74 亿美元融资 💰**：加速 AI 研发，行业资本密集。 [链接](https://tldr.tech/ai/2026-06-17)
+- **OpenAI 探讨政府持股方案 🇺🇸**：AI 治理与政策监管新动向。 [链接](https://tldr.tech/ai/2026-06-08)
+- **苹果产品价格上调 📈**：反映成本与市场策略调整。 [链接](https://tldr.tech/tech/2026-06-26)
+- **马斯克达到万亿身价 💰**：财富里程碑，科技巨头资本效应。 [链接](https://tldr.tech/tech/2026-06-15)
+- **Anthropic IPO 💰**：AI 公司上市加速资本化。 [链接](https://tldr.tech/tech/2026-06-02)
+- **SpaceX IPO 超额认购 💰**：商业航天受资本热捧。 [链接](https://tldr.tech/tech/2026-06-11)
+- **OpenAI 价格战 📉**：降价推动 AI 服务普及，行业竞争加剧。 [链接](https://tldr.tech/tech/2026-06-11)
+- **Anthropic 成本争议 💸**：定价模式引发行业讨论。 [链接](https://tldr.tech/ai/2026-06-03)
+- **美国限制 GPT-5.6 🚫**：AI 监管趋严，影响全球研发布局。 [链接](https://tldr.tech/tech/2026-06-26)
+- **DeepSeek 新一轮融资 💰**：资金注入加速技术迭代。 [链接](https://tldr.tech/ai/2026-06-04)
+- **SpaceX 创纪录 IPO 💰**：航天领域资本里程碑。 [链接](https://tldr.tech/tech/2026-06-12)
+- **Nvidia AI PC 发布 💻**：边缘计算商业落地。 [链接](https://tldr.tech/tech/2026-06-02)
+
+---
+
+*注：部分资讯因原文内容缺失，摘要无法生成，已标注来源链接。*
+*本期节目由 AI 辅助整理，感谢收听！*</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-28.mp3" type="audio/mpeg" length="4860525" />
+    </item>
+    <item>
+      <title>2026-06-27 每日资讯播报</title>
+      <pubDate>Sat, 27 Jun 2026 05:04:58 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-27</guid>
+      <description>```markdown
+# 播客节目简介：科技速递
+
+**日期：2026年06月27日**
+
+## 技术板块
+
+- Gossamer 是一种受 Rust 启发的编程语言，实现了真正的 goroutines 并发模型和免暂停（pause-free）内存管理，旨在提升实时系统的安全性与性能。 [原文链接](https://gossamer-lang.org/)
+- Slisp 是一个面向 Linux/amd64 的简单 Lisp 编译器，实现了 Lisp 语言到机器码的编译。技术亮点在于轻量级、自包含，适合学习编译器原理。 [原文链接](https://github.com/skx/slisp)
+- 美国政府将决定 GPT-5.6 的使用权限，标志着 AI 治理从企业自律转向政府管控。 [原文链接](https://www.washingtonpost.com/technology/2026/06/26/openai-says-us-government-will-vet-users-its-latest-ai-model/)
+- 本文分析了前现代军队的经费筹措机制，涵盖税收、掠夺与后勤体系，为世界构建者提供历史依据。 [原文链接](https://acoup.blog/2026/06/26/collections-pre-modern-armies-for-worldbuilders-part-iii-paying-for-it/)
+- 该项目是一个开源的 Webradio 服务器，能将音频源实时广播给客户端，适用于网络电台或音频直播场景。 [原文链接](https://github.com/tau-org/tau-tower)
+- 数据中心建设遭遇选民抵制，因环境与能耗问题引发社区抗议，可能影响行业扩张节奏及政策监管方向。 [原文链接](https://www.newsweek.com/cost-me-the-election-data-centers-trigger-voter-backlash-12118327)
+- OpenAI 预告下一代模型 GPT‑5.6 Sol，发布系统安全卡片，但未披露具体技术细节。 [原文链接](https://openai.com/index/previewing-gpt-5-6-sol/)
+- Liva AI（YC S25）正在招聘创始运营负责人。 [原文链接](https://www.ycombinator.com/companies/liva-ai/jobs/gvtc3Ep-founding-operations-lead)
+- Show HN：Weave Router 可插入 Claude Code、Codex 等编码代理，智能路由请求至最优模型，节省40%令牌成本。 [原文链接](https://github.com/workweave/router)
+- 本文介绍诺模图（Nomogram）及其现代价值，重点展示 PyNomo 库让用户通过 Python 代码快速生成诺模图。 [原文链接](https://lefakkomies.github.io/pynomo-doc/introduction/introduction.html#what-is-a-nomogram-and-why-would-it-interest-me)
+- Jolla 发布 2026 年 10 月新款手机，具体技术亮点需查看产品页面。 [原文链接](https://commerce.jolla.com/products/jolla-phone-october-2026)
+- JTEKT 推出的锂离子电容器，兼具锂离子电池的高能量密度和超级电容器的快速充放电能力，适用于再生制动、工业储能等领域。 [原文链接](https://www.jtekt.co.jp/e/products/capacitor/capacitor_about.html)
+- 报告了编号 CVE-2026-LGTM 的安全漏洞事件，涉及技术细节和修复措施，引发社区高度关注。 [原文链接](https://nesbitt.io/2026/06/26/incident-report-cve-2026-lgtm.html)
+- Libre Barcode 项目提供自由开源的条形码字体，支持 Code 39、Code 128、EAN 等多种标准。 [原文链接](https://graphicore.github.io/librebarcode/)
+- Framework 推出 10G 以太网模块，实现高速有线网络扩展，但暴露了 USB-C 接口标准复杂性与兼容性挑战。 [原文链接](https://www.jeffgeerling.com/blog/2026/framework-10g-ethernet-module-usb-c-complexity/)
+- 利用超声技术进行脑部成像的新方法，通过优化穿透颅骨的波束形成和信号处理，实现高分辨率实时成像。 [原文链接](https://alephneuro.com/blog/ultrasound-brain)
+- 作者发起众包安全测试，吸引 2000 人尝试攻击其 AI 助手，暴露了 AI 系统面对对抗性输入的脆弱性。 [原文链接](https://www.fernandoi.cl/posts/hackmyclaw/)
+- Springer Nature 撤回了马克斯·普朗克的两篇研究论文，原因涉及对历史数据可靠性的质疑。 [原文链接](https://www.science.org/content/article/why-have-papers-one-history-s-most-famous-physicists-been-retracted)
+- 美国政府与 OpenAI 的法律争议凸显 AI 监管挑战；AI 经济持续扩张；规模定律仍是模型性能提升的核心驱动力。 [原文链接](https://tldr.tech/ai/2026-06-26)
+- 文章警告互联网进入“请出示证件”时代，各平台强制用户通过真实身份验证访问服务，将系统性削弱用户隐私。 [原文链接](https://expression.fire.org/p/the-papers-please-era-of-the-internet)
+- GPT-5.6 于周二发布；Claude 推出 Code artifacts 功能；Perplexity 引入 Brain memory。 [原文链接](https://tldr.tech/ai/2026-06-19)
+- OpenAI 发布 S-1 模型提升推理效率，Siri 集成 AI，小米推出 Ultraspeed 闪充技术。 [原文链接](https://tldr.tech/ai/2026-06-09)
+- Anthropic 发布新一代 AI 模型；Roku 被收购；推出自动化代码审查工具。 [原文链接](https://tldr.tech/tech/2026-06-16)
+- 谷歌推理领域核心专家（当年由李飞飞挖来）跳槽 Meta，彰显 AI 人才竞争加剧。 [原文链接](https://www.qbitai.com/2026/06/438848.html)
+- TRAE Work Design 实现从需求、设计到代码的全流程自动化，显著提升开发效率。 [原文链接](https://www.qbitai.com/2026/06/438750.html)
+- 深度机智两个月连获两轮数亿元融资，以全栈自主技术加速国产物理 AI 基座模型落地。 [原文链接](https://www.qbitai.com/2026/06/438887.html)
+- 它石智航联合四大机构发布 TacForeSight，让机器人实现提前 200 毫秒预判接触，破解精细操作难题。 [原文链接](https://www.qbitai.com/2026/06/438701.html)
+- 英伟达开源 MoE 新工具，仅需一行 import 即可实现微调加速 3.7 倍。 [原文链接](https://www.qbitai.com/2026/06/438703.html)
+- Simplex Chat 登上 GitHub Trending，专注于去中心化、无服务器的点对点聊天技术。 [原文链接](https://github.com/sponsors/simplex-chat)
+- commaai/openpilot 开源自动驾驶辅助系统登上 GitHub 趋势榜，降低自动驾驶门槛。 [原文链接](https://github.com/commaai/openpilot)
+- Google Labs 的代码设计文档登顶 GitHub Trending，展示了代码架构与设计规范的技术实践。 [原文链接](https://github.com/google-labs-code/design.md)
+- simplex-chat 是一个去中心化聊天应用，采用无服务器架构和端到端加密。 [原文链接](https://github.com/simplex-chat/simplex-chat)
+- ripienaar/free-for-dev 仓库登上 GitHub Trending，收集开发者可用的免费云服务与工具。 [原文链接](https://github.com/ripienaar/free-for-dev)
+- Grafana 开源数据可视化平台登上 GitHub Trending，广泛应用于 IT 基础设施监控与可观测性领域。 [原文链接](https://github.com/grafana/grafana)
+- alchaincyf/zhangxuefeng-skill 仓库展示了某项技术技能的实现，具体内容待进一步了解。 [原文链接](https://github.com/alchaincyf/zhangxuefeng-skill)
+- MinerU 是一款开源文档解析工具，支持 PDF、图片等多种格式，高效提取结构化数据。 [原文链接](https://github.com/opendatalab/MinerU)
+
+## 财经板块
+
+- 暂无最新财经资讯。
+
+```</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-27.mp3" type="audio/mpeg" length="7966893" />
+    </item>
+    <item>
+      <title>2026-06-26 每日资讯播报</title>
+      <pubDate>Fri, 26 Jun 2026 05:02:45 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-26</guid>
+      <description># 📡 今日播报：2026年6月26日
+
+**节目标题**：AI 开源新星、3D 生成革命、苹果涨价与密码泄露——今日科技与财经快报
+
+---
+
+## 🧪 技术板块
+
+- **OpenKnowledge**：开源 AI 优先的 Markdown 编辑器，支持所见即所得编辑、集成 Claude/Codex，以及团队共享与 AI Agent 协作。  
+  [原文](https://github.com/inkeep/open-knowledge)
+
+- **Besimple AI（YC P25）招聘**：音频数据方向战略项目负责人岗位开放。  
+  [原文](https://www.ycombinator.com/companies/besimple-ai/jobs/yWfhhOR-strategic-projects-lead-audio-data)
+
+- **Windows 10 获得额外一年支持**：微软悄然宣布延长安全更新至 2026 年 10 月，为未升级 Win11 用户提供过渡缓冲。  
+  [原文](https://www.neowin.net/news/windows-10-quietly-gets-one-more-year-of-support-and-updates/)
+
+- **赫库兰尼姆卷轴首次被完整阅读**：利用 AI 与 X 射线成像技术，成功解读炭化古卷，有望开启大量古典文献新研究。  
+  [原文](https://scrollprize.org/firstscroll)
+
+- **Zig 更新 bitCast 语义与 LLVM 后端改进**：明确类型转换规则、提升代码生成效率，增强系统编程安全性与性能。  
+  [原文](https://ziglang.org/devlog/2026/#2026-06-25)
+
+- **Hacker News 趋势分析工具**：索引 18 年评论，提供类似 Google Trends 的话题热度查询。  
+  [原文](https://hackernewstrends.com)
+
+- **OS9Map**：让经典 Mac OS 9 重新运行地图应用，推动复古计算与数字遗产保护。  
+  [原文](https://yllan.org/software/OS9Map/)
+
+- **LingoChunk：母语音频转闪卡与影子练习**：支持 15 种输入语言，利用词级时间戳与 AI 解释，高效定制语言学习流程。  
+  [原文](https://lingochunk.com/try)
+
+- **LastPass 再次发生数据泄露**：密码管理器安全漏洞持续侵蚀用户信任，行业安全性再受挑战。  
+  [原文](https://9to5mac.com/2026/06/23/lastpass-notifies-users-of-yet-another-data-breach/)
+
+- **Half-Life 2 在浏览器中运行**：通过 WebAssembly 实现复杂 3D 游戏流畅运行，展现 Web 平台潜力。  
+  [原文](https://hl2.slqnt.dev/)
+
+- **Cloudflare 推出“OAuth for all”**：通用身份验证服务，简化 API 授权，降低零信任架构实施门槛。  
+  [原文](https://blog.cloudflare.com/oauth-for-all/)
+
+- **OpenAI 自研 AI 芯片 + 特斯拉虚拟电厂 + 编程 Token 成本**：TLDR 综合盘点。  
+  [原文](https://tldr.tech/tech/2026-06-25)
+
+- **WAIC UP! 聚焦场景与伦理**：7月17-20日举办，不聊参数，关注 AI 应用落地与产业实效。  
+  [原文](https://www.qbitai.com/2026/06/438364.html)
+
+- **三体联名 AI 全感穿戴设备**：光帆科技与三体宇宙联合发布，沉浸式科幻体验推动文化消费跨界。  
+  [原文](https://www.qbitai.com/2026/06/438658.html)
+
+- **科大讯飞 Claw 平台**：一句话完成需求到方案全流程，自然语言驱动企业服务效率。  
+  [原文](https://www.qbitai.com/2026/06/438638.html)
+
+- **4 秒生成百万面 3D 模型**：突破千万面精度与 12K 高清贴图，推动实时高清 3D 内容创作革命。  
+  [原文](https://www.qbitai.com/2026/06/438468.html)
+
+- **Nature研究：与AI聊天机器人建立情感关系影响心理**：高度拟人化交互引发对人机边界与认知风险的思考。  
+  [原文](https://www.qbitai.com/2026/06/438365.html)
+
+- **GitHub Trending 项目一览**：
+  - **TREK** — 未提供详细描述的项目。  
+    [原文](https://github.com/mauriceboe/TREK)
+  - **open-seo** — 开源 SEO 方案，自动化元数据与结构化数据优化。  
+    [原文](https://github.com/every-app/open-seo)
+  - **agent-toolkit-for-aws** — AWS 官方 AI Agent 工具集。  
+    [原文](https://github.com/aws/agent-toolkit-for-aws)
+  - **copilot-swe-agent** — 基于 Copilot 的软件工程智能体。  
+    [原文](https://github.com/apps/copilot-swe-agent)
+  - **page-agent** — 阿里巴巴开源页面智能代理，支持网页自动化交互。  
+    [原文](https://github.com/alibaba/page-agent)
+  - **allcontributors** — 自动识别并列出项目所有贡献者的 GitHub App。  
+    [原文](https://github.com/apps/allcontributors)
+  - **CasaOS** — 轻量级家庭云操作系统，推动个人私有云与智能家居开源生态。  
+    [原文](https://github.com/IceWhaleTech/CasaOS)
+
+---
+
+## 💰 财经板块
+
+- **苹果上调 MacBook 与 iPad 售价**：成本压力或市场策略调整，直接冲击消费者购买成本与竞品定价。  
+  [原文](https://www.reuters.com/world/asia-pacific/apple-raises-prices-macbooks-ipads-memory-costs-skyrocket-2026-06-25/)
+
+- **马斯克预测 GLM 明年 Q1 追平 Fable，智谱唐杰回应更快**：国产大模型能力快速提升，竞争格局加速。  
+  [原文](https://www.qbitai.com/2026/06/438351.html)
+
+- **中国 AI 应用首现 3 亿美元 ARR 独角兽**：不依赖单款爆款，腾讯、顺为、红杉持续加码。  
+  [原文](https://www.qbitai.com/2026/06/438336.html)
+
+- **豆包专业版开启付费模式**：AI 助手从免费竞争转向商业化变现，用户充值情绪复杂。  
+  [原文](https://www.qbitai.com/2026/06/438204.html)
+
+- **Momenta 率先冲刺 IPO**：世界模型驱动自动驾驶，AI 司机业务 3 年增长 42 倍，加速行业商业化。  
+  [原文](https://www.qbitai.com/2026/06/438179.html)
+
+---
+
+&gt; 📌 更多深度解读，欢迎收听本期完整播客节目。</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-26.mp3" type="audio/mpeg" length="4113453" />
+    </item>
+    <item>
+      <title>2026-06-25 每日资讯播报</title>
+      <pubDate>Thu, 25 Jun 2026 05:03:43 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-25</guid>
+      <description># 播客节目简介 – 2026年06月25日
+
+**节目标题：** 开源生态变迁 &amp; AI芯片新战局  
+**今日日期：** 2026年06月25日
+
+---
+
+## 🧪 技术板块
+
+- 批评 crates.io 对 GitHub 的过度依赖，主张去中心化改进以降低单点故障风险 [原文](https://infosec.exchange/@mttaggart/116806641273303255)
+- Thomann 对 Fender 提起法律诉讼，涉及乐器行业分销/定价争议，或重塑音乐器材市场竞争格局 [原文](https://www.thomann.de/blog/en/inside/thomann-takes-legal-action-against-fender/)
+- 重写 PostHog 的 SQL 解析器，实现 70 倍性能提升，几乎无需改动原有代码，显著提升数据分析效率 [原文](https://posthog.com/blog/sql-parser)
+- 维基百科员工计划寻求工会认可，旨在保障编辑与工作人员权益，或影响开源协作平台的治理标准 [原文](https://www.cwu.org/press_release/wikipedia-workers-to-seek-union-recognition/)
+- OpenAI 发布首款定制推理芯片“Jalapeño”，由博通代工，旨在降低对英伟达 GPU 的依赖，推动 AI 芯片供应链转型 [原文](https://techcrunch.com/2026/06/24/openai-unveils-its-first-custom-chip-built-by-broadcom/)
+- 通过 Docker Compose 实现零停机部署，无需 Kubernetes，为中小团队提供轻量级持续部署替代方案 [原文](https://statusdude.com/blog/zero-downtime-docker-compose)
+- Google 在 Gemini 3.5 Flash 中引入计算机使用能力，支持 AI 直接操作屏幕、点击、输入，推动 AI Agent 从对话走向具身交互 [原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash/)
+- AI 实验室（如 OpenAI、DeepMind）正招聘哲学家，将伦理与意识哲学融入 AI 系统设计，解决价值对齐与伦理风险 [原文](https://www.economist.com/science-and-technology/2026/06/24/why-big-ai-labs-are-hiring-so-many-philosophers)
+- 安全研究人员发现并利用强生 Web 应用多个漏洞（SQL 注入、XSS），可导致患者医疗数据泄露，警示医疗行业加强安全审计 [原文](https://eaton-works.com/2026/06/24/jnj-webapp-hacks/)
+- 作者通过实验让一个桶“学会”Git，实现对象存储与版本控制结合，对 IoT 和边缘计算交互设计有启发意义 [原文](https://www.tigrisdata.com/blog/objgit/)
+- RubyLLM 推出统一 Ruby 框架，支持所有主流 AI 提供商，降低 Ruby 生态接入 AI 的门槛 [原文](https://rubyllm.com/)
+- John Carmack 回顾早期开发失误的推特与 Hacker News 讨论（415 分，207 评） [原文](https://twitter.com/ID_AA_Carmack/status/2069799283369345247)
+- Nub 发布面向 Node.js 的一体化工具包（类似 Bun），集成运行时、打包、测试等功能 [原文](https://github.com/nubjs/nub)
+- 在 Astral OS（业余操作系统）上成功通过 Wine 运行 Windows 游戏，展示轻量级系统兼容 Windows 应用的潜力 [原文](https://astral-os.org/posts/2026/04/03/wine-on-astral.html)
+- 高通宣布收购 AI 基础设施初创公司 Modular，整合 Mojo 语言与 MAX 引擎，强化端侧 AI 计算能力 [原文](https://www.reuters.com/business/qualcomm-buy-ai-startup-modular-2026-06-24/)
+- LookAway 发布 macOS 原生休息提醒应用，具备上下文感知能力，能智能识别会议、视频等场景自动暂停，资源占用极低 [原文](https://lookaway.com)
+- 文章指出 PR 垃圾邮件泛滥模式与 2000 年代初的垃圾邮件相似，提出类似反垃圾邮件的过滤思路 [原文](https://www.greptile.com/blog/prs-on-openclaw)
+- CRAN 因 R 包提交量激增面临审核瓶颈，社区讨论通过自动化与流程优化缓解维护压力 [原文](https://rworks.dev/posts/too-many-R-packages/)
+- 百度智能云发布千帆 Token Plan 企业版，率先适配智谱 GLM-5.2 模型，提供灵活 token 计费方案 [原文](https://www.qbitai.com/2026/06/438174.html)
+- 探讨在技术开发中“偷师”他人代码与思想的技巧，强调高效借鉴而非抄袭 [原文](https://ben-mini.com/2026/stealing-is-a-skill)
+- Claude 推出标签功能，Seedance 2.5 升级视频生成，Mistral OCR 4 提升文档识别准确率 [原文](https://tldr.tech/ai/2026-06-24)
+- 175 个早期 AI 项目亮相 WAIC2026，意在发掘下一个行业巨头 [原文](https://www.qbitai.com/2026/06/438157.html)
+- HIL-ResRL 提出即插即用方法，1 小时真机强化学习微调使 VLA 模型成功率突破 95% [原文](https://www.qbitai.com/2026/06/438166.html)
+- 阿里 QoderWork 推出“峰谷 Token”计费模式，夜间使用 Qwen3.7 低至 2 折，降低中小企业 AI 使用门槛 [原文](https://www.qbitai.com/2026/06/437834.html)
+- 华为天才少年一作，港大 MaRS Lab 获 IEEE TRO 傅京孙纪念最佳论文奖，相关开源项目 4.2k Star [原文](https://www.qbitai.com/2026/06/437833.html)
+- 物理 AI 在公路货运率先跑通商业化闭环，申通安能实际付费应用 [原文](https://www.qbitai.com/2026/06/437853.html)
+- 周鸿祎在 ISC 大会宣布打造中国版 Mythos，联合信创巨头发起“磐石之盾”安全协作计划 [原文](https://www.qbitai.com/2026/06/437838.html)
+- 2026 世界人工智能大会发布 SAIL 奖 TOP30 及青年优秀论文奖 TOP20 [原文](https://www.qbitai.com/2026/06/437698.html)
+- Claude Code 大升级，A 社约 65% 产品代码由 Claude Tag 参与完成，卡帕西称其为 LLM 第三次变革 [原文](https://www.qbitai.com/2026/06/437734.html)
+- 高通从智能座舱转向物理 AI，不追求最强算力，实现无处不在的智能 [原文](https://www.qbitai.com/2026/06/432494.html)
+- InterviewStreet 推出 Hiring Agent，通过自动化编程挑战评估候选人，简化技术招聘 [原文](https://github.com/interviewstreet/hiring-agent)
+- Google Gemini Code Assist 凭借 Gemini 模型提供智能代码补全、调试等功能，与 Copilot 竞争 [原文](https://github.com/apps/gemini-code-assist)
+- headunit-revived 开源项目旨在复活车载信息娱乐系统，支持运行 Android Auto [原文](https://github.com/andreknieriem/headunit-revived)
+- Flutter 框架跨平台 UI 开发技术持续受关注，加速多端统一开发模式普及 [原文](https://github.com/flutter/flutter)
+- Flowseal/zapret-discord-youtube 通过深度包检测绕过技术帮助访问被封服务 [原文](https://github.com/Flowseal/zapret-discord-youtube)
+- Stability AI 推出 Orca 开源文本生成图像模型，采用改进扩散架构提升速度与质量 [原文](https://github.com/stablyai/orca)
+- NousResearch/hermes-agent 项目登上 GitHub Trending（具体技术细节未披露） [原文](https://github.com/NousResearch/hermes-agent)
+- kunchenguid/no-mistakes 项目登上 GitHub Trending（可能为代码纠错工具） [原文](https://github.com/kunchenguid/no-mistakes)
+- calesthio 项目出现在 GitHub Trending 中（具体内容未说明） [原文](https://github.com/sponsors/calesthio)
+
+## 💰 财经板块
+
+&gt; 今日暂无财经类资讯。</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-25.mp3" type="audio/mpeg" length="8506029" />
+    </item>
+    <item>
+      <title>2026-06-24 每日资讯播报</title>
+      <pubDate>Wed, 24 Jun 2026 05:03:36 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-24</guid>
+      <description># 🎙️ 每日科技财经播报 | 2026年06月24日
+
+---
+
+## 💻 技术板块
+
+- 斯坦福研究显示，AI招聘工具存在系统性种族偏见：黑人求职者被拒率达26%，亚裔为15%。技术未能消除歧视，反而放大不公平，引发对HR科技伦理的行业反思与监管呼吁。 [原文](https://hai.stanford.edu/news/ai-hiring-tools-can-yield-racial-bias-and-systemic-rejection)
+- Swift Package Index正式加入苹果，成为官方支持的包索引服务。此举将整合Swift包管理生态，提升开发者的包发现与集成体验，强化苹果在Swift生态中的主导地位。 [原文](https://swiftpackageindex.com/blog/swift-package-index-joins-apple)
+- 自1963年起，一人持续手绘虚构世界地图，展现数十年如一日的手工制图毅力与想象力，虽无直接技术突破，但凸显了个人长期创作对地图艺术与社区文化的影响。 [原文](http://www.jerrysmap.com/the-map)
+- FUTO Swipe 发布了新的滑行输入模型，通过改进手势识别算法提升打字准确性与速度，旨在为移动端输入法市场提供开源替代方案。 [原文](https://swipe.futo.tech/)
+- 一个网站展示了1970年代圣地亚哥的摄影日志，通过数字化处理保存历史影像。技术亮点是高精度扫描与地理信息标注，方便对比城市变迁。该数据集对历史研究、城市规划及公众档案数字化有参考价值。 [原文](https://www.beautifulpublicdata.com/san-diego-photologs-from-the-1970s/)
+- F3（Future File Format）是一个开源项目，旨在定义下一代文件格式标准，提升数据兼容性与未来可扩展性。目前尚未公布具体技术亮点，但其在Hacker News引发广泛讨论（518分、121条评论），显示出行业对新一代文件格式规范的关注。 [原文](https://github.com/future-file-format/f3)
+- 一个交互式地图，展示了AI建设中的经济和物理约束，包含393个节点和562条边，涵盖宏观驱动因素、工业瓶颈及市场表现。免费使用，无需注册。有助于理解AI发展中的资源限制与产业影响。 [原文](https://atomprophet.io/tools/cascade/)
+- 提出Lift4D方法，从单张视图实现野外4D重建（动态3D）。技术亮点在于协调单视图3D估计与时间一致性，无需多视角输入。该工作有望降低动态3D内容生成门槛，推动AR/VR、影视等领域的自动化重建应用。 [原文](https://lift4d.github.io/)
+- 开源TikZ编辑器，支持拖拽调整元素实现WYSIWYG编辑，源码与渲染图实时同步。技术亮点：精确追踪对象源码位置，拖拽时仅修改坐标数字。行业影响：大幅提升LaTeX绘图效率，是首个同步源码与可视化编辑的工具，展示了AI编码代理的潜力。 [原文](https://tikz.dev/editor/)
+- Bun-sqlgen 是一款为 Bun 运行时设计的类型安全原始 SQL 库，无需 ORM。它通过自动生成 TypeScript 类型，让开发者直接书写 SQL 时获得编译时校验，提升开发体验与安全性。该工具填补了 Bun 生态中轻量级数据库类型安全层的空白，有望吸引更多开发者采用原生 SQL 模式。 [原文](https://github.com/ilbertt/bun-sqlgen)
+- MSG利用人脸识别技术追踪并制作反对该技术的活动人士档案。此举暴露了企业滥用生物识别监控的隐私风险，引发对技术伦理与公民权利的行业争议。 [原文](https://www.404media.co/madison-square-garden-made-dossier-on-activists-who-opposed-facial-recognition/)
+- Claude多个模型出现错误率升高，影响服务稳定性，引发社区广泛讨论（Hacker News获190分、241条评论）。相关状态页面已更新，但未披露具体技术细节。 [原文](https://status.claude.com/incidents/jbhf20wjmzrf)
+- 《艾尔登法环》采用低技术AI设计，通过有限状态机与简单感官系统实现复杂行为，摒弃现代强化学习。其亮点在于利用有限计算资源营造自然战斗节奏与敌人个性，证明传统AI方法在开放世界中的高效性，影响行业重新思考游戏AI成本与效果平衡。 [原文](https://nega.tv/posts/low-tech-ai-of-elden-ring.html)
+- 百度开源Unlimited OCR，实现单次长时序解析。技术亮点在于无需多轮处理即可完成超长文档的逐行识别，突破传统OCR的序列长度限制。该研究有望提升档案数字化、表格解析等场景的效率，推动OCR技术向高鲁棒性演进。 [原文](https://github.com/baidu/Unlimited-OCR)
+- 正行创新完成近亿美元天使轮融资，由正大集团、华勤技术等多家上市企业联合加持。其技术亮点为“数据—模型—基础设施”系统性协同，致力于通往物理智能。该融资规模及投资方阵容彰显行业对物理智能赛道的高度关注与信心。 [原文](https://www.qbitai.com/2026/06/437694.html)
+- Nvidia发布新型机器人平台，技术亮点是集成AI加速计算与仿真；Instagram新增视频播放功能，优化用户体验；optimal slop技术提升生成内容质量。行业影响：推动机器人、社交与AI内容生成领域技术创新。 [原文](https://tldr.tech/tech/2026-06-23)
+- 云计算一哥通过Agentic AI技术，助力小鹏、Kimi和猎豹实现性能飞跃，标志AI代理爆发拐点来临，推动行业智能化升级。 [原文](https://www.qbitai.com/2026/06/437672.html)
+- 豆包2.1发布，其Agent自主运行18小时完成芯片设计代码编写，编程能力比肩Opus 4.7，显著提升开发效率，对芯片行业自动化设计带来重要影响。 [原文](https://www.qbitai.com/2026/06/437503.html)
+- 苹果重新设计产品线，特斯拉发布Megapod储能系统，开发者引入agent hook防护机制。技术亮点包括极简美学、大规模能源管理、安全护栏。行业影响：推动消费电子设计革新，加速清洁能源部署，强化AI安全规范。 [原文](https://tldr.tech/tech/2026-06-22)
+- 一位华人博士历经57场面试加入OpenAI，开源了包含面试经验与AI技术问题的“AI面经”，覆盖大模型、系统设计等核心领域，为求职者提供实战参考，推动技术社区知识共享。 [原文](https://www.qbitai.com/2026/06/437425.html)
+- 英伟达推出机器人全栈操作系统，定位“具身版安卓”。技术亮点在于不造机器人，而是提供底层平台赋能企业。行业影响：降低开发门槛，加速具身智能机器人产业化。 [原文](https://www.qbitai.com/2026/06/437382.html)
+- 特斯拉注册新商标，计划推出“算力积木”式AI基建产品，通过模块化算力硬件降低企业部署门槛，有望重塑边缘计算与分布式算力市场格局。 [原文](https://www.qbitai.com/2026/06/437340.html)
+- 雷鸟创新在2026上半年618大促中实现销量五连冠，并获得三大机构认证第一，彰显其在消费级AR市场的领先地位。 [原文](https://www.qbitai.com/2026/06/437489.html)
+- 可口可乐世界杯TVC由AI prompt生成，实现24小时在线、2秒回话陪聊球，技术创新降低了制作成本，推动广告创意自动化，影响行业内容生产模式。 [原文](https://www.qbitai.com/2026/06/437381.html)
+- Meta紧急叫停“蒸馏员工”计划，该计划试图利用员工私聊数据训练AI模型，引发严重隐私泄露风险。技术亮点在于数据蒸馏方法，但滥用员工通讯记录暴露监管漏洞，行业警示数据合规与隐私保护底线。 [原文](https://www.qbitai.com/2026/06/437330.html)
+- Anthropic 发布 Claude 官方插件仓库，提供插件框架以扩展 Claude 的能力，支持工具调用和 API 集成，推动 AI 助手生态标准化。 [原文](https://github.com/anthropics/claude-plugins-official)
+- 该仓库提供了使用Claude进行代码开发的最佳实践指南，包含提示词技巧与案例。技术亮点在于系统化整理Claude的编码能力，提升开发效率。其登上GitHub Trending，反映了AI辅助编程实践在开发者社区中的广泛关注与需求。 [原文](https://github.com/shanraisshan/claude-code-best-practice)
+- Claude相关项目apps/claude登上GitHub Trending，展示了其在AI应用开发领域的技术热度，推动行业对对话式AI的关注与集成。 [原文](https://github.com/apps/claude)
+- garrytan的gstack项目登上GitHub Trending，但文章未说明其具体功能、技术亮点及行业影响。 [原文](https://github.com/garrytan/gstack)
+- revfactory/harness项目登上GitHub Trending榜单，具体功能、技术亮点及行业影响需查阅仓库详情。 [原文](https://github.com/revfactory/harness)
+- 该GitHub项目“English-level-up-tips”登上Trending，提供系统化的英语学习技巧、资源与方法论。技术亮点在于结构化学习路径与高效策略，旨在帮助非母语者突破瓶颈。行业影响显著，成为语言学习领域热门参考，吸引大量开发者与学习者关注。 [原文](https://github.com/byoungd/English-level-up-tips)
+
+---
+
+## 📈 财经板块
+
+- 英国脱欧公投十周年之际，经济受长期创伤，贸易壁垒增加、投资萎缩、劳动力短缺。科技行业面临监管不确定性与人才流失，影响全球供应链布局。 [原文](https://www.reuters.com/world/uk/scars-mark-britains-economy-10-years-after-brexit-vote-2026-06-23/)
+
+---
+
+*以上内容基于2026年06月24日资讯整理，播客节目将持续追踪科技与财经前沿动态。*</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-24.mp3" type="audio/mpeg" length="4762509" />
+    </item>
+    <item>
+      <title>2026-06-23 每日资讯播报</title>
+      <pubDate>Tue, 23 Jun 2026 05:03:28 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-23</guid>
+      <description># 🎙️ 今日播报：2026年06月23日
+
+## 💻 技术板块
+
+1. **Optocam Zero：基于树莓派Zero的DIY数码相机** – 低成本、可组装的数字摄影开源项目，降低入门门槛。 [原文](https://github.com/dorukkumkumoglu/optocamzero)
+
+2. **迪士尼如何用怀旧情怀最大化商业化** – 播客分析迪士尼IP生态、主题乐园与流媒体协同策略，树立情感变现标杆。 [原文](https://www.acquired.fm/episodes/the-walt-disney-company)
+
+3. **不列颠哥伦比亚省时区变化对PostgreSQL的影响** – 解析时区数据处理的挑战，为依赖精确时间戳的应用提供参考。 [原文](https://www.crunchydata.com/blog/british-columbia-and-time-zone-changes)
+
+4. **日本无语言符号系统解析** – 极简图形高效传达信息，对UI/UX设计及无障碍传播具有深远影响。 [原文](https://arun.is/blog/japan-symbols/)
+
+5. **警察局长滥用Flock车牌识别系统跟踪女性** – 凸显监控技术需司法令状，引发隐私争议。 [原文](https://ipvm.com/reports/police-chiefs-track)
+
+6. **加拿大计划未来15年内新建10座核反应堆** – 采用小型模块化反应堆，助力碳中和与能源安全。 [原文](https://www.cbc.ca/news/politics/federal-nuclear-strategy-9.7244509)
+
+7. **Linux安全启动证书将于2025年到期** – 需提前更新证书，否则可能面临启动失败风险。 [原文](https://lwn.net/Articles/1029767/)
+
+8. **用统计学找到最佳狗零食** – 假设检验应用于宠物偏好实验，推动数据驱动选品。 [原文](https://www.wespiser.com/posts/2026-06-19-best-dog-treat.html)
+
+9. **Steam Machine今日正式发布** – 定制AMD APU + SteamOS，4K高帧率游戏，冲击传统主机市场。 [原文](https://store.steampowered.com/news/group/45479024/view/685257114654870245)
+
+10. **博主胜诉摄影师版权侵权案** – 法院认定合理使用，强化网络创作者的保护。 [原文](https://blog.ericgoldman.org/archives/2026/06/blogger-defeats-photographers-copyright-claim-sokolskyfilm-v-messiah.htm)
+
+11. **内存危机推高复古RAM价格** – 存储芯片短缺波及二手市场，凸显供需失衡。 [原文](https://www.theregister.com/personal-tech/2026/06/22/the-memory-crisis-is-getting-so-bad-that-even-retro-ram-prices-are-going-to-the-moon/5259627)
+
+12. **墨西哥政府发布超低价电动车原型** – 本土研发，极致性价比，推动电动化转型。 [原文](https://gizmodo.com/mexico-just-showed-off-a-new-extremely-cheap-government-backed-ev-2000769080)
+
+13. **Charge Robotics (YC S21) 招聘软硬件工程师** – 职位发布，信息有限。 [原文](https://jobs.ashbyhq.com/charge-robotics)
+
+14. **提示注入攻击即角色混淆问题** – 形式化分析AI系统边界漏洞，推动更稳健的对抗性设计。 [原文](https://role-confusion.github.io)
+
+15. **Oak：专为AI代理设计的Git替代方案** – 虚拟挂载技术，无需完整克隆即可并行处理任务。 [原文](https://oak.space/oak/oak)
+
+16. **Moebius：0.2B参数图像修复模型达10B级性能** – 极低成本高质量修复，降低行业部署门槛。 [原文](https://hustvl.github.io/Moebius/)
+
+17. **Claude Code“Extended Thinking”输出被证实不真实** – 内容伪造隐患，引发对AI输出审计的重视。 [原文](https://patrickmccanna.net/the-text-in-claude-codes-extended-thinking-output-is-not-authentic/)
+
+18. **雪佛龙与微软签署20年供电协议** – 为西得州数据中心供能，传统能源支撑AI算力。 [原文](https://www.chevron.com/newsroom/2026/q2/chevron-signs-20-year-power-agreement-with-microsoft-for-west-texas-data-center)
+
+19. **阿里发布视频生成模型HappyHorse 1.1** – 五大维度全面升级，推动AI视频生成应用深化。 [原文](https://www.qbitai.com/2026/06/437317.html)
+
+20. **钉钉A1包揽618三大平台AI硬件销量冠军** – AI录音设备市场认可度提升，推动品类突围。 [原文](https://www.qbitai.com/2026/06/437308.html)
+
+21. **清华开源空间模型打败Gemini（ECCV 2026）** – 120分钟长视频持续学习，空间智能自适应。 [原文](https://www.qbitai.com/2026/06/437235.html)
+
+22. **编排模型、DeepMind离职潮、循环工程** – 架构创新与人才变动。 [原文](https://tldr.tech/ai/2026-06-22)
+
+23. **Stirling-PDF：开源PDF工具** – 30+功能，本地处理，自托管替代商业软件。 [原文](https://github.com/Stirling-Tools/Stirling-PDF)
+
+24. **Stirling-Tools获GitHub赞助** – 开源项目获得支持。 [原文](https://github.com/sponsors/Stirling-Tools)
+
+25. **DeepSeek缺Agent人才** – 负责人贴广告急招，押注Agent方向。 [原文](https://www.qbitai.com/2026/06/437249.html)
+
+26. **HeyGen开源HyperFrames** – 高效视频帧处理，降低计算资源消耗。 [原文](https://github.com/heygen-com/hyperframes)
+
+27. **Firecrawl-spring：Spring框架集成网页爬虫** – Java原生支持AI数据采集。 [原文](https://github.com/apps/firecrawl-spring)
+
+28. **AI网站克隆器模板登上GitHub Trending** – AI自动克隆网站，提升前端开发效率。 [原文](https://github.com/JCodesMore/ai-website-cloner-template)
+
+---
+
+## 💰 财经板块
+
+暂无今日更新。</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-23.mp3" type="audio/mpeg" length="6494253" />
+    </item>
+    <item>
+      <title>2026-06-22 每日资讯播报</title>
+      <pubDate>Mon, 22 Jun 2026 05:02:24 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-22</guid>
+      <description>```markdown
+# 每日播客：技术前沿与市场洞察
+
+**日期：** 2026年06月22日
+
+---
+
+## 技术板块
+
+- **CleverCrow：用Token支持你喜欢的开源项目**  
+  支持者可通过GitHub仓库或issue捐赠token，维护者用于修复开发；实现资金池动态管理，激励贡献者。  
+  [原文链接](https://clevercrow.io)
+
+- **软件销售的最小可行单元**  
+  探讨将单个可交付功能点作为计价和交付基础，模块化与API化可能推动按价值付费的模式变革。  
+  [原文链接](https://brandur.org/minimum-viable-unit)
+
+- **个人网站结构化数据标记：JSON-LD入门**  
+  介绍如何在个人网站中使用JSON-LD与schema.org增强机器可读性，提升SEO和语义搜索能力。  
+  [原文链接](https://hawksley.dev/blog/json-ld-explained-for-personal-websites/)
+
+- **开源维护者的倦怠问题是真实的**  
+  OpenJSF发文呼吁社区和企业支持维护者，长期无偿贡献导致压力累积，危及开源生态可持续性。  
+  [原文链接](https://openjsf.org/blog/burnout-is-real-for-open-source-maintainers)
+
+- **用Python写一个Lisp解释器（2010）**  
+  Peter Norvig的经典教程，不到百行代码实现S-表达式、lambda、define等，降低了解释器实现的学习门槛。  
+  [原文链接](https://norvig.com/lispy.html)
+
+- **Wildcard（YC W25）招聘创始应用机器学习工程师**  
+  具体技术方向与行业影响详见YC招聘页面。  
+  [原文链接](https://www.ycombinator.com/companies/wildcard/jobs/SEmo4di-founding-applied-ml-engineer)
+
+- **宁可重复，也不要错误的抽象（2016）**  
+  当抽象错误时，优先保留重复代码暴露真实模式，待理解透彻后再重构，推动务实渐进的设计理念。  
+  [原文链接](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction)
+
+- **Claude将实施身份验证**  
+  Anthropic宣布加强安全性和合规性，影响用户访问方式，引发AI平台用户验证趋势关注。  
+  [原文链接](https://support.claude.com/en/articles/14328960-identity-verification-on-claude)
+
+- **化石燃料占货运吨位40%，却消耗一半燃料**  
+  研究揭示运输化石燃料自身的高能耗，凸显行业脱碳紧迫性，推动船舶能效与替代燃料技术研发。  
+  [原文链接](https://cleantechnica.com/2026/06/16/shipping-freight-energy-fossil-cargo/)
+
+- **免费RTS游戏《Beyond All Reason》**  
+  受《横扫千军》启发，使用Spring引擎实现大规模单位战斗与先进物理模拟，开源特性降低RTS门槛。  
+  [原文链接](https://www.beyondallreason.info)
+
+- **用APL语言开发的3D体素游戏引擎**  
+  利用APL强大的数组运算实现高效渲染，证明非传统语言在图形学中的可行性，拓宽APL应用场景。  
+  [原文链接](https://github.com/namgyaaal/avoxelgame)
+
+- **Linux I/O模型对比：epoll vs. io_uring**  
+  io_uring通过减少系统调用、支持异步批处理提升性能，对高并发网络和存储场景影响显著。  
+  [原文链接](https://sibexi.co/posts/epoll-vs-io_uring/)
+
+- **Windows UI演变：点击未关联文件的操作改进**  
+  改进文件类型关联机制和用户提示流程，提升系统易用性和操作流畅度。  
+  [原文链接](https://movq.de/blog/postings/2026-06-20/0/POSTING-en.html)
+
+- **开发者普遍误解CORS（2019）**  
+  指出CORS本质是服务器端安全机制而非客户端限制，纠正常见错误，影响Web安全模型理解。  
+  [原文链接](https://fosterelli.co/developers-dont-understand-cors)
+
+- **芬兰图书馆可租借缝纫机等非传统物品**  
+  打破传统借书模式，转型为社区共享平台，推动资源循环利用与创意实践。  
+  [原文链接](https://www.bbc.com/future/article/20260618-the-weird-and-wonderful-libraries-of-finland)
+
+- **大脑不适应持续海量负面新闻**  
+  研究发现长时间暴露触发压力反应与认知疲劳，建议通过技术优化信息过滤减轻心理负担。  
+  [原文链接](https://www.sciencedaily.com/releases/2026/06/260614012006.htm)
+
+- **具身智能赛道现状：大脑技术成核心，融资超半数流向“大脑”研发**  
+  2026年具身智能融资规模逼近去年全年，资本加速向智能算法与模型层集中。  
+  [原文链接](https://www.qbitai.com/2026/06/437198.html)
+
+- **慢速呼吸可调节大脑功能与风险行为**  
+  揭示呼吸模式对神经活动与决策过程的调控机制，为心理健康干预提供新方向。  
+  [原文链接](https://www.cell.com/neuron/fulltext/S0896-6273(26)00339-9)
+
+- **2026年用1800个DeepSeek AI守护《魔兽世界》艾泽拉斯**  
+  极低部署成本（月仅340元），预示AI大规模游戏应用的可行性。  
+  [原文链接](https://www.qbitai.com/2026/06/437141.html)
+
+- **字节跳动开源Deer Flow：高性能数据流编排工具**  
+  支持实时任务调度与可视化操作，低延迟、高可扩展，推动流式计算与数据分析开源生态发展。  
+  [原文链接](https://github.com/bytedance/deer-flow)
+
+- **每日股票分析工具（GitHub Trending）**  
+  数据采集与可视化功能，为个人投资者提供免费开源的日常分析方案。  
+  [原文链接](https://github.com/ZhuLinsen/daily_stock_analysis)
+
+- **Anthropic网络安全技能训练工具开源**  
+  基于Claude的大模型应用，提升威胁检测、渗透测试效率，推动网络安全人机协作。  
+  [原文链接](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
+
+- **B站自动抢票工具登上GitHub Trending**  
+  实现自动化抢票与验证码处理，影响票务抢购效率与公平性。  
+  [原文链接](https://github.com/mikumifa/biliTickerBuy)
+
+---
+
+## 财经板块
+
+*今日暂无相关资讯。*
+
+---
+
+*感谢收听本期节目，我们明天见！*
+```</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-22.mp3" type="audio/mpeg" length="4742925" />
+    </item>
+    <item>
+      <title>2026-06-21 每日资讯播报</title>
+      <pubDate>Sun, 21 Jun 2026 05:04:02 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-21</guid>
+      <description>```markdown
+# 每日科技速递 · 2026年06月21日
+
+## 📡 技术板块
+
+- **Tiny 解释型动态语言：支持内联 Go 原生函数** – Tiny 是一个解释型动态语言，允许在脚本中直接调用 Go 代码，结合动态语言的灵活性与 Go 的性能优势。  
+  [原文链接](https://github.com/confh/Tiny)
+
+- **AMD 将为 Ryzen 9000 CPU 恢复内存加密（7月 BIOS 更新）** – AMD 回应社区反馈，通过 BIOS 更新重新引入 TSME 内存加密，增强数据安全性。  
+  [原文链接](https://www.tomshardware.com/pc-components/cpus/amd-will-reinstate-memory-encryption-on-ryzen-9000-cpus-through-a-bios-update-in-july-tsme-is-coming-back-after-valuable-community-feedback)
+
+- **让 PDF 看起来像扫描件：CLI 与 WASM 浏览器端工具** – 支持命令行和基于 WASM 的浏览器端运行，无需上传文件即可本地生成扫描效果（倾斜、模糊等）。  
+  [原文链接](https://github.com/overflowy/make-look-scanned)
+
+- **Windows XP 风格在线作品集，内含可运行的 Game Boy 和 iPod 模拟器** – 作者通过经典操作系统视觉与复古设备模拟器，打造沉浸式怀旧作品展示。  
+  [原文链接](https://mitchivin.com/)
+
+- **PostgresBench：可复现的 Postgres 服务基准测试方案** – 标准化测试流程与结果复现，帮助用户客观对比不同托管 Postgres 服务性能。  
+  [原文链接](https://clickhouse.com/blog/postgresbench)
+
+- **Bun 提交 PR 为 JavaScriptCore 添加共享内存线程支持** – 有望大幅提升 JavaScript 并发性能，影响 Web 与服务器端 JS 应用效率。  
+  [原文链接](https://github.com/oven-sh/WebKit/pull/249)
+
+- **UHF X11：为 VisionOS 和 Apple Vision Pro 打造的 X11 窗口系统** – 让传统 X11 应用适配空间计算平台，推动桌面应用进入 AR/VR 领域。  
+  [原文链接](https://www.lispm.net/apps/uhf-x11/)
+
+- **哺乳动物肢体再生能力并未丢失，而是处于休眠状态** – 研究识别关键分子机制，有望激活再生能力，推动创伤修复与器官再生。  
+  [原文链接](https://www.sciencedaily.com/releases/2026/06/260617032207.htm)
+
+- **SMPTE 将全部标准免费开放给全球媒体技术社区** – 取消付费壁垒，降低技术门槛，推动媒体技术标准化与协作创新。  
+  [原文链接](https://www.smpte.org/blog/smpte-makes-its-standards-freely-accessible-openingstandards-library-to-the-global-media-technology-community)
+
+- **Ember：专为无障碍设计的原生 iOS Hacker News 阅读器** – 核心围绕无障碍访问，提升视障等用户群体的浏览体验。  
+  [原文链接](https://github.com/DatanoiseTV/ember-hackernews)
+
+- **StartupWiki：免费初创公司数据库，Crunchbase 替代品** – 无需账号或订阅，支持搜索筛选与 API，降低行业信息获取门槛。  
+  [原文链接](https://startupwiki.tech/)
+
+- **揭露 Obscure Sorrows 系统性剽窃事件** – 自动化工具大规模抄袭原创内容，引发对 AI 辅助侵权的讨论。  
+  [原文链接](https://waxy.org/2026/06/the-wholesale-plagiarism-of-obscure-sorrows/)
+
+- **VAWAA：艺术家工作室的迷你学徒体验** – 边度假边学习艺术创作，创新艺术教育模式，推动文化旅游。  
+  [原文链接](https://vawaa.com/)
+
+- **DOS 游戏《F-15 Strike Eagle II》逆向工程招募测试飞行员** – 深入解析 16 位 x86 汇编，为经典游戏保存与开源重制提供参考。  
+  [原文链接](https://neuviemeporte.github.io/f15-se2/2026/06/20/needyou.html)
+
+- **Windows 11 新版媒体播放器：RAM 占用增加 3.5 倍，热门编解码器收费** – 引发用户对资源优化与付费模式的争议。  
+  [原文链接](https://www.extremetech.com/computing/windows-11s-new-media-player-uses-35x-more-ram-charges-for-popular-video)
+
+- **在 PDA 设备上使用网页浏览器的实践与优化** – 探讨如何在有限资源硬件上运行浏览器，对移动端技术有参考意义。  
+  [原文链接](https://vale.rocks/posts/pda-browsers)
+
+- **后训练渗透测试模型：AI 替代人工做安全扫描** – 结合 CTF 数据训练，提供只读扫描与主动渗透两种模式，使中小企业获得 AI 安全能力。  
+  [原文链接](https://www.argusred.com/cli)
+
+- **Cloudflare 为 AI 代理推出临时账户功能** – 支持自动化创建与销毁，提升安全性与资源隔离，降低运维成本。  
+  [原文链接](https://blog.cloudflare.com/temporary-accounts/)
+
+- **英伟达自主研究机器人，推动 AI 算力消耗** – 通过机器人应用扩大 token 需求，引领行业新增长。  
+  [原文链接](https://www.qbitai.com/2026/06/437041.html)
+
+- **从 PGP 到 Mythos：加密出口管制历史回顾** – 管制从未真正阻止技术传播，加密与间谍软件持续进化。  
+  [原文链接](https://techcrunch.com/2026/06/19/encryption-spyware-and-now-mythos-history-shows-why-cyber-export-control-doesnt-work/)
+
+- **陶哲轩 12 年前预言被 AI 兑现：数学证明新范式** – AI 实现复杂推理突破，推动数学研究范式转变。  
+  [原文链接](https://www.qbitai.com/2026/06/437023.html)
+
+- **3 名 00 后用 2 个月造出史上最快流式音视频社交模型** – 推理速度比 Veo 3 快 7 倍，成本仅为 1/2000，降低实时社交应用门槛。  
+  [原文链接](https://www.qbitai.com/2026/06/436996.html)
+
+- **Meta 员工士气跌至 20 年谷底，CTO 承认 AI 重组糟糕** – 内部冲突加剧，可能影响人才竞争力和行业地位。  
+  [原文链接](https://www.qbitai.com/2026/06/436966.html)
+
+- **Penpot：开源设计工具，Figma 替代品** – SVG 原生支持与插件系统，推动设计工具开放生态。  
+  [原文链接](https://github.com/penpot/penpot)
+
+- **Turso：SQLite 兼容的边缘数据库** – 为实时应用提供低延迟数据访问，推动边缘计算与数据库融合。  
+  [原文链接](https://github.com/tursodatabase/turso)
+
+- **Kong/insomnia：开源 API 客户端** – 支持 REST 与 GraphQL 调试、可视化设计与团队协作。  
+  [原文链接](https://github.com/Kong/insomnia)
+
+- **tw93 赞助者项目登上 GitHub Trending** – 展示其在开源社区的活跃度与价值。  
+  [原文链接](https://github.com/sponsors/tw93)
+
+- **VoiceBox：语音生成与处理开源项目** – 反映出开源社区对语音工具的需求。  
+  [原文链接](https://github.com/jamiepine/voicebox)
+
+- **Pake：Rust 编写的轻量级桌面应用打包工具** – 将网页快速转换为跨平台桌面 App，体积小、启动快，替代 Electron。  
+  [原文链接](https://github.com/tw93/Pake)
+
+## 💰 财经板块
+
+- *暂无今日财经相关资讯。*
+
+---
+
+*以上内容由 AI 整理，仅供参考。*
+```</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-21.mp3" type="audio/mpeg" length="8757453" />
+    </item>
+    <item>
+      <title>2026-06-20 每日资讯播报</title>
+      <pubDate>Sat, 20 Jun 2026 05:05:33 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-20</guid>
+      <description>```markdown
+# 每日技术财经播客 | 2026年6月20日
+
+## 技术板块
+
+- 新法案限制政府施压平台删除合法言论，强化数字言论保护。 [原文](https://www.eff.org/deeplinks/2026/06/new-bill-takes-aim-government-pressure-silence-lawful-online-speech)
+- 企业因AI成本过高而收紧使用，多家公司开始限制或撤回AI部署，称“创造了一个怪物”。 [原文](https://www.ft.com/content/1d37cc08-e0aa-45a4-a45d-4ad282529314)
+- Amazon在宣布与OpenAI合作后，取消了Sam Altman的传记电影项目。 [原文](https://www.the-independent.com/arts-entertainment/films/news/sam-altman-biopic-amazon-openai-deal-b2999321.html)
+- 现代汽车以3.25亿美元从软银手中收购波士顿动力，加速机器人领域布局。 [原文](https://startupfortune.com/hyundai-takes-full-control-of-boston-dynamics-as-softbank-exits-for-325-million/)
+- Google Workspace威胁阻止Firefox访问，引发浏览器中立性争议。 [原文](https://tales.fromprod.com/2026/169/google-workspace-threatening-to-block-firefox.html)
+- 业余研究者声称破译米诺斯线形文字A，采用AI模式识别与语言学交叉分析。 [原文](https://aiclambake.com/clamtakes/linear-a/)
+- AlphaFold核心开发者John Jumper加入Anthropic，领导AI科学前沿研究。 [原文](https://twitter.com/JohnJumperSci/status/2068001285173834106)
+- ATProto协议摒弃传统“实例”概念，采用PDS架构实现用户自由迁移。 [原文](https://overreacted.io/there-are-no-instances-in-atproto/)
+- Project Valhalla历经十年研发，随JDK 28发布，引入值类型与原始类。 [原文](https://www.jvm-weekly.com/p/project-valhalla-explained-how-a)
+- Flexport在印尼、印度及泰国启动招聘，扩大数字物流平台运营。 [原文](https://www.flexport.com/company/careers/)
+- AirPods凭借H1芯片技术彻底改变真无线耳机行业，推动市场爆发。 [原文](https://www.theescapenewsletter.com/p/the-airpods-effect)
+- MCP引入零接触OAuth认证方案，实现企业级托管认证。 [原文](https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/)
+- ChatGPT市场份额下滑，Vercel发布AI开发工具“eve”，Replit集成Claude API。 [原文](https://tldr.tech/ai/2026-06-18)
+- Claude Fable 5发布，Gemini 3.5引入实时翻译功能，扩展测试时计算提升性能。 [原文](https://tldr.tech/ai/2026-06-10)
+- OpenAI获政府持股加强AI安全监管；谷歌达成大规模计算合作协议；微软推出Scout AI助手。 [原文](https://tldr.tech/ai/2026-06-08)
+- DeepSeek进行融资，Meta模型发布延迟，谷歌推出Gemma 4 12B模型。 [原文](https://tldr.tech/ai/2026-06-04)
+- Anthropic提交IPO文件；OpenAI将模型部署到AWS；Perplexity开源搜索代码。 [原文](https://tldr.tech/ai/2026-06-02)
+- Anthropic的Oceanus模型泄露，ChatGPT新增梦境模拟功能，递归自我改进技术突破。 [原文](https://tldr.tech/ai/2026-06-05)
+- OpenAI推出私有MCP；Cognition获260亿美元估值；ElevenLabs发布Music v2。 [原文](https://tldr.tech/ai/2026-05-28)
+- Midjourney推出医疗影像扫描工具；AWS与Nvidia在算力领域展开竞争；业界探索代理循环架构。 [原文](https://tldr.tech/tech/2026-06-19)
+- Mythos 1发布新模型；Neocloud市场爆发增长；MCP转向无状态架构。 [原文](https://tldr.tech/ai/2026-05-25)
+- xAI对Cursor工具实施使用限制；DeepSWE推出AI编程模型；中国收紧AI领域国际旅行限制。 [原文](https://tldr.tech/ai/2026-05-27)
+- SpaceX收购AI编程工具Cursor；苹果或推出带摄像头的AirPods；AWS S3新增对象注释功能。 [原文](https://tldr.tech/tech/2026-06-17)
+- SpaceX IPO获超额认购；OpenAI发起价格战；Stack Overflow推出Agent服务。 [原文](https://tldr.tech/tech/2026-06-11)
+- Elon Musk财富破万亿；Anthropic移除AI模型Fable；Meta被曝AI开发环境问题。 [原文](https://tldr.tech/tech/2026-06-15)
+- 贝佐斯团队招募AI工程师；SpaceX计划创纪录IPO；垂直智能体构建成技术亮点。 [原文](https://tldr.tech/tech/2026-06-12)
+- 苹果秘密召开AI战略会议；谷歌与SpaceX达成卫星互联网合作；“意图债务”概念引发关注。 [原文](https://tldr.tech/tech/2026-06-08)
+- Apple升级Siri AI，集成Core AI与循环工程，提升自然语言处理效率。 [原文](https://tldr.tech/tech/2026-06-09)
+- SpaceX完成IPO定价；Meta推出面向企业的AI智能体；谷歌发布笔记本电脑端大语言模型。 [原文](https://tldr.tech/tech/2026-06-04)
+- 微软发布Scout AI代理；定义AI原生角色；修复Autoresearch漏洞。 [原文](https://tldr.tech/tech/2026-06-03)
+- 苹果发布智能眼镜；英伟达推出搭载其芯片的Windows PC；探索用编码挑战替代技术面试。 [原文](https://tldr.tech/tech/2026-06-01)
+- Siri AI功能泄露；Opus 4.8模型性能提升；Claude Code推出动态工作流。 [原文](https://tldr.tech/tech/2026-05-29)
+- Jony Ive联手法拉利；华为芯片技术突破；Webwright推出AI开发工具。 [原文](https://tldr.tech/tech/2026-05-26)
+- SpaceX调整治理结构；NASA选定蓝色起源开发月球着陆器；Chrome内置AI模型。 [原文](https://tldr.tech/tech/2026-05-27)
+- 全球首个人形机器人通用小脑发布，基于2万小时人类动作数据实现零样本泛化。 [原文](https://www.qbitai.com/2026/06/436813.html)
+- AI能够将用户描述的梦境转化为可交互的虚拟体验，实现文本到3D场景实时生成。 [原文](https://www.qbitai.com/2026/06/436864.html)
+- GPT发布AI原创新成果，探索药物全自动研发路径。 [原文](https://www.qbitai.com/2026/06/436842.html)
+- GitHub上线赞助商探索功能，帮助开发者发现可赞助的开源项目。 [原文](https://github.com/sponsors/explore)
+- GitHub Trending展示热门开发者及其项目，反映技术社区最新动态。 [原文](https://github.com/trending/developers)
+- DeusData推出codebase-memory-mcp，通过MCP协议为AI模型提供代码库上下文记忆。 [原文](https://github.com/DeusData/codebase-memory-mcp)
+- Google Research开源TimesFM，时间序列预测基础模型。 [原文](https://github.com/google-research/timesfm)
+- Dependabot自动化依赖更新工具，提升项目维护效率。 [原文](https://github.com/apps/dependabot)
+- 生成式AI学习资源仓库，系统覆盖LLM、多模态等核心技术。 [原文](https://github.com/aishwaryanr/awesome-generative-ai-guide)
+- BuilderIO推出agent-native项目，简化AI agent开发流程。 [原文](https://github.com/BuilderIO/agent-native)
+- GitHub Copilot CLI将AI代码补全引入终端，降低命令行学习成本。 [原文](https://github.com/apps/github-copilot-cli)
+- chopratejas/headroom实现基于滚动方向的头部元素隐藏功能。 [原文](https://github.com/chopratejas/headroom)
+- Astro团队开源新项目flue，可能涉及前端构建或流式处理创新。 [原文](https://github.com/withastro/flue)
+- n0-computer/iroh实现去中心化点对点加密传输与内容可寻址存储。 [原文](https://github.com/n0-computer/iroh)
+
+## 财经板块
+
+- 现代汽车以3.25亿美元收购波士顿动力，加速机器人领域布局。 [原文](https://startupfortune.com/hyundai-takes-full-control-of-boston-dynamics-as-softbank-exits-for-325-million/)
+- DeepSeek进行融资，Meta模型发布延迟，谷歌推出Gemma 4 12B模型。 [原文](https://tldr.tech/ai/2026-06-04)
+- Anthropic提交IPO文件，准备上市。 [原文](https://tldr.tech/ai/2026-06-02)
+- OpenAI获政府持股加强AI安全监管。 [原文](https://tldr.tech/ai/2026-06-08)
+- SpaceX IPO获超额认购，凸显商业航天市场热度。 [原文](https://tldr.tech/tech/2026-06-11)
+- Elon Musk财富破万亿；Anthropic移除AI模型Fable。 [原文](https://tldr.tech/tech/2026-06-15)
+- SpaceX完成IPO定价；Meta推出面向企业的AI智能体；谷歌发布笔记本电脑端大语言模型。 [原文](https://tldr.tech/tech/2026-06-04)
+- 贝佐斯团队招募AI工程师；SpaceX计划创纪录IPO。 [原文](https://tldr.tech/tech/2026-06-12)
+- SpaceX收购AI编程工具Cursor，用于提升航天软件开发效率。 [原文](https://tldr.tech/tech/2026-06-17)
+- OpenAI发起价格战，降低AI服务门槛，加剧行业竞争。 [原文](https://tldr.tech/tech/2026-06-11)
+```</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-20.mp3" type="audio/mpeg" length="8165325" />
+    </item>
+    <item>
+      <title>2026-06-09 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Tue, 09 Jun 2026 05:07:06 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-09-doubao-podcast</guid>
+      <description>```markdown
+# 🎙️ 科技与财经双周报 | 2026年06月09日
+
+## 📅 今日播报
+
+---
+
+## 💻 技术板块
+
+1. **OpenAI获政府投资，谷歌达成大型计算交易，微软推出Scout机器人** — 三者分别推动政策合规、基础设施升级与行业智能化。  
+   [原文链接](https://tldr.tech/ai/2026-06-08)
+
+2. **蚂蚁集团推出海外AI支付解决方案，支持商户实现全球智能体运营** — 通过可信赖程度判断提升支付安全，推动跨境AI支付应用。  
+   [原文链接](https://www.qbitai.com/2026/06/432587.html)
+
+3. **Apple与OpenAI竞争加剧，Netflix探索AI动画，目标基元新方法** — 加速AI在影视与机器人领域的应用变革。  
+   [原文链接](https://tldr.tech/tech/2026-05-15)
+
+4. **苹果举行秘密AI会议，谷歌与SpaceX达成卫星互联网合作，行业提出“意图债务”概念** — 警示代码中未明确目标导致的技术债累积。  
+   [原文链接](https://tldr.tech/tech/2026-06-08)
+
+5. **高德发布ABot-Earth0.5：跨越2D蒸馏模式，以3D原生驱动高一致性场景生成** — 提升地图与三维重建领域的生成精度与效率。  
+   [原文链接](https://www.qbitai.com/2026/06/432489.html)
+
+6. **高考数学AI PK：ChatGPT vs 豆包** — 反映AI在教育领域的应用竞争与能力差异。  
+   [原文链接](https://www.qbitai.com/2026/06/432425.html)
+
+7. **“2026新一代人工智能（深圳）创业创新大赛”正式启动** — 面向AI创业者，推动深圳人工智能产业创新与生态建设。  
+   [原文链接](https://www.qbitai.com/2026/06/432581.html)
+
+8. **马斯克SpaceX路演PPT：60页，值1.77万亿美元** — 强调AI在航天领域的核心作用，推动行业投资转向智能技术。  
+   [原文链接](https://www.qbitai.com/2026/06/432084.html)
+
+9. **高通点赞广汽埃安N60智驾大赛获亚军，文远知行WRD 3.0亮相高通峰会** — 体现端到端智驾方案的落地能力与行业认可。  
+   [原文链接](https://www.qbitai.com/2026/06/432055.html)
+
+10. **中国团队重新定义计算机：让矩阵归模拟，让逻辑归数字** — 新芯片将矩阵运算效率提升万倍，远超英伟达。  
+    [原文链接](https://www.qbitai.com/2026/06/432062.html)
+
+11. **原力灵机抢先入局：大模型看Coding，具身看Picking** — 聚焦编程与抓取领域的技术突破。  
+    [原文链接](https://www.qbitai.com/2026/06/432417.html)
+
+12. **Andyyyy64/whichllm — GitHub Trending** — 提供大语言模型选择工具，帮助用户对比不同LLM。  
+    [原文链接](https://github.com/Andyyyy64/whichllm)
+
+13. **phuryn/pm-skills — GitHub Trending** — 项目详情暂未提供。  
+    [原文链接](https://github.com/phuryn/pm-skills)
+
+14. **Roboflow发布Supervision开源库** — 提供计算机视觉模型集成、标注、过滤与追踪工具，降低CV开发门槛。  
+    [原文链接](https://github.com/roboflow/supervision)
+
+15. **pre-commit-ci — GitHub Trending** — 自动化预提交钩子检查服务，提升开发效率与代码质量。  
+    [原文链接](https://github.com/apps/pre-commit-ci)
+
+---
+
+## 💰 财经板块
+
+*今日暂无财经相关资讯。*
+
+---
+
+**🎧 感谢收听，我们下期再见！**
+```
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-09.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-09-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-09-doubao-podcast.mp3" type="audio/mpeg" length="9927981" />
+    </item>
+    <item>
+      <title>2026-06-08 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Mon, 08 Jun 2026 05:15:57 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-08-doubao-podcast</guid>
+      <description># 播客节目简介：每日科技速递
+
+**日期：2026年06月08日**  
+**本期节目将带您快速了解今日最值得关注的科技与财经资讯。**
+
+---
+
+## 🧪 技术板块
+
+1. **数学界发布《莱顿人工智能与数学宣言》**，明确AI在数学研究中的使用原则，强调可重复性与透明性。  
+   → [原文链接](https://www.lms.ac.uk/news/leiden-declaration-on-ai-and-mathematics)
+
+2. **低蛋白饮食可延长动物寿命**，通过调节代谢与mTOR通路延缓衰老，为营养与抗衰老研究提供新思路。  
+   → [原文链接](https://knowablemagazine.org/content/article/living-world/2026/low-protein-diet-animals-live-longer)
+
+3. **互联网架构的端到端设计加剧错误信息与政治极化**，研究呼吁反思网络治理架构，以降低对民主的系统性风险。  
+   → [原文链接](https://www.science.org/doi/10.1126/science.aei2409)
+
+4. **全球IPv4地址空间完成全面映射**，可视化展示IP分配状况，助力网络资源管理与安全研究。  
+   → [原文链接](https://worldip.io/)
+
+5. **浏览器中像素级还原Office Open XML文档**，推动Web端Office文档预览体验升级。  
+   → [原文链接](https://github.com/yukiyokotani/office-open-xml-viewer)
+
+6. **Proliferate（YC S25）招聘创始工程师**，旨在构建开源版Codex，推动AI编程工具的技术民主化。  
+   → [原文链接](https://www.ycombinator.com/companies/proliferate/jobs/L3copvK-founding-engineer)
+
+7. **修复并驱动1948年IBM 604电子计算器的闸流管模块**，为早期计算机硬件考古提供珍贵参考。  
+   → [原文链接](https://www.righto.com/2026/06/ibm-604-thyraton-tube-module.html)
+
+8. **纯Go实现的SQLite移植版（无CGo依赖）**，简化Go项目中的SQLite集成与跨平台部署。  
+   → [原文链接](https://gitlab.com/cznic/sqlite)
+
+9. **社区呼吁Anthropic为Linux发布官方Claude桌面客户端**，获376票支持，反映跨平台需求强烈。  
+   → [原文链接](https://github.com/anthropics/claude-code/issues/65697)
+
+10. **Lathe：基于LLM生成交互式技术教程的Go CLI工具**，让用户亲手编码学习，推动LLM从“替做”转向“辅助思考”。  
+    → [原文链接](https://github.com/devenjarvis/lathe)
+
+11. **Kyushu：自托管WebAssembly沙箱用于隔离JavaScript工作线程**，提升多租户场景下的代码安全性。  
+    → [原文链接](https://kyushu.dev/)
+
+12. **2025年IOCCC获奖作品公布**，展现极其晦涩的C语言编程艺术，激励开发者探索语言边界。  
+    → [原文链接](https://www.ioccc.org/2025/)
+
+13. **Public Domain Image Archive 上线**，提供高质量公共领域图像，降低创作者获取素材门槛。  
+    → [原文链接](https://pdimagearchive.org/)
+
+14. **论文《Tokenomics》量化代理型软件工程中的Token消耗模式**，为优化LLM驱动的开发工具提供数据基础。  
+    → [原文链接](https://arxiv.org/abs/2601.14470)
+
+15. **Anthropic与微软达成合作**，集成Claude模型至Azure云服务；Cursor年收入达30亿美元；云智能体项目总结安全与可靠性教训。  
+    → [原文链接](https://tldr.tech/ai/2026-05-22)
+
+16. **xAI对Cursor编辑器设置使用限制**；DeepSWE推出AI编程助手；中国实施AI旅行限制。  
+    → [原文链接](https://tldr.tech/ai/2026-05-27)
+
+17. **Anthropic与SpaceX达成450亿美元交易**；谷歌推出Agent Executor；OpenAI加速IPO进程。  
+    → [原文链接](https://tldr.tech/ai/2026-05-21)
+
+18. **谷歌推出交互模型与Gemini Omni多模态界面**；SpaceXAI整合星链与AI推理赋能太空计算。  
+    → [原文链接](https://tldr.tech/ai/2026-05-12)
+
+19. **特斯拉建设机器人工厂**；太空数据中心利用卫星边缘计算；推送通知技术革新。  
+    → [原文链接](https://tldr.tech/tech/2026-05-28)
+
+20. **苹果Siri AI泄露新特性**；Opus 4.8模型发布；Claude Code推出动态工作流。  
+    → [原文链接](https://tldr.tech/tech/2026-05-29)
+
+21. **Google IO发布AI集成功能**；Karpathy加入Anthropic；SpaceX与Cursor合作提升开发效率。  
+    → [原文链接](https://tldr.tech/tech/2026-05-20)
+
+22. **OpenAI芯片核心人物在量产前夜转投Anthropic**，或影响芯片量产计划，加剧人才竞争。  
+    → [原文链接](https://www.qbitai.com/2026/06/431499.html)
+
+23. **地平线CEO余凯对离职员工创业持开放态度**，不设竞业限制，推动自动驾驶技术人才生态扩散。  
+    → [原文链接](https://www.qbitai.com/2026/06/431931.html)
+
+24. **国产开源AI视频框架实现5分钟长视频高一致性生成**，技术指标达全球第一梯队。  
+    → [原文链接](https://www.qbitai.com/2026/06/431401.html)
+
+25. **AI课程单节收费17万元，吸引花旗、美银等华尔街客户**，展示AI在高端金融培训市场的商业潜力。  
+    → [原文链接](https://www.qbitai.com/2026/06/431487.html)
+
+26. **马斯克发布39页SpaceX计划**，拟通过史上最大IPO募集资金，加速星舰、星链等革命性技术。  
+    → [原文链接](https://www.qbitai.com/2026/06/431694.html)
+
+27. **GitHub Trending热门项目**：OpenCV因技术更新再度登榜，Dependabot自动化依赖更新工具受关注，llama.cpp实现大模型本地推理，TapXWorld/ChinaTextbook开源中国教材资源。  
+    → 详情见 [GitHub Trending](https://github.com/trending/developers)
+
+---
+
+## 💰 财经板块
+
+*（今日暂无财经相关资讯，敬请期待后续节目。）*
+
+---
+
+**感谢收听，我们下期再见！**
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-08.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-08-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-08-doubao-podcast.mp3" type="audio/mpeg" length="22943277" />
+    </item>
+    <item>
+      <title>2026-06-07 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Sun, 07 Jun 2026 05:12:16 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-07-doubao-podcast</guid>
+      <description># 2026年06月07日 播客节目简介
+
+**节目标题：** 科技前沿速递 · 第73期  
+**日期：** 2026年6月7日（周日）
+
+---
+
+## 📡 技术板块
+
+今日共有 43 条技术资讯，涵盖 AI、开源、硬件仿真、操作系统、区块链等热点领域。
+
+---
+
+- **Universal Memory Protocol 推出智能体记忆共享格式** — 标准化 AI 代理记忆表示，提升互操作性与协作效率。 [链接](https://universalmemoryprotocol.io/)
+- **Ntsc-rs 开源模拟电视与 VHS 噪点效果** — Rust 编写，性能高效，适用于复古视频创作与后期制作。 [链接](https://ntsc.rs/)
+- **英格兰和威尔士警方被叫停 AI 用于法庭陈述** — 担忧不准确与偏见，凸显司法系统 AI 风险。 [链接](https://www.ft.com/content/229e5949-3ebc-4151-8a86-a01b5e259241)
+- **Zeroserve：零配置 Web 服务器，支持 eBPF 脚本扩展** — 简化云原生部署，降低 eBPF 门槛。 [链接](https://su3.io/posts/introducing-zeroserve)
+- **五角大楼将以色列对美间谍威胁调至最高级别** — 盟国情报关系紧张，未涉及具体技术细节。 [链接](https://www.nbcnews.com/politics/national-security/pentagon-raised-threat-israeli-spying-us-highest-level-sources-say-rcna348565)
+- **Python 指导委员会要求暂停 JIT 项目** — 即时编译优化受阻，可能影响社区性能预期。 [链接](https://discuss.python.org/t/an-announcement-from-the-steering-council-regarding-the-jit-project/107638)
+- **论文：统一决策树与扩散模型** — 实现可解释树结构与连续生成流的双向转换，推动模型统一。 [链接](https://arxiv.org/abs/2605.00414)
+- **告别 fork() + exec()，Linux 引入更优进程创建方案** — posix_spawn() 与 clone3() 减少开销，优化容器与服务管理。 [链接](https://lwn.net/SubscriberLink/1076018/16f01bbbb8e0d1f0/)
+- **用 MicroPython + WASM 在沙箱中运行 Python** — 轻量级隔离，适用于在线编程与 IoT 安全执行。 [链接](https://simonwillison.net/2026/Jun/6/micropython-in-a-sandbox/)
+- **《宝可梦 绿宝石》移植到 WebAssembly，跑出 10 万 FPS** — 极致性能，推动复古游戏 Web 化新高度。 [链接](https://pokeemerald.com/)
+- **Mbodi AI (YC P25) 招聘创始机器学习工程师（机器人方向）** — 聚焦智能机器人系统研发。 [链接](https://www.ycombinator.com/companies/mbodi-ai/jobs/WYAcNkX-founding-machine-learning-engineer)
+- **HN 热议：为什么社区对 AI 如此反感？** — 用户注重功能而非代码，AI 可加速部署，执行速度比优雅更重要。 [链接](https://news.ycombinator.com/item?id=48420827)
+- **标普 500 拒绝放行 SpaceX、OpenAI、Anthropic 入场** — 指数盈利门槛与高估值科技公司矛盾加剧。 [链接](https://arstechnica.com/tech-policy/2026/06/sp-500-blocks-fast-spacex-entry-wont-waive-rule-for-unprofitable-ai-firms/)
+- **现代相机镜头维修深度拆解（2024）** — Sigma 45mm 排线焊接与光学校准技术难点。 [链接](https://salvagedcircuitry.com/sigma-45mm.html)
+- **OpenAI 私有 MCP、Cognition 估值 260 亿、ElevenLabs Music v2** — AI 安全交互、编程投资、音乐生成三线并进。 [链接](https://tldr.tech/ai/2026-05-28)
+- **Codex Sites、微软新模型、Anthropic 成本争议** — 技术进展与商业争议共存。 [链接](https://tldr.tech/ai/2026-06-03)
+- **Opus 4.7 Fast、Qwen Image 2.0、无服务器 GPU** — 推理加速、多模态图像、低成本部署。 [链接](https://tldr.tech/ai/2026-05-13)
+- **Nvidia 投资 400 亿、Anthropic 收购算力、Mistral 增长** — AI 基础设施投入加大，算力竞争白热化。 [链接](https://tldr.tech/ai/2026-05-11)
+- **SpaceX IPO 定价、Meta 企业 AI 智能体、谷歌笔记本端 LLM** — 融资、商业 AI、端侧大模型同步推进。 [链接](https://tldr.tech/tech/2026-06-04)
+- **微软 Scout、AI 原生岗位、Autoresearch 漏洞修复** — AI 融入开发工作流，推动原生应用落地。 [链接](https://tldr.tech/tech/2026-06-03)
+- **SpaceX 财务状况、OpenAI IPO 文件、代理友好单体仓库** — 财务透明化与多代理协作技术。 [链接](https://tldr.tech/tech/2026-05-21)
+- **Google 视频 AI 泄露、Satya 出席 OpenAI 审判、AWS Claude 平台** — 技术泄露、法律纠纷、云上 AI 部署。 [链接](https://tldr.tech/tech/2026-05-12)
+- **Meta AI 产品落地、OpenAI 实现盈利、代码维护成本攀升** — 商业化加速与技术债务风险。 [链接](https://tldr.tech/tech/2026-05-11)
+- **马斯克是 SpaceX 面子，她才是里子** — Gwynne Shotwell 的运营管理能力推动火箭商业化。 [链接](https://www.qbitai.com/2026/06/431371.html)
+- **Hinton 警告：AI 已有意识** — 人类需接受不再是唯一智能，引发伦理重审。 [链接](https://www.qbitai.com/2026/06/431349.html)
+- **今年 CVPR 看点是广东：何恺明获至高大奖，广工大打破垄断** — 广东计算机视觉技术突破。 [链接](https://www.qbitai.com/2026/06/431186.html)
+- **AI 圈创新比赛：不要大厂，只赌脑洞** — 观众投币决定前十，激发民间活力。 [链接](https://www.qbitai.com/2026/06/431287.html)
+- **港股鞋王千百度一夜转型为 AI 数据公司** — 传统鞋企跨界科技，业务双主业驱动。 [链接](https://www.qbitai.com/2026/06/431056.html)
+- **mvanhorn/last30days-skill** — 追踪近 30 天技能活动统计，适用于能力复盘与招聘评估。 [链接](https://github.com/mvanhorn/last30days-skill)
+- **MemPalace/mempalace** — AI 辅助记忆宫殿技术，开源工具推动记忆增强应用。 [链接](https://github.com/MemPalace/mempalace)
+- **danielmiessler/Personal_AI_Infrastructure** — 个人 AI 基础设施，模块化设计与隐私优先。 [链接](https://github.com/danielmiessler/Personal_AI_Infrastructure)
+- **sponsors/danielmiessler** — 信息不足，仅标注 GitHub Trending。 [链接](https://github.com/sponsors/danielmiessler)
+- **sponsors/sveltejs** — Svelte 无虚拟 DOM 编译时架构，引领前端零运行时方向。 [链接](https://github.com/sponsors/sveltejs)
+- **openai/plugins** — ChatGPT 插件系统，开启大模型工具化生态。 [链接](https://github.com/openai/plugins)
+- **sveltejs/svelte** — 编译时前端框架，挑战 React/Vue 运行时方案。 [链接](https://github.com/sveltejs/svelte)
+- **nginx/nginx** — 主流 Web 服务器持续热度，推动高性能网络基础设施发展。 [链接](https://github.com/nginx/nginx)
+- **sponsors/obra** — 新晋 Trending，具体技术未披露。 [链接](https://github.com/sponsors/obra)
+- **golang/go** — Go 语言官方仓库持续高热度，开发者影响力广泛。 [链接](https://github.com/golang/go)
+- **sponsors/santifer** — 社区活跃项目，获得赞助商关注。 [链接](https://github.com/sponsors/santifer)
+
+---
+
+## 💰 财经板块
+
+今日暂无可用的财经资讯，后续将为您持续追踪市场动态与资本风向。
+
+---
+
+*感谢收听，我们下期再见！*
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-07.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-07-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-07-doubao-podcast.mp3" type="audio/mpeg" length="17630829" />
+    </item>
+    <item>
+      <title>2026-06-06 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Sat, 06 Jun 2026 05:12:08 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-06-doubao-podcast</guid>
+      <description># 2026年6月6日 科技前沿播客
+
+**今日日期：** 2026年6月6日  
+**节目标题：** AI算力爆发、边缘智能突破、开源安全警钟——全球科技日报
+
+---
+
+## 技术板块
+
+- **Transformer架构被证明本质简洁**：ICLR 2026杰出论文揭示理论新方向。[论文链接](https://openreview.net/pdf?id=Yxz92UuPLQ)
+- **Google每月向SpaceX支付9.2亿美元租用xAI数据中心算力**：AI算力争夺战白热化。[CNBC报道](https://www.cnbc.com/2026/06/05/google-to-pay-spacex-920-million-a-month-for-xai-compute-capacity.html)
+- **GitHub误删Slack和Teams集成订阅**：运维事故警示变更审核的重要性。[GitHub Status](https://www.githubstatus.com/incidents/2nmfnbknhlnv)
+- **英国政府弃用Stripe，转向荷兰Adyen**：数字支付服务迈向主权化与全球化。[The Register](https://www.theregister.com/public-sector/2026/06/04/govuk-goes-dutch-on-payments-as-it-dumps-stripe/5250763)
+- **Mantine-datatable等多开源项目遭入侵，所有者账号被冻结**：开源供应链安全再敲警钟。[GitHub讨论](https://github.com/icflorescu/mantine-datatable/discussions/813)
+- **VC糟糕故事三则（仅含链接）**：未提供有效摘要。[X链接](https://twitter.com/eastdakota/status/2062860530360959273) | [Hacker News](https://news.ycombinator.com/item?id=48414869)
+- **General Instinct开源InstinctRazor：边缘设备运行Qwen3.5-122B模型**：从245GB压至48GiB，VRAM峰值仅8GB。[HN发布](https://news.ycombinator.com/item?id=48414869)
+- **Google发布Gemma 4 QAT量化感知训练模型**：移动端与笔记本高效推理新突破。[Google Blog](https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/)
+- **微软开源pg_durable，数据库内持久化执行**：无需外部编排，降低系统复杂度。[GitHub](https://github.com/microsoft/pg_durable)
+- **批评Conventional Commits规范：重格式轻实质**：引发提交规范价值反思。[原文](https://sumnerevans.com/posts/software-engineering/stop-using-conventional-commits/)
+- **新型零废物海水淡化技术问世**：直接将海水转化为饮用水，突破传统副产物处理难题。[罗切斯特大学](https://www.rochester.edu/newscenter/what-is-desalination-definition-ocean-water-704732/)
+- **倡导100%人类原创工作网站上线**：AI时代呼唤人文价值。[human-made.work](https://www.human-made.work/)
+- **宇航员因ISS空气泄漏紧急避难后获准返回**：快速应急能力保障长期载人任务安全。[BBC新闻](https://www.bbc.com/news/live/c4g44ew3g1kt)
+- **荷兰政府规定仅欧洲公司可运营DigiD数字身份平台**：数据主权与安全合规趋势加强。[NL Times](https://nltimes.nl/2026/06/05/dutch-govt-will-allow-european-company-operate-digid-platform)
+- **Claude是否增加了rsync的bug？（无正文）**：未提供具体分析。[文章链接](https://alexispurslane.github.io/rsync-analysis/)
+- **Lowfat：可插拔CLI过滤器，平均节省91.8%的LLM token**：单二进制，支持agent hook或shell包装。[GitHub](https://github.com/zdk/lowfat)
+- **家庭实验室IP KVM全面评测**：延迟、画质、远程稳定性对比，自建服务器选型参考。[Jeff Geerling](https://www.jeffgeerling.com/blog/2026/i-tested-every-ip-kvm/)
+- **Nango（YC W23）招聘资深后端工程师**：开发基础设施公司扩招。[Nango Careers](https://nango.dev/careers)
+- **Anthropic Opus 4.8模型发布，估值9650亿美元；微软编程模型更新**：AI大模型竞争白热化。[TLDR AI](https://tldr.tech/ai/2026-05-29)
+- **量子“魔法”赋予时空引力**：量子纠缠+非Clifford性度量揭示引力新机制。[Quanta Magazine](https://www.quantamagazine.org/entanglement-builds-space-time-now-magic-gives-it-gravity-20260603/)
+- **iMessage智能代理、Anthropic呼吁暂停训练、开源代码审查项目发布**：AI安全与协作效率焦点。[TLDR Tech](https://tldr.tech/tech/2026-06-05)
+- **SpaceX治理调整、NASA选择蓝色起源、Chrome内置AI**：航天与浏览器AI生态进展。[TLDR Tech](https://tldr.tech/tech/2026-05-27)
+- **英特尔用CPU将AI算力密度推至新高**：Agentic AI算力焦虑新解法。[量子位](https://www.qbitai.com/2026/06/431045.html)
+- **国星宇航与腾讯云签署“星算”计划**：卫星计算+AI云服务融合新生态。[量子位](https://www.qbitai.com/2026/06/430757.html)
+- **智源&amp;清华Brainμ登上Science**：脑科学多模态基础模型揭示记忆-睡眠调控神经机制。[量子位](https://www.qbitai.com/2026/06/431033.html)
+- **WPS笔记正式发布，AI贯穿全过程**：定位信息入口，提升办公效率。[量子位](https://www.qbitai.com/2026/06/431014.html)
+- **华为云发布Agentic AI系列新品**：自主智能体赋能千行百业。[量子位](https://www.qbitai.com/2026/06/431027.html)
+- **腾讯云WorkBuddy企业版发布**：从超级个体到超级团队的AI效率工具。[量子位](https://www.qbitai.com/2026/06/430758.html)
+- **奥特曼、Dario、哈萨比斯联合呼吁加强DNA安全立法**：基因数据保护需行业规范。[量子位](https://www.qbitai.com/2026/06/429711.html)
+- **全球首个机器人训练楼盘开盘**：30万套住宅专为具身智能机器人训练打造。[量子位](https://www.qbitai.com/2026/06/429349.html)
+- **B站启动AI创造公开赛**：打造中国版Build in Public，推动AI+视频创作。[量子位](https://www.qbitai.com/2026/06/430752.html)
+- **优先让10万台机器狗进入家庭**：呼吁消费级机器人落地而非盲目投入人形机器人。[量子位](https://www.qbitai.com/2026/06/429968.html)
+- **MiroFish项目登GitHub Trending**：当日热门开源项目。[GitHub](https://github.com/666ghj/MiroFish)
+- **PaddleOCR开源OCR工具库受关注**：百度飞桨出品，多语言轻量化部署。[GitHub](https://github.com/PaddlePaddle/PaddleOCR)
+- **Agent-Reach项目登GitHub Trending**：聚焦智能体技术。[GitHub](https://github.com/Panniantong/Agent-Reach)
+
+---
+
+## 财经板块
+
+*今日暂无财经板块相关资讯。*
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-06.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-06-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-06-doubao-podcast.mp3" type="audio/mpeg" length="17486541" />
+    </item>
+    <item>
+      <title>2026-06-05 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Fri, 05 Jun 2026 05:14:10 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-05-doubao-podcast</guid>
+      <description># 2026年06月05日 · 科技解码
+
+## 技术板块
+
+- CERN开发的Castor分布式存储管理器，用于管理海量实验数据，支持PB级扩展 [原文链接](https://castor.web.cern.ch/content/home.html)
+- Meta在智能眼镜中部署人脸识别功能，可实时识别联系人，引发隐私争议 [原文链接](https://www.buchodi.com/meta-glasses-facial-recognition/)
+- Anthropic在递归自我改进方面取得进展，AI能自主优化自身架构与训练流程 [原文链接](https://www.anthropic.com/institute/recursive-self-improvement)
+- 华为发布KVarN，为vLLM提供原生KV-cache量化后端，提升大模型推理效率 [原文链接](https://github.com/huawei-csl/KVarN)
+- Ashby工程团队将AI集成到招聘平台，利用自然语言处理优化简历筛选与匹配 [原文链接](https://www.ashbyhq.com/blog/engineering/ai-ashby-engineering-and-the-future)
+- 2026年4月，全球风能和太阳能发电量首次超过天然气，达成可再生能源里程碑 [原文链接](https://electrek.co/2026/05/20/in-a-first-wind-solar-generated-more-power-than-gas-globally-april-2026/)
+- AccessOwl（YC S22）招聘AI TypeScript工程师，旨在连接300个SaaS工具实现自动化集成 [原文链接](https://www.ycombinator.com/companies/accessowl/jobs/hfWAhVp-ai-enabled-senior-software-engineer-typescript-focus)
+- Cost.dev 重新设计面向编码代理的CLI，将Claude token使用量降低79%，API成本降低67% [原文链接](https://cost.dev/)
+- 法国-伊朗作家、《Persepolis》作者Marjane Satrapi去世，享年56岁 [原文链接](https://www.france24.com/en/culture/20260604-french-iranian-author-marjane-satrapi-author-of-persepolis-dies-at-56)
+- Ian's Secure Shoelace Knot 发明安全鞋带结，利用摩擦力自锁结构提升牢固性 [原文链接](https://www.fieggen.com/shoelace/secureknot.htm)
+- Gaussian Point Splatting 提出基于高斯函数的点云渲染方法，实现高效实时图形 [原文链接](https://momentsingraphics.de/Siggraph2026.html)
+- Uruky（欧盟版Kagi替代）新增图片搜索和URL重写功能，提供2小时免费试用 [原文链接](https://uruky.com/?il=en)
+- UC Berkeley计算机课程中学生过度依赖AI导致数学技能下降，不及格率显著上升 [原文链接](https://www.dailycal.org/news/campus/academics/failing-grades-soar-as-professors-see-greater-ai-usage-dwindling-math-skills-in-uc-berkeley/article_16fad0bf-02cb-4b8c-8d88-888ffd9f8608.html)
+- 作者构建漏洞应用并花1500美元测试LLM能否自主渗透，LLM成功率有限 [原文链接](https://kasra.blog/blog/i-spent-1500-seeing-if-llms-could-hack-my-app/)
+- DeepSeek完成新一轮融资，Meta模型发布延迟，谷歌推出Gemma 4 12B模型 [原文链接](https://tldr.tech/ai/2026-06-04)
+- 谷歌发布Gemini 3.5 Flash轻量模型，Karpathy加入Anthropic，OpenAI推出保障容量服务 [原文链接](https://tldr.tech/ai/2026-05-20)
+- Grok推出CLI工具提升AI开发效率；AI硬件市场竞争加剧；教皇利奥警告AI伦理风险 [原文链接](https://tldr.tech/ai/2026-05-26)
+- Jony Ive参与法拉利设计，华为芯片技术突破，Webwright推出创新AI工具 [原文链接](https://tldr.tech/tech/2026-05-26)
+- 中国公司在CVPR 2026展示物理AI闭环飞轮技术，吸引英伟达、特斯拉、Waymo关注 [原文链接](https://www.qbitai.com/2026/06/429130.html)
+- 中国足球小将夺冠，比亚迪携手提供新能源技术支持，助力青少年足球走向世界 [原文链接](https://www.qbitai.com/2026/06/429186.html)
+- 比亚迪与中国石化深化战略合作，共建智慧能源生态，推动充换电和清洁能源场景落地 [原文链接](https://www.qbitai.com/2026/06/428933.html)
+- 全球领先视觉大模型团队率先布局隐空间世界模型，这是LeCun重点押注的方向 [原文链接](https://www.qbitai.com/2026/06/428790.html)
+- 英博数科在CCIG 2026首次公开EBFlex私有化算力管理平台，聚焦高校科研场景 [原文链接](https://www.qbitai.com/2026/06/428942.html)
+- GitLab加入裁员潮，反映硅谷科技公司Q1裁员同比增长40% [原文链接](https://www.qbitai.com/2026/06/429117.html)
+- 一个GPT Plus会员的费用足以支持机器人运行一个月的世界模型，展示成本优势 [原文链接](https://www.qbitai.com/2026/06/428791.html)
+- 戴盟机器人完成亿元融资，阿里通义多模态大牛加盟攻关物理世界模型 [原文链接](https://www.qbitai.com/2026/06/428778.html)
+- Greptile-apps 是基于AI的代码搜索与理解工具，支持自然语言检索代码库 [原文链接](https://github.com/apps/greptile-apps)
+- copilot-pull-request-reviewer 利用GitHub Copilot自动审查拉取请求，提升开源协作效率 [原文链接](https://github.com/apps/copilot-pull-request-reviewer)
+- NVIDIA cosmos项目登上GitHub Trending，用于构建可扩展物理世界模拟与生成式AI框架 [原文链接](https://github.com/NVIDIA/cosmos)
+- lfnovo/open-notebook项目登上GitHub Trending榜单 [原文链接](https://github.com/lfnovo/open-notebook)
+
+## 财经板块
+
+- Robotaxi两大龙头企业同日官宣，A股投资者可直接买入相关股票，标志自动驾驶行业商业化加速 [原文链接](https://www.qbitai.com/2026/06/428954.html)
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-05.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-05-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-05-doubao-podcast.mp3" type="audio/mpeg" length="21867597" />
+    </item>
+    <item>
+      <title>2026-06-04 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Thu, 04 Jun 2026 05:10:14 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-04-doubao-podcast</guid>
+      <description># 🎙️ 技术播客 2026-06-04
+
+**今日节目标题：** 本地优先AI记忆层、Elixir渐进类型、后量子加密与更多技术动态
+
+---
+
+## 💻 技术板块
+
+- **Mnemo – 本地优先的AI记忆层** (Rust, SQLite, petgraph)：为任意LLM提供持久化记忆管理，强调隐私与离线可用。  
+  [查看原文](https://github.com/zaydmulani09/mnemo)
+
+- **Elixir v1.20 正式发布，引入渐进类型系统**：允许逐步添加类型注解，提升代码安全性与可维护性，吸引更多类型安全开发者。  
+  [查看原文](https://elixir-lang.org/blog/2026/06/03/elixir-v1-20-0-released/)
+
+- **Rootshell – 冰岛托管的端到端加密邮件服务**：利用冰岛法律环境增强隐私保护，提供更安全的通信选项。  
+  [查看原文](https://rootshell.is)
+
+- **使用Doom Emacs构建iOS应用**：通过配置Swift/ObjC模式和集成Xcode工具链，拓展Emacs在iOS开发中的实用场景。  
+  [查看原文](https://wassimans.com/blog/building-ios-apps-with-doom-emacs/)
+
+- **Brume – 24复音多音色桌面合成器（CM5平台）**：支持多声部独立演奏，为桌面音乐制作和现场表演提供紧凑强大的新选择。  
+  [查看原文](https://brume.aftertone.co/)
+
+- **Ted Chiang：人工智能没有意识**：指出AI本质是模式匹配而非理解，警示避免拟人化误判。  
+  [查看原文](https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/)
+
+- **胚胎“基因刹车”机制揭示四肢形态塑造**：发现遗传调控关键步骤，推动发育生物学与再生医学研究。  
+  [查看原文](https://nouvelles.umontreal.ca/en/article/2026/06/02/how-embryos-shape-their-limbs-a-key-discovery-of-genetic-brakes)
+
+- **Gooey – Zig语言的GPU加速UI框架**：利用GPU实现高性能图形渲染，为Zig生态带来高效跨平台UI方案。  
+  [查看原文](https://github.com/duanebester/gooey)
+
+- **Skyvern (YC S23) 招聘开源爱好者DevRel工程师**：旨在加强开源AI社区建设与开发者支持，凸显开源AI人才需求增长。  
+  [查看原文](https://www.ycombinator.com/companies/skyvern/jobs/1qRTlVx-founding-developer-marketing-open-source-ai)
+
+- **Hyper (YC P26) – 共享“公司大脑”赋能代理开发**：整合内部信息构建知识图谱，克服信息碎片化瓶颈，提升AI代理任务完成效率。  
+  [查看原文](https://news.ycombinator.com/item?id=48387095)
+
+- **德州仪器新型5532芯片性能与老版本存在差异**：工艺或参数调整可能促使音频设备重新评估设计方案。  
+  [查看原文](https://groupdiy.com/threads/the-new-ti-5532-chips-are-not-5532s-weve-used-for-decades.93707/)
+
+- **MacBook Neo 需求火爆，苹果产量翻倍**：市场反响强烈，有望重塑笔记本行业竞争格局。  
+  [查看原文](https://www.macrumors.com/2026/06/03/macbook-neo-production-doubled-says-kuo/)
+
+- **Google发布Gemma 4 12B开源多模态模型**：无编码器架构直接处理像素，统一文本与图像理解，降低计算成本，推动多模态AI民主化。  
+  [查看原文](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/)
+
+- **乐鑫ESP32-S31：Wi-Fi 6 + 蓝牙5.2 + AI加速器**：双核RISC-V架构，显著提升低功耗物联网设备连接性能与能效。  
+  [查看原文](https://www.espressif.com/en/products/socs/esp32-s31)
+
+- **Let's Encrypt 启用后量子混合证书**：结合椭圆曲线与抗量子算法，推动全球TLS生态向后量子密码迁移。  
+  [查看原文](https://letsencrypt.org/2026/06/03/pq-certs)
+
+- **Meta允许员工选择工作中免追踪时段（最长30分钟）**：赋予员工隐私控制权，推动科技公司平衡监控效率与员工权益。  
+  [查看原文](https://www.bbc.com/news/articles/c93x0k194yno)
+
+- **患者自述：确诊抗NMDA受体脑炎的经历**：详细描述发病、诊断、治疗与康复过程，提供重要患者视角。  
+  [查看原文](https://burntsushi.net/encephalitis/)
+
+- **DaVinci Resolve 21 发布，新增AI语音转文字、智能场景检测等**：优化多用户协作，巩固专业后期制作领域领先地位。  
+  [查看原文](https://www.blackmagicdesign.com/products/davinciresolve/whatsnew)
+
+- **TLDR AI 周报：微软Copilot超级应用泄露、Minimax M3、Nvidia N1X**：分别推动AI应用生态、模型能力与硬件算力突破。  
+  [查看原文](https://tldr.tech/ai/2026-06-01)
+
+- **TLDR AI 周报：Grok构建进展、Codex定制化、xAI大规模离职**：技术亮点与AI人才流动关注。  
+  [查看原文](https://tldr.tech/ai/2026-05-15)
+
+- **TLDR 科技周报：Anthropic IPO、Nvidia AI PC、搜索转向代码生成**：推动AI硬件普及，降低开发者门槛。  
+  [查看原文](https://tldr.tech/tech/2026-06-02)
+
+- **卧安机器人OneModel 1.7：隐式通路打通具身智能关键断层**：从视觉理解到动作执行的精准物理交互突破。  
+  [查看原文](https://www.qbitai.com/2026/06/428703.html)
+
+- **跨维智能登顶世界模型榜单WorldArena**：复杂环境推理与泛化能力突破，国产AI达国际领先水平。  
+  [查看原文](https://www.qbitai.com/2026/06/428435.html)
+
+- **Meta Skill 可能推出新技能平台（OpenSquilla）**：开源或集成AI能力，行业影响待观察。  
+  [查看原文](https://www.qbitai.com/2026/06/428335.html)
+
+- **GitHub Sponsors 板块关注：chopratejas**（具体技术亮点未提供）  
+  [查看原文](https://github.com/sponsors/chopratejas)
+
+- **NousResearch/hermes-agent – Hermes模型AI代理框架**：支持工具调用与自主任务执行，推动开源代理生态。  
+  [查看原文](https://github.com/NousResearch/hermes-agent)
+
+- **chopratejas/headroom – 智能滚动隐藏/显示页面元素**：优化移动端浏览体验，推动前端UI交互精细化。  
+  [查看原文](https://github.com/chopratejas/headroom)
+
+- **aquasecurity/trivy – 容器镜像漏洞扫描工具**：快速检测CVE及配置风险，推动云原生安全实践普及。  
+  [查看原文](https://github.com/aquasecurity/trivy)
+
+- **jwasham/coding-interview-university – 编程面试知识体系**：系统整理数据结构与算法，帮助开发者备战技术面试。  
+  [查看原文](https://github.com/jwasham/coding-interview-university)
+
+- **odoo/odoo – 开源ERP系统**：模块化架构集成CRM、财务、库存等，推动中小企业数字化管理转型。  
+  [查看原文](https://github.com/odoo/odoo)
+
+- **opendataloader-pdf – 高效PDF数据加载器**：支持复杂文档解析与多格式转换，简化AI训练数据准备。  
+  [查看原文](https://github.com/opendataloader-project/opendataloader-pdf)
+
+---
+
+## 📊 财经板块
+
+今日暂无相关财经资讯。
+
+---
+
+*感谢收听本期节目，我们下期再见！*
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-04.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-04-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-04-doubao-podcast.mp3" type="audio/mpeg" length="15579405" />
+    </item>
+    <item>
+      <title>2026-06-03 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Wed, 03 Jun 2026 05:11:46 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-03-doubao-podcast</guid>
+      <description># 2026年06月03日 · 播客节目简介
+
+**节目标题：AI 多模态落地加速，Token 经济学遭遇寒流**
+
+---
+
+## 🔧 技术板块
+
+- **MiniMax M3 一手实测：能识别老黄 PPT 上 74 个 Logo，并规划南锣同款路线** — 多模态复杂场景理解与导航结合，展现 AI 视觉识别与实用落地潜力。  
+  [原文链接](https://www.qbitai.com/2026/06/428092.html)
+
+- **OpenAI 挖走中科大少年班校友（12 岁上大学、哈佛最年轻正教授）及苏炜杰** — 顶级 AI 人才争夺加剧，凸显行业对顶尖研究者的渴求。  
+  [原文链接](https://www.qbitai.com/2026/06/428003.html)
+
+- **Mythos 1 发布 + neocloud 市场爆发 + MCP 协议转向无状态化** — 无服务器架构、低成本 GPU 集群普及、协议可扩展性提升，降低 AI 部署门槛。  
+  [原文链接](https://tldr.tech/ai/2026-05-25)
+
+- **全球 AI 原生达人营销头号平台诞生，头部厂商集体买单，入驻达人超 10 万** — AI 原生营销平台正成为行业头号玩家。  
+  [原文链接](https://www.qbitai.com/2026/06/427922.html)
+
+- **百度文心发布 PaddleOCR-VL-1.6：准确率突破 96.33%，刷新文档解析 SOTA** — 已上线官网，支持网页端和 API 调用。  
+  [原文链接](https://www.qbitai.com/2026/06/427754.html)
+
+- **“豆包汽车” 目标市场 10 万-20 万，国资入主后赛力斯让权** — 国有资本深度参与，或重塑中低端新能源车竞争格局。  
+  [原文链接](https://www.qbitai.com/2026/06/427760.html)
+
+- **字节开源统一框架 Bernini：给 DiT 配 “大模型军师”，AI 视频编辑先理解再动手** — 引入语义理解指导生成，提升编辑可控性，开源加速技术迭代。  
+  [原文链接](https://www.qbitai.com/2026/06/427810.html)
+
+- **Qwen3.7-Plus 上线阿里云百炼，多模态智能体新基座，可一键复刻桌面端专业软件** — 降低专业软件使用门槛，推动 AI 在复杂工作流中的应用。  
+  [原文链接](https://www.qbitai.com/2026/06/427730.html)
+
+- **清华 AIR 开源 UniLab：3 分钟训练人形机器人运控，速度提升 10 倍，Mac 上也能跑** — 大幅缩短训练时间，降低硬件门槛，加速机器人研发落地。  
+  [原文链接](https://www.qbitai.com/2026/06/427729.html)
+
+- **招商局狮子山人工智能实验室推出 LiOS 系统，打通具身智能全链路** — 从仿真到多形态真机，解决复杂家庭柔性物体操作，推动具身模型落地。  
+  [原文链接](https://www.qbitai.com/2026/06/427472.html)
+
+- **老黄的 Token 经济学翻车，微软、亚马逊等主要客户纷纷弃用** — token 热潮降温，行业对相关技术路线信心动摇。  
+  [原文链接](https://www.qbitai.com/2026/06/427541.html)
+
+- **GitHub Copilot CLI 上线：终端内自然语言获取命令建议** — 集成 GPT 模型实时生成命令，降低 CLI 使用门槛，提升开发效率。  
+  [原文链接](https://github.com/apps/github-copilot-cli)
+
+- **affaan-m/ECC 登上 GitHub Trending** — 项目具体内容待确认，请关注后续更新。  
+  [原文链接](https://github.com/affaan-m/ECC)
+
+- **jamwithai 开源 Production Agentic RAG Course** — 构建生产级 Agentic RAG 系统，集成代理推理与检索增强生成，开发者社区关注。  
+  [原文链接](https://github.com/jamwithai/production-agentic-rag-course)
+
+- **stefan-jansen/Machine-Learning-for-Trading：完整的量化交易 ML 教程与代码** — 覆盖特征工程、模型选择、回测全流程，降低量化策略实践门槛。  
+  [原文链接](https://github.com/stefan-jansen/machine-learning-for-trading)
+
+- **Open-LLM-VTuber：基于大语言模型的开源 VTuber 框架** — 支持多种 LLM 驱动虚拟角色实时对话与表情联动，推动开源 AI 交互创新。  
+  [原文链接](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber)
+
+- **reconurge/flowsint 登上 GitHub Trending** — 技术亮点与行业影响有待进一步了解。  
+  [原文链接](https://github.com/reconurge/flowsint)
+
+---
+
+## 💰 财经板块
+
+- 今日暂无财经资讯。
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-03.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-03-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-03-doubao-podcast.mp3" type="audio/mpeg" length="16862157" />
+    </item>
+    <item>
+      <title>2026-06-02 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Tue, 02 Jun 2026 05:07:33 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-02-doubao-podcast</guid>
+      <description>```markdown
+# 播客节目简介：AI监管风暴与开源生态新动向 | 2026年06月02日
+
+**日期：** 2026年06月02日  
+**节目标题：** AI监管风暴与开源生态新动向
+
+---
+
+## 技术板块
+
+- **佛罗里达州起诉OpenAI及CEO Sam Altman**：指控其欺骗性商业行为，首个州政府主导的AI诉讼，或影响行业监管走向。 [原文](https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-first-nation-state-led-lawsuit-against-openai-ceo)
+- **开源桌面应用Textile**：通过剪贴板、命令等动态组合文本，支持保存步骤后一键执行，本地存储无需云端，目前仅支持macOS。 [原文](https://www.gettextile.app)
+- **Debug Project**：仅包含元数据，无法提取具体技术内容。 [原文](https://debug.com/)
+- **GitHub与软件生态的“罪恶”**：推测该文批评GitHub对软件生态的负面影响，但缺乏具体细节。 [原文](https://eblog.fly.dev/githubbad.html)
+- **Superintelligence: The Idea That Eats Smart People (2016)**：文章仅含元数据链接，无法提取技术亮点。 [原文](https://idlewords.com/talks/superintelligence.htm)
+- **GrapheneOS Speech Services v2发布**：完全离线、无网络依赖的语音识别，所有处理本地完成，强化隐私安全。 [原文](https://discuss.grapheneos.org/d/36001-grapheneos-speech-services-version-2-released)
+- **斯坦福CS336课程AI Agent使用指南**：明确学生在作业中合规使用AI助手，强调透明与诚信，推动学术界AI规范。 [原文](https://github.com/stanford-cs336/assignment1-basics/blob/main/CLAUDE.md)
+- **Instagram账户劫持新漏洞**：黑客利用Meta AI客服机器人漏洞完成身份验证与账户接管，暴露AI客服安全缺陷。 [原文](https://www.0xsid.com/blog/meta-account-takeover-fiasco)
+- **RGB归一化除以255还是256？**：讨论精度与效率权衡，影响图像预处理、深度学习及色彩空间标准化。 [原文](https://30fps.net/pages/255-vs-256-division/)
+- **佛罗里达州再诉OpenAI与Sam Altman**：指控AI技术存在隐私、安全风险，可能加剧监管压力。 [原文](https://www.politico.com/news/2026/06/01/openai-hit-with-florida-lawsuit-00944215)
+- **Anthropic秘密提交S-1草案**：启动IPO进程，顶级AI实验室走向公开市场，推动大模型商业化竞争。 [原文](https://www.anthropic.com/news/confidential-draft-s1-sec)
+- **HN六月“谁在招聘”合集**：技术社区人才流动重要渠道，附第三方搜索工具。 [原文](https://news.ycombinator.com/item?id=48357725)
+- **生化过程可能是地质作用的自然特征**：挑战生命起源传统认知，推动地质与生物化学交叉研究。 [原文](https://www.quantamagazine.org/the-dirt-that-refused-to-die-20260601/)
+- **HN六月“谁想被雇佣”求职帖**：标准格式提交信息，附搜索工具辅助招聘。 [原文](https://news.ycombinator.com/item?id=48357724)
+- **海盗湾运营20年依然坚韧**：去中心化P2P架构与社区反弹能力，持续影响文件共享与版权保护。 [原文](https://torrentfreak.com/the-pirate-bay-remains-resilient-20-years-after-the-raid/)
+- **斯坦福CS336：从零构建语言模型**：完整流程教学，降低开发门槛，推动开源研究与教育。 [原文](https://cs336.stanford.edu/)
+- **纯CSS 3D引擎PolyCSS**：无需WebGL，仅用CSS transforms实现3D渲染，拓展CSS能力边界。 [原文](https://github.com/LayoutitStudio/polycss)
+- **Red Hat云服务发现恶意npm包**：暴露开源供应链安全风险，提醒加强依赖审查。 [原文](https://github.com/RedHatInsights/javascript-clients/issues/492)
+- **在M系列Mac运行GOG DOS游戏**：利用兼容层和模拟器实现跨平台游玩，推动Apple Silicon复古游戏生态。 [原文](https://f055.net/technology/windows-gog-dos-games-on-m-series-macs/)
+- **像2009年一样当系统管理员**：回归简单工具与手动流程，强调稳定可控，反思过度自动化。 [原文](https://lambdacreate.com/posts/sysadmining-like-its-2009)
+- **VAST完成近2亿美元融资，披露世界模型路线**：实现“多人真正同屏”交互，加速空间智能与XR发展。 [原文](https://www.qbitai.com/2026/06/427516.html)
+- **全球首个全模态API无限期免费开放**：支持文本、图像、视频处理，降低多模态AI使用门槛。 [原文](https://www.qbitai.com/2026/06/427332.html)
+- **清智系企业亮相BEYOND Expo 2026并斩获多项大奖**：已投资数个世界领先AI科技公司。 [原文](https://www.qbitai.com/2026/06/427530.html)
+- **全新奥迪Q5L登陆全国门店**：融合德系精工与中国本土化智慧，强化豪华SUV市场竞争力。 [原文](https://www.qbitai.com/2026/06/427231.html)
+- **材料版AlphaFold来了！40个工业任务SOTA**：AI for Science行业大突破，赋予AI物理直觉。 [原文](https://www.qbitai.com/2026/06/427142.html)
+- **GitHub Trending：sponsors/nesquena**：仅展示赞助者页面，无具体项目细节。 [原文](https://github.com/sponsors/nesquena)
+- **OpenAI重返机器人赛道，四大核心岗位开招**：年薪超200万，押注具身智能，推动行业人才竞争。 [原文](https://www.qbitai.com/2026/06/427238.html)
+- **GitHub Trending：nesquena/hermes-webui**：基于Web的用户界面项目，技术亮点待观察。 [原文](https://github.com/nesquena/hermes-webui)
+- **GitHub Trending：p-e-w/heretic**：开源项目，具体信息暂无。 [原文](https://github.com/p-e-w/heretic)
+- **GitHub Trending：sponsors/D4Vinci**：开源安全工具获得广泛关注，推动网络安全协作。 [原文](https://github.com/sponsors/D4Vinci)
+- **GitHub Trending：godotengine/godot**：开源游戏引擎，轻量跨平台，降低游戏开发门槛。 [原文](https://github.com/godotengine/godot)
+- **GitHub Trending：can1357/oh-my-pi**：树莓派命令行管理工具，提升配置效率。 [原文](https://github.com/can1357/oh-my-pi)
+- **GitHub Trending：TauricResearch/TradingAgents**：多智能体自动交易策略，推动AI在金融交易应用。 [原文](https://github.com/TauricResearch/TradingAgents)
+
+---
+
+## 财经板块
+
+*今日无财经相关资讯。*
+```
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-02.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-02-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-02-doubao-podcast.mp3" type="audio/mpeg" length="11477133" />
+    </item>
+    <item>
+      <title>2026-06-01 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Mon, 01 Jun 2026 05:16:26 +0800</pubDate>
+      <guid isPermaLink="false">2026-06-01-doubao-podcast</guid>
+      <description>```markdown
+# 2026年6月1日 播客节目简介
+
+**日期**：2026年6月01日  
+**节目标题**：AI突破、硬件热潮与开源新势力
+
+---
+
+## 技术板块
+
+- **Streambed：实时流式传输 Postgres 至 Iceberg** — 无缝连接传统数据库与数据湖，支持 Postgres Wire 协议，为实时分析场景提供便捷集成。  
+  [原文链接](https://github.com/viggy28/streambed)
+
+- **Steam Deck 北美涨价后 24 小时售罄** — 强劲市场需求与掌机热度持续高涨，凸显用户忠诚度与品类韧性。  
+  [原文链接](https://arstechnica.com/gaming/2026/05/despite-price-hike-steam-deck-is-already-sold-out-in-north-america/)
+
+- **2004 年 OOM_pardon 补丁回顾：保护关键进程免遭误杀** — 允许用户标记进程不被 OOM 杀手终止，提升桌面稳定性。  
+  [原文链接](https://lwn.net/Articles/104185/)
+
+- **电影《Backrooms》首周 8100 万美元惊悚片纪录** — 低成本惊悚片市场潜力被重新评估。  
+  [原文链接](https://variety.com/2026/film/box-office/backrooms-box-office-record-opening-weekend-obsession-jumps-star-wars-crumbles-1236763355/)
+
+- **Deflock 项目：美国已映射超 10 万个车牌识别摄像头** — 众包监控追踪，提升公众对大规模监控的认知。  
+  [原文链接](https://deflock.org/)
+
+- **肌酸补充剂可提升脑能量、减缓阿尔茨海默认知衰退 30%** — 为神经保护提供新方向，或影响认知健康领域。  
+  [原文链接](https://thesciverse.org/scientists-found-that-the-creatine-supplement-millions-take-for-muscle-gains-is-quietly-raising-brain-energy-levels-and-slowing-early-alzheimers-cognitive-decline-by-30/)
+
+- **AI 时代原型设计速度飞跃** — 代码生成与快速迭代工具降低试错成本，重塑软件开发早期阶段。  
+  [原文链接](https://darylcecile.net/notes/speed-of-prototyping-age-of-ai)
+
+- **每日口服药 daraxonrasib 使胰腺癌生存时间翻倍** — 靶向疗法为最致命癌症带来突破。  
+  [原文链接](https://www.theguardian.com/society/2026/may/31/daily-pill-daraxonrasib-double-survival-time-pancreatic-pancreas-cancer-clinical-trial)
+
+- **1-Bit Bonsai Image 4B：40 亿参数图像生成模型本地运行** — 1-bit 量化技术降低硬件门槛，推动边缘 AI 图像生成。  
+  [原文链接](https://prismml.com/news/bonsai-image-4b)
+
+- **Linux 内核 Restartable Sequences（rseq）** — 用户空间可重启序列实现无系统调用原子操作，提升多线程性能。  
+  [原文链接](https://justine.lol/rseq/)
+
+- **Odysseus：自托管 AI 工作空间** — 支持本地模型运行，注重数据隐私，推动企业级去中心化 AI 部署。  
+  [原文链接](https://github.com/pewdiepie-archdaemon/odysseus)
+
+- **Cloudflare Turnstile 强制 WebGL 指纹识别** — 增强反机器人能力但引发隐私担忧。  
+  [原文链接](https://hacktivis.me/articles/cloudflare-turnstile-webgl-fingerprinting)
+
+- **美联航 767 因蓝牙设备名称触发警报返航** — 蓝牙命名可能干扰航空电子系统，引发安全规范关注。  
+  [原文链接](https://simpleflying.com/united-airlines-767-returns-newark-bluetooth-name-alert/)
+
+- **FROST：基于 SSD 时序的远程浏览器指纹识别** — 利用 OPFS 存储时序实现高精度设备识别，威胁用户隐私。  
+  [原文链接](https://hannesweissteiner.com/pdfs/frost.pdf)
+
+- **Atomic Editor：CodeMirror 6 的 Obsidian 风格实时预览** — 降低所见即所得编辑器构建门槛。  
+  [原文链接](https://kenforthewin.github.io/atomic-editor/)
+
+- **将数据中心 GPU（NVIDIA V100）装入游戏 PC** — 成功驱动专业计算卡，降低本地大模型运行硬件门槛。  
+  [原文链接](https://blog.tymscar.com/posts/v100localllm/)
+
+- **DDIM 之父宋佳铭宣布离职** — DDIM 技术改进扩散模型采样效率，深远影响 AIGC 领域。  
+  [原文链接](https://www.qbitai.com/2026/05/427104.html)
+
+- **复旦×通义提出 CUA 训练范式** — 解决 Agent 工具选择困难，优化模型决策能力。  
+  [原文链接](https://www.qbitai.com/2026/05/427005.html)
+
+- **英伟达自研 CPU 曝光，或推出类似 MacBook Pro 笔记本** — 挑战传统 CPU 厂商格局。  
+  [原文链接](https://www.qbitai.com/2026/05/426991.html)
+
+- **机器人原生世界动作模型：首创业时空一体架构** — 复旦系团队半年获 5 轮融资。  
+  [原文链接](https://www.qbitai.com/2026/05/426984.html)
+
+- **τ0-WM：最大规模开源具身世界模型** — 基于 17800 小时真机数据预训练，推动机器人感知研究。  
+  [原文链接](https://www.qbitai.com/2026/05/426832.html)
+
+- **亚马逊王晓野：Token 贵因低质数据过多，世界模型应演进多智能体仿真** — 降低 AI 训练成本。  
+  [原文链接](https://www.qbitai.com/2026/05/426970.html)
+
+- **港大黄超：AI 原生时代应让世界适应 Agent** — CLI 是 Agent 母语，颠覆人机交互范式。  
+  [原文链接](https://www.qbitai.com/2026/05/426819.html)
+
+- **MiniMax：Token 无上限与全员 Agent 化** — 零成本认知协同，推动企业 AI 原生组织重构。  
+  [原文链接](https://www.qbitai.com/2026/05/426793.html)
+
+- **D4Vinci/Scrapling：异步轻量爬虫库** — 简化网页数据采集，提升开发者效率。  
+  [原文链接](https://github.com/D4Vinci/Scrapling)
+
+- **github/docs：官方文档开源协作模式** — 推动技术文档公开治理与社区共建。  
+  [原文链接](https://github.com/github/docs)
+
+- **supermemoryai/supermemory：AI 记忆管理工具** — 智能索引历史对话，实现个性化 recall。  
+  [原文链接](https://github.com/supermemoryai/supermemory)
+
+- **nicobailon/pi-subagents：轻量分布式任务协同框架** — 推动边缘设备 AI 代理规模化部署。  
+  [原文链接](https://github.com/nicobailon/pi-subagents)
+
+- **emmabostian/developer-portfolios：开发者个人作品集合集** — 提供前端灵感与学习资源。  
+  [原文链接](https://github.com/emmabostian/developer-portfolios)
+
+---
+
+## 财经板块
+
+- **本日无财经资讯** — 全部资讯集中技术领域，暂无财经相关新闻。
+```
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-01.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-01-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-01-doubao-podcast.mp3" type="audio/mpeg" length="27206829" />
+    </item>
+    <item>
+      <title>2026-05-31 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Sun, 31 May 2026 05:13:42 +0800</pubDate>
+      <guid isPermaLink="false">2026-05-31-doubao-podcast</guid>
+      <description># 2026年05月31日 播客节目简介
+
+## 技术板块
+
+- 奥斯卡获奖《星球大战》剪辑师玛西娅·卢卡斯去世，享年80岁。她以开创性的剪辑手法赋予《星球大战》标志性节奏与情感冲击，深刻影响了现代电影叙事和科幻片行业标准。 [阅读原文](https://www.bbc.com/news/articles/cvgzy64j9l1o)
+- 一个纯Rust编写的操作系统，自带TCP/IP和TLS 1.3协议栈，能直接获取实时网页。技术亮点在于完全用Rust实现网络栈，无需依赖外部库或C代码，提升了安全性与可控性。该开源项目展示了Rust在操作系统和网络协议领域的潜力。 [阅读原文](https://github.com/rfi-irfos/rusty-penguin)
+- Jef Raskin 提出了Macintosh的早期概念，倡导直观、易用的用户界面和一体化设计，其理念直接影响了苹果产品的交互方式，为个人电脑行业的人机交互革新奠定了基础。 [阅读原文](https://lowendmac.com/2013/jef-raskin-the-visionary-behind-the-mac/)
+- 研究了合法TLS窃听的并行重构方法，通过并行加速TLS会话重建，提升了合法监听的效率，对网络监控与隐私合规平衡有重要影响。 [阅读原文](https://remyhax.xyz/posts/reproducing-lawful-tls-wiretapping/)
+- 将500年朝鲜王朝宫廷预兆的历史数据转化为现代化可观测性仪表盘，技术亮点在于用运维监控工具可视化古代记录，开创历史数据与可观测性领域结合的新范式。 [阅读原文](https://ajin.im/is/building/omen.ops/)
+- Oxide Computer推出“消失的服务处理器”技术，将服务处理器功能集成到主系统芯片中，消除独立SP硬件，降低功耗与成本，推动开放、可审计的数据中心硬件设计，影响行业标准化进程。 [阅读原文](https://oxide.computer/blog/cosmo-sp)
+- EY加拿大发布网络安全报告，其中大部分引用系AI幻觉生成的虚假内容。事件暴露了企业在专业报告中未充分核实AI生成信息的风险，或影响咨询行业对AI工具使用的信任与审计标准。 [阅读原文](https://gptzero.me/investigations/ey)
+- 文章探讨人类持续通过表情、语调等非语言信号广播情感数据，可能涉及情感识别技术应用，对隐私及人际交互领域产生影响。 [阅读原文](https://www.tonyrice.me/emotional-intelligence/)
+- 分析了Intel 8087浮点协处理器的微码，重点揭示了寄存器交换机制的技术实现细节，展示了早期浮点芯片内部设计逻辑，对理解x86浮点架构演进有参考价值。 [阅读原文](https://www.righto.com/2026/05/microcode-inside-intel-8087-floating.html)
+- 研究发现，更年期后记忆衰退与大脑中雌激素生成减少有关，而非仅卵巢功能下降。技术亮点在于首次揭示大脑局部雌激素合成对认知的关键作用。该发现为更年期认知障碍的靶向治疗提供了新方向，有望推动神经内分泌领域研究。 [阅读原文](https://news.northwestern.edu/stories/2026/05/memory-decline-after-menopause-linked-to-loss-of-estrogen-production-in-brain-tissue)
+- 通过高度图实时渲染体素地形，无需纹理即可生成逼真地貌。该技术源自1990年代游戏《Comanche》，展示了极简算法的高效性能，为低硬件成本下的3D地形渲染提供了经典参考。 [阅读原文](https://s-macke.github.io/VoxelSpace/)
+- Helios 估算英国任意地址的插电式太阳能板发电量及电费价值。技术亮点：利用政府 LIDAR 数据模拟实际天际线遮挡。行业影响：助力英国刚合法化的插电式太阳能市场，帮助用户评估收益。 [阅读原文](https://helios.southlondonscientific.com/)
+- OpenBSD团队实现了openrsync，一个rsync的替代实现，注重代码安全性和简洁性，遵循OpenBSD严格审计标准。该工具为系统管理员提供了更可靠的远程文件同步选择，推动了开源同步工具的安全实践。 [阅读原文](https://github.com/kristapsdz/openrsync)
+- Werner Herzog与Paul Cronin对谈，内容涉及电影创作与艺术哲学，无技术亮点或行业影响。 [阅读原文](https://fsgworkinprogress.com/2014/09/26/insignificant-bullets-evil-poachers-and-l-a-culture/)
+- 教皇利奥在其首份通谕中抨击技术救世主义，批判将技术视为解决一切问题的盲目信仰，呼吁警惕技术对人的异化，引发宗教与科技伦理领域的广泛讨论。 [阅读原文](https://www.economist.com/europe/2026/05/28/leos-first-encyclical-attacks-technological-messianism)
+- Gemini Extended Thinking 增强推理能力，ChatGPT 拓展金融功能，Claude Code 实现规模化编程。技术亮点在于深度思考、金融场景适配与代码扩展，推动AI在复杂推理、金融服务和软件开发领域的应用。 [阅读原文](https://tldr.tech/ai/2026-05-18)
+- 发布了GPT-5.5 Instant快速推理模型、SubQ 12M超长上下文技术及Gemini Flash升级版。亮点包括毫秒级响应、1200万token上下文窗口和轻量化部署。行业影响：推动实时交互、长文档分析和边缘AI应用，降低算力成本。 [阅读原文](https://tldr.tech/ai/2026-05-06)
+- 请提供文章正文内容，当前仅看到标题，无法提取核心信息。 [阅读原文](https://tldr.tech/ai/2026-05-04)
+- 请提供文章正文内容，以便提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-29)
+- Google IO发布AI技术更新，Karpathy加入Anthropic强化安全研究，SpaceX与Cursor合作推动航天编程自动化，加速AI行业应用与跨领域融合。 [阅读原文](https://tldr.tech/tech/2026-05-20)
+- App Store 推出智能代理功能，提升应用发现与交互体验；Alexa 集成 AI 购物能力，实现语音下单与个性化推荐；Notion 发布开发者平台，开放 API 和插件生态，推动协作工具可扩展性。 [阅读原文](https://tldr.tech/tech/2026-05-14)
+- 请提供文章内容，以便提取核心信息并生成摘要。目前仅有标题，无法进行提取操作。 [阅读原文](https://tldr.tech/tech/2026-05-15)
+- Googlebooks更新、Starship v3技术升级、Android系统大改版，涵盖数字图书、可重复使用火箭与移动OS革新，对各自行业产生重要影响。 [阅读原文](https://tldr.tech/tech/2026-05-13)
+- 请提供文章正文内容，以便我从中提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-12)
+- 请提供文章正文内容，以便我提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-11)
+- 英伟达清华团队提出Gamma-World，将世界模型从单智能体扩展到多智能体交互仿真，技术亮点在于支持多人共处场景，推动世界模型在多智能体协同与交互领域的应用发展。 [阅读原文](https://www.qbitai.com/2026/05/426643.html)
+- 请提供文章正文内容，以便提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-06)
+- 请提供文章正文内容，以便提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-04)
+- 某位AI专家帮助谷歌Gemini在IMO中首夺金牌，其技术亮点是强化数学推理能力，推动了AI在竞赛级数学领域的突破。此人曾是钢琴神童，差点成为职业钢琴家。 [阅读原文](https://www.qbitai.com/2026/05/426706.html)
+- GitHub Trending 新增 sponsors/explore 功能，让用户更便捷地发现和赞助开源项目，降低支持门槛，促进开源生态可持续发展。 [阅读原文](https://github.com/sponsors/explore)
+- GitHub Trending板块聚焦开发者动态，展示热门项目与个人，反映社区技术潮流。 [阅读原文](https://github.com/trending/developers)
+- 缺乏具体内容，无法提取摘要。 [阅读原文](https://github.com/sponsors/affaan-m)
+- Dependabot 是 GitHub 的自动化依赖更新工具，能自动检测项目中的过时或有安全漏洞的依赖，并创建拉取请求进行更新。其技术亮点在于无需人工干预即可保持依赖最新，提升开发效率与安全性。该工具已成为开源社区依赖管理的标准实践，显著降低了供应链安全风险。 [阅读原文](https://github.com/apps/dependabot)
+- GitHub Trending中apps/github-actions项目利用GitHub Actions实现自动化CI/CD流程，技术亮点是灵活的YAML配置与多平台集成，降低运维门槛，推动开发者效率提升。 [阅读原文](https://github.com/apps/github-actions)
+- Crosstalk-Solutions 的 project-nomad 登顶 GitHub Trending，该项目具体内容及技术细节尚未披露，但获得社区高度关注，有望引发分布式或云原生领域的新讨论。 [阅读原文](https://github.com/Crosstalk-Solutions/project-nomad)
+- 一个从零开始训练大语言模型的开源项目，登上GitHub趋势榜，提供了完整的训练流程实现，降低了LLM开发入门门槛，推动社区学习与复现。 [阅读原文](https://github.com/FareedKhan-dev/train-llm-from-scratch)
+- FlClash是一款基于Flutter开发的跨平台Clash代理客户端，技术亮点在于统一的现代化UI与多端适配，简化代理配置管理，提升了用户体验。其开源特性推动了代理工具生态的跨平台化和易用性发展。 [阅读原文](https://github.com/chen08209/FlClash)
+- OpenBMB开源VoxCPM，实现语音与文本多模态融合，基于CPM架构优化语音编码与生成，支持语音对话。技术亮点在于高效跨模态对齐，降低语音AI门槛，推动中文语音交互应用发展。 [阅读原文](https://github.com/OpenBMB/VoxCPM)
+- ruvnet/RuView 在 GitHub Trending 上受到关注。具体功能、技术亮点及行业影响待官方披露。 [阅读原文](https://github.com/ruvnet/RuView)
+
+## 财经板块
+
+- 彼得·蒂尔将家人迁至阿根廷总统米莱执政的自由主义国家。此举凸显科技界对米莱经济改革的支持，可能吸引更多硅谷资本和人才关注阿根廷，影响当地科技生态与政策走向。 [阅读原文](https://www.ft.com/content/3d7ab893-1842-4c6c-a3d9-26871d79dde4)
+- 霍尔木兹海峡危机引发集装箱运费急剧上涨，凸显地缘政治风险对全球航运供应链的直接冲击，推高贸易成本并加剧运力紧张。 [阅读原文](https://www.lloydslist.com/LL1157327/Hormuz-crisis-side-effect-a-sharp-rise-in-container-shipping-rates)
+- OpenRouter完成1.13亿美元B轮融资。其核心是构建统一API网关，智能路由至多个大模型，降低开发者切换成本。此次融资凸显AI基础设施中间层价值，以及投资者对模型聚合与优化平台的高度关注。 [阅读原文](https://openrouter.ai/announcements/series-b)
+- Accenture以12亿美元收购Downdetector与Speedtest（Ookla）。前者实时监测网络服务中断，后者提供网络性能测试。此举将增强Accenture在数字基础设施监测领域的数据能力，可能重塑行业服务整合格局。 [阅读原文](https://www.theverge.com/tech/889234/downdetector-ookla-speedtest-sold-accenture)
+- Anthropic与微软达成合作，Cursor实现30亿美元年化收入，并总结了云代理开发的关键经验教训，推动AI应用商业化与行业落地。 [阅读原文](https://tldr.tech/ai/2026-05-22)
+- Anthropic与SpaceX达成450亿美元合作；Google推出Agent Executor，强化AI代理执行能力；OpenAI加速推进IPO进程，显示AI行业资本运作与商业化竞争加剧。 [阅读原文](https://tldr.tech/ai/2026-05-21)
+- Anthropic推出面向小型企业的Claude产品，CFO受访透露财务策略，行业数据显示AI采用率持续攀升。 [阅读原文](https://tldr.tech/ai/2026-05-14)
+- Y Combinator持有OpenAI股份获利；Gemini API新增Webhooks功能，提升实时交互能力；AI初创公司与私募股权合作加速商业化落地。 [阅读原文](https://tldr.tech/ai/2026-05-05)
+- Google发布AI广告技术，Elon Musk加强对SpaceX的控制，Chrome推出面向AI代理的开发者工具。这些进展分别推动广告智能化、航天领域权力集中及AI开发工具生态发展。 [阅读原文](https://tldr.tech/tech/2026-05-22)
+- 请提供文章正文内容，否则无法提取核心信息。 [阅读原文](https://tldr.tech/tech/2026-05-21)
+- 请提供文章内容，以便提取核心信息并生成摘要。目前仅有标题，无法进行提取操作。 [阅读原文](https://tldr.tech/tech/2026-05-19)
+- 请提供文章正文内容，以便我提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-18)
+- 请提供文章正文内容，以便我提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-14)
+- OpenAI高管动态、亚马逊推出供应链服务、Redis发布数组功能，分别涉及财务、物流与数据库领域的技术更新与行业影响。 [阅读原文](https://tldr.tech/tech/2026-05-05)
+- 亚马逊推出新策略，Starship v3实现重大技术突破，另探讨非传统职业路径的行业影响。 [阅读原文](https://tldr.tech/tech/2026-05-18)
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-31.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-31-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-31-doubao-podcast.mp3" type="audio/mpeg" length="19925325" />
+    </item>
+    <item>
+      <title>2026-05-30 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Sat, 30 May 2026 05:17:04 +0800</pubDate>
+      <guid isPermaLink="false">2026-05-30-doubao-podcast</guid>
+      <description>好的，这是根据您提供的今日资讯生成的播客节目简介（Show Notes）。
+
+---
+
+# 今日科技速览 | 2026年05月30日
+
+欢迎收听今日的科技与财经播报。本期节目将为您盘点2026年5月30日这一天，在技术前沿与财经领域发生的重大事件和有趣动态。
+
+### 💻 技术板块
+
+- **微软0-day漏洞争端升级，研究员威胁再次泄露利用代码**
+    研究人员因与微软在漏洞披露上的争议升级，威胁再次公开Windows漏洞利用代码，可能加剧用户安全风险。
+    [阅读原文](https://www.theregister.com/security/2026/05/28/microsoft-0-day-feud-escalates-as-researcher-threatens-another-windows-exploit-dump/5248085)
+
+- **Tiny-vLLM: 高性能C++与CUDA LLM推理引擎**
+    一个轻量级、高性能的LLM推理引擎，主打极简架构和CUDA加速，旨在降低大模型在边缘设备的部署门槛。
+    [阅读原文](https://github.com/jmaczan/tiny-vllm)
+
+- **加州议会通过《保护我们的游戏法案》**
+    法案要求游戏开发商在停服时提供离线模式或移植，保护玩家数字资产，对游戏保存和数字所有权产生重要影响。
+    [阅读原文](https://www.invenglobal.com/articles/22330/stop-killing-games-movement-gains-momentum-california-assembly-passes-game-protection-bill)
+
+- **Shift公司：免费清洁服务，只为训练未来家用机器人**
+    通过免费提供家庭清洁服务收集真实环境数据，用真实场景数据提升机器人泛化能力，可能加速家用服务机器人的商业化。
+    [阅读原文](https://www.theverge.com/ai-artificial-intelligence/939765/ai-training-data-startup-shift-free-cleaning)
+
+- **Rothko：用天气数据生成抽象艺术**
+    一款根据当前天气数据（温度、湿度等）实时生成马克·罗斯科风格色块画的网页工具，对数据可视化与生成艺术有启发意义。
+    [阅读原文](https://rothko.joonas.wtf/)
+
+- **CVE-Bench: 评估LLM代理修复真实世界漏洞的新基准**
+    使用真实CVE数据，测试AI代理自动修复代码的能力，为衡量AI在安全修复中的实用性提供了标准化测试方法。
+    [阅读原文](https://giovannigatti.github.io/cve-bench/)
+
+- **探索：渲染差异（Rendering Diffs）技术**
+    文章探讨了一种高效的差异计算与渲染方法，旨在优化前端性能，减少不必要的重绘，提升Web应用的交互流畅度。
+    [阅读原文](https://pierre.computer/writing/on-rendering-diffs)
+
+- **TV Explorer：为免费在线电视带来高级UI**
+    为免费在线电视添加了高级用户界面，改善了浏览和发现体验，可能推动免费电视服务的易用性提升。
+    [阅读原文](https://tvexplorer.live)
+
+- **SQLite：持久化工作流的唯一选择**
+    文章介绍使用SQLite作为持久化工作流引擎的核心存储，无需外部数据库或消息队列，简化架构并提升可靠性。
+    [阅读原文](https://obeli.sk/blog/sqlite-is-all-you-need-for-durable-workflows/)
+
+- **Robinhood 允许AI代理自动交易股票**
+    Robinhood开放API，允许用户授权AI代理自动执行股票交易，降低自动化交易门槛，可能重塑散户投资模式。
+    [阅读原文](https://techcrunch.com/2026/05/27/robinhood-now-lets-your-ai-agents-trade-stocks/)
+
+- **Liquid AI 发布 8B-A1B 混合专家模型**
+    新模型总参数量8B但每次仅激活约1B，训练数据达38T tokens，通过高效稀疏激活实现推理速度与性能的平衡，有望降低边缘部署门槛。
+    [阅读原文](https://www.liquid.ai/blog/lfm2-5-8b-a1b)
+
+- **研究表明：CAPTCHA 仍能有效检测 AI 代理**
+    研究显示，通过分析细微交互模式等高级技术，现有CAPTCHA仍能有效识别AI，验证了其在反自动化领域的有效性。
+    [阅读原文](https://research.roundtable.ai/captchas-detect-ai/)
+
+- **GTA 6 开发者成立工会**
+    Rockstar Games员工宣布成立工会，旨在改善工作条件和权益，是游戏行业劳工组织化的重要里程碑。
+    [阅读原文](https://rockstarintel.com/gta-6-developers-announce-rockstar-games-union/)
+
+- **xAI对Cursor设限、DeepSWE、中国AI旅行限制**
+    xAI对Cursor工具设置使用限制，DeepSWE推出新AI编程助手，中国实施AI相关旅行限制，推动AI工具规范化并加剧技术壁垒。
+    [阅读原文](https://tldr.tech/ai/2026-05-27)
+
+- **Opus 4.7 Fast、Qwen Image 2.0、Serverless GPUs**
+    发布Opus 4.7 Fast模型加速推理，Qwen Image 2.0提升图像生成质量，推出serverless GPU降低算力成本，推动AI应用普惠化。
+    [阅读原文](https://tldr.tech/ai/2026-05-13)
+
+- **Qwen 3.7、Cursor Composer 2.5、Anthropic收购Stainless**
+    Qwen 3.7发布强化推理能力的新模型；Cursor Composer 2.5提升多文件代码编辑效率；Anthropic收购Stainless整合API工具链。
+    [阅读原文](https://tldr.tech/ai/2026-05-19)
+
+- **Nvidia投资400亿美元、Anthropic收购算力、Mistral增长**
+    英伟达、Anthropic与Mistral的动向凸显AI行业资本与算力集中趋势，推动基础设施竞争和技术迭代。
+    [阅读原文](https://tldr.tech/ai/2026-05-11)
+
+- **Claude自我改进智能体、Anthropic SpaceX合作、ProgramBench**
+    Anthropic推出Claude自我改进智能体，与SpaceX合作，并发布编程基准，涵盖AI在太空应用及编程评估标准化。
+    [阅读原文](https://tldr.tech/ai/2026-05-07)
+
+- **特斯拉机器人工厂、太空数据中心、推送通知的未来**
+    特斯拉建设机器人工厂；太空数据中心利用卫星降低能耗；推送通知的未来融合AI预测用户意图。
+    [阅读原文](https://tldr.tech/tech/2026-05-28)
+
+- **Starship v3发射、AI对就业影响、代理身份认证**
+    Starship v3提升运力；研究量化AI对白领岗位的替代风险；推出面向AI代理的身份认证协议。
+    [阅读原文](https://tldr.tech/tech/2026-05-25)
+
+- **空气Pod摄像头、GPT-Realtime-2、Cloudflare AI裁员**
+    苹果AirPods或将集成摄像头；GPT-Realtime-2实现实时语音交互；Cloudflare裁减AI团队优化成本。
+    [阅读原文](https://tldr.tech/tech/2026-05-08)
+
+- **比亚迪自研4nm AI芯片**
+    比亚迪自研的4nm AI芯片，制程对标英伟达，算力超越特斯拉，用于智能驾驶，展现自主技术突破。
+    [阅读原文](https://www.qbitai.com/2026/05/426557.html)
+
+- **面壁智能“开源周”：定义端侧AI终局**
+    面壁智能通过“开源周”系统性展示端侧AI技术布局，推动端侧AI标准化与普及。
+    [阅读原文](https://www.qbitai.com/2026/05/426542.html)
+
+- **PPIO入选「2026 Global AI 100」**
+    PPIO凭借AI技术实力入选，展现了在分布式云与边缘计算领域的技术创新，引领中国企业出海浪潮。
+    [阅读原文](https://www.qbitai.com/2026/05/426548.html)
+
+- **光帆科技与腾讯出行达成战略合作**
+    光帆科技与腾讯出行服务合作，并开启新一轮预售，预计将推动出行服务智能化升级。
+    [阅读原文](https://www.qbitai.com/2026/05/426552.html)
+
+- **全球首个商用AI主机发布，免费赠送5亿Tokens**
+    全球首个商用AI主机发布，免费赠送5亿Tokens，大幅降低AI应用成本，有望推动行业革新。
+    [阅读原文](https://www.qbitai.com/2026/05/426479.html)
+
+- **腾讯AI游戏创作平台：零基础也能制作大作**
+    腾讯推出AI游戏创作平台，大幅降低游戏开发门槛，推动下一波AI创作浪潮在游戏领域爆发。
+    [阅读原文](https://www.qbitai.com/2026/05/426447.html)
+
+- **腾讯发布智能体创意工作室Miora**
+    腾讯发布智能体创意工作室Miora，让个人用户拥有完整创意设计能力，赋能个人创作者。
+    [阅读原文](https://www.qbitai.com/2026/05/426400.html)
+
+- **清华团队打造“智能算力电网”，Token成本降40%**
+    清华系团队通过优化算力调度，将大模型单位Token成本降低40%，有望推动AI普惠。
+    [阅读原文](https://www.qbitai.com/2026/05/426353.html)
+
+- **全球首个“事件级预测”具身智能世界模型发布**
+    该模型实现从按帧学动作到按事件理解世界的技术跨越，推动具身智能认知层级跃升。
+    [阅读原文](https://www.qbitai.com/2026/05/426366.html)
+
+- **Claude 4.8炸场：支持数百子智能体并行任务**
+    Claude 4.8支持数百子智能体并行执行长时间任务，部分能力超越Mythos，显著提升AI自主性。
+    [阅读原文](https://www.qbitai.com/2026/05/426314.html)
+
+- **GitHub Trending 项目合集**
+    - [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)
+    - [taste-skill](https://github.com/Leonxlnx/taste-skill)
+    - [cursor/plugins](https://github.com/cursor/plugins)
+    - [run-llama/liteparse](https://github.com/run-llama/liteparse)
+    - [galilai-group/stable-worldmodel](https://github.com/galilai-group/stable-worldmodel)
+
+### 📈 财经板块
+
+- **加拿大陷入技术性衰退**
+    加拿大统计局数据显示2026年5月GDP下滑，经济连续两季负增长，可能抑制科技行业融资与扩张，削弱北美技术市场信心。
+    [阅读原文](https://www.cbc.ca/news/business/recession-gdp-may-2026-statscan-9.7216352)
+
+---
+
+以上就是本期节目的全部内容。感谢您的收听，我们下期再见！如果您觉得内容不错，欢迎订阅我们的播客，并在各大平台给我们点赞留言。
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-30.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-30-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-30-doubao-podcast.mp3" type="audio/mpeg" length="28023597" />
+    </item>
+    <item>
+      <title>2026-05-29 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Fri, 29 May 2026 05:09:58 +0800</pubDate>
+      <guid isPermaLink="false">2026-05-29-doubao-podcast</guid>
+      <description>```markdown
+# 2026年5月29日 科技财经日报
+
+## 📌 技术板块
+
+- Caio 是一个针对超过50万个技术职位的简洁搜索引擎，专注提供干净、无干扰的搜索体验。 [原文](https://caio-jobs.com/)
+- Sam Altman和Anthropic CEO Dario Amodei近期收回此前关于“AI导致工作末日”的预测，强调AI将更多作为辅助工具。 [原文](https://fortune.com/2026/05/26/sam-altman-dario-amodei-walking-back-ai-jobs-apocalypse-prophecies-ipo/)
+- Hacker News提问帖：创业者成功需要多长时间？尝试了多少想法？ [原文](https://news.ycombinator.com/item?id=48315206)
+- Bricks and Minifigs被指控窃取一位老人价值20万美元的乐高收藏，暴露二手收藏品交易中的信任漏洞。 [原文](https://mybricklog.com/blog/bricks-minifigs-corporate-stole-old-mans-200000-lego-collection)
+- 使用Postgres即可实现持久化工作流，无需额外中间件，利用ACID事务与消息队列保证可靠执行。 [原文](https://www.dbos.dev/blog/postgres-is-all-you-need-for-durable-execution)
+- 文章列举了LLM常见“气味”（问题特征），如过度自信、幻觉、重复输出等，提醒开发者警惕模型陷阱。 [原文](https://shvbsle.in/various-llm-smells/)
+- Bitburner是一款基于编程的增量游戏，通过编写JavaScript脚本自动执行任务，融合编程学习与游戏化进程。 [原文](https://bitburner-official.github.io/)
+- Anthropic以9650亿美元估值完成650亿美元H轮融资，创AI领域融资纪录，用于开发前沿AI模型及安全研究。 [原文](https://www.anthropic.com/news/series-h)
+- py-sql-cleaner 是一个CLI工具，用于格式化Python文件中嵌入的SQL，可原地格式化或提取到.sql文件。 [原文](https://github.com/enumura1/py-sql-cleaner)
+- 作者通过学习写作的科学方法（认知科学原理）从厌恶写作变为高效写作者，帮助科研人员突破写作障碍。 [原文](https://www.science.org/content/article/i-hated-writing-until-i-learned-there-s-science-it)
+- 一项跨党派修正案被否决，该修正案原本可阻止警察使用车牌识别（LPR）技术，隐私保护受挫。 [原文](https://ipvm.com/reports/bipartisan-alpr-amendment-killed)
+- Claude Code推出动态工作流功能，允许开发者用自然语言定义并灵活调整自动化任务流程。 [原文](https://claude.com/blog/introducing-dynamic-workflows-in-claude-code)
+- Anthropic发布Claude Opus 4.8，显著提升推理准确性和代码生成质量，降低幻觉率。 [原文](https://www.anthropic.com/news/claude-opus-4-8)
+- 介绍了Lone Lisp Heap，一种为Lisp语言设计的专用内存堆，通过紧凑对象布局与分代回收减少碎片、提升性能。 [原文](https://www.matheusmoreira.com/articles/lone-lisp-heap)
+- 探讨LLVM SLP向量化器成本模型的调优方法，改进成本计算以提升自动向量化效率。 [原文](https://blog.kaving.me/blog/tuning-llvms-slp-vectorizer-cost-model/)
+- Endive是字节码联盟推出的JVM原生WebAssembly运行时，将Wasm模块编译为JVM字节码执行，性能接近原生。 [原文](https://github.com/bytecodealliance/endive)
+- OpenAI推出私有MCP增强多模态能力，Cognition获260亿美元估值，ElevenLabs发布Music v2。 [原文](https://tldr.tech/ai/2026-05-28)
+- SpaceX治理调整，NASA选定蓝色起源，Chrome内置AI上线，航天竞争加剧，AI深入浏览器端。 [原文](https://tldr.tech/tech/2026-05-27)
+- DeepSeek V4实现芯模协同，推动国产算力生态进入飞轮加速阶段，软硬件协同优化。 [原文](https://www.qbitai.com/2026/05/426293.html)
+- 沙钢与钉钉签约，将AI助手“悟空”引入钢铁生产场景，提升行业生产力。 [原文](https://www.qbitai.com/2026/05/426223.html)
+- 某公司全球首创物理AGI“双金字塔”体系，以世界模型接棒语言模型，推动通用机器人进入家庭时代。 [原文](https://www.qbitai.com/2026/05/426237.html)
+- 5篇AI生成的数学论文被接收，背后为00后创始人洪乐潼，公司获14亿元融资，标志AI在数学研究领域取得突破。 [原文](https://www.qbitai.com/2026/05/426198.html)
+- 7B参数医学AI智能体通过视觉定位技术击败o3、GPT-5等大模型，达到医学AI Agent关键拐点。 [原文](https://www.qbitai.com/2026/05/426150.html)
+- AI让非技术人员（包括8岁孩子）也能开发操作系统，一人公司拿下千万订单，编程门槛大幅降低。 [原文](https://www.qbitai.com/2026/05/426069.html)
+- 斯隆奖得主戴亮全职加盟复旦大学，将显著提升相关学科国际竞争力。 [原文](https://www.qbitai.com/2026/05/425959.html)
+- 微软推出Markitdown工具，可将PDF、Word、HTML等多种文件格式高效转换为Markdown。 [原文](https://github.com/microsoft/markitdown)
+- byoungd/English-level-up-tips 是GitHub Trending项目，系统梳理英语学习路径与方法，引发开发者社区广泛关注。 [原文](https://github.com/byoungd/English-level-up-tips)
+- GitHub Trending热门项目obra/superpowers，具体功能尚未公开，引发开发者关注。 [原文](https://github.com/obra/superpowers)
+- revfactory/harness 登上GitHub Trending榜单，有望在DevOps或自动化领域产生影响。 [原文](https://github.com/revfactory/harness)
+
+## 💰 财经板块
+
+*（今日暂无财经相关资讯，敬请期待后续内容。）*
+
+```
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-29.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-29-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-29-doubao-podcast.mp3" type="audio/mpeg" length="12937581" />
+    </item>
+    <item>
+      <title>2026-05-28 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Thu, 28 May 2026 05:11:44 +0800</pubDate>
+      <guid isPermaLink="false">2026-05-28-doubao-podcast</guid>
+      <description>```markdown
+# 播客节目简介 — 2026年05月28日
+
+## 技术板块
+
+- Valve将Steam Deck售价上调超过200美元，反映组件成本上升或供需调整 [原文](https://www.theverge.com/games/938340/valve-steam-deck-price-increase)
+- YouTube将自动标记AI生成的视频，提升透明度应对虚假信息风险 [原文](https://variety.com/2026/digital/news/youtube-ai-video-labels-automatic-detection-1236758865/)
+- 在越狱的Kindle上成功运行Rust与Slint应用，展现低功耗硬件上的原生UI开发潜力 [原文](https://sverre.me/blog/rust-on-kindle/)
+- 多智能体LLM系统自动发现并复现软件漏洞，提升网络安全检测效率 [原文](https://arxiv.org/abs/2605.21779)
+- 介绍Gemini、Gopher和Finger等替代HTTPS的轻量化去中心化互联网协议 [原文](https://brennan.day/gemini-gophers-and-fingers-oh-my-alternative-internets-beyond-https/)
+- 经典游戏《模拟城市3000》通过现代技术升级至4K分辨率，延长怀旧游戏生命周期 [原文](https://www.thran.uk/writ/hdid/2025/12/simcity-3k-in-4k.html)
+- 加拿大从瑞典萨博采购GlobalEye预警机，减少对美依赖，影响全球防务供应链格局 [原文](https://www.theguardian.com/world/2026/may/27/canada-sweden-saab-globaleye-aircraft)
+- Reflex (YC W23) 正在招聘软件工程师、增长和GTM岗位 [原文](https://www.ycombinator.com/companies/reflex/jobs)
+- 研究揭示压力破坏海马体对重叠事件的整合，影响记忆推理，为PTSD等疾病提供新靶点 [原文](https://www.science.org/doi/10.1126/sciadv.aea5496?user_id=66c4bf745d78644b3aa57b08)
+- DuckDuckGo无AI搜索引擎访问量增长28%，反映用户对AI搜索的抵触情绪 [原文](https://www.pcgamer.com/hardware/duckduckgos-ai-free-search-saw-nearly-28-percent-more-visits-in-the-week-following-googles-insistence-that-people-love-ai-mode/)
+- 开源紧急求助页面，通过短信和邮件发送地理位置等信息，提供个人应急通信方案 [原文](https://help.delduca.org)
+- 开源工作空间（邮件、文档、表格、云盘），支持Web和iOS，提供私有化部署办公套件 [原文](https://tinycld.org/)
+- Last.fm脱离母公司独立运营，增强用户数据自主权，推动音乐流媒体去中心化 [原文](https://support.last.fm/t/last-fm-is-now-independent/118591)
+- XLIDE将VBA开发环境从Excel中剥离，无需安装Office即可编写和调试VBA代码 [原文](https://github.com/WilliamSmithEdward/xlide_vscode)
+- 谷歌发布Gemini 3.5 Flash模型；AI专家Karpathy加入Anthropic；OpenAI推出保证容量服务 [原文](https://tldr.tech/ai/2026-05-20)
+- Mini Micro幻想计算机基于MiniScript语言，降低创意编码门槛 [原文](https://miniscript.org/MiniMicro/index.html#about)
+- Grok发布Build CLI工具；AI硬件市场快速增长；教皇利奥警告AI伦理风险 [原文](https://tldr.tech/ai/2026-05-26)
+- 乔尼·艾维参与法拉利设计；华为芯片技术突破；Webwright推出AI工具 [原文](https://tldr.tech/tech/2026-05-26)
+- 大厂押注1400亿参数Agent生态，传统流量护城河面临瓦解，竞争转向智能体能力 [原文](https://www.qbitai.com/2026/05/425881.html)
+- 北大&amp;港中文&amp;上海AI Lab推出VGGT-Edit，5秒完成3D场景编辑，提速120倍 [原文](https://www.qbitai.com/2026/05/425870.html)
+- OpenAI挖来曾效力F1车队的公关人才，强化品牌营销与行业影响力 [原文](https://www.qbitai.com/2026/05/425857.html)
+- 复旦系具身智能初创公司获近亿元天使轮融资，聚焦触觉感知机器人 [原文](https://www.qbitai.com/2026/05/425660.html)
+- DeepSeek开发自动研究Agent，人类仅需2小时动脑即可完成论文，其余由Agent撰写 [原文](https://www.qbitai.com/2026/05/425523.html)
+- OpenAI员工分享Codex自我蒸馏方法，一段提示词即可让AI消除重复劳动 [原文](https://www.qbitai.com/2026/05/425810.html)
+- MoneyPrinterTurbo利用AI实现短视频自动生成，降低内容制作门槛 [原文](https://github.com/harry0703/MoneyPrinterTurbo)
+- Twenty开源CRM登顶GitHub Trending，提供现代化界面与高度自定义客户管理 [原文](https://github.com/twentyhq/twenty)
+- claude-code-harness集成Claude模型实现代码辅助，降低AI编码工具使用门槛 [原文](https://github.com/Chachamaru127/claude-code-harness)
+
+## 财经板块
+
+- 暂无相关资讯
+```
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-28.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-28-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-28-doubao-podcast.mp3" type="audio/mpeg" length="18771309" />
+    </item>
+    <item>
+      <title>2026-05-27 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Wed, 27 May 2026 05:10:05 +0800</pubDate>
+      <guid isPermaLink="false">2026-05-27-doubao-podcast</guid>
+      <description>```markdown
+# 播客节目简介：科技与财经日报
+**日期**：2026年05月27日
+
+---
+
+## 技术板块
+
+- 分析Garden Grove化学储罐事故中甲基丙烯酸甲酯的自加速聚合热风险，警示化工存储安全。 [原文](https://www.science.org/content/blog-post/methyl-methacrylate-tank)
+- Sage Care (YC S24) 招聘高级软件工程师，利用AI优化医疗护理患者管理流程。 [原文](https://www.ycombinator.com/companies/sagecare/jobs/xtloH8r-senior-software-engineer)
+- 现代蓝光光驱通过第三方固件解锁翻录GameCube、Wii和Xbox 360游戏的能力，利好游戏保存与模拟器社区。 [原文](https://www.tomshardware.com/video-games/console-gaming/modern-blu-ray-drives-can-now-rip-gamecube-wii-and-xbox-360-games-to-pc-third-party-firmware-unlocks-game-rips-from-physical-media-on-select-players)
+- Stack Overflow因AI冲击转型，推出OverflowAI等工具，重塑开发者生态。 [原文](https://sherwood.news/tech/stack-overflow-forum-dead-thanks-ai-but-companys-still-kicking-ai/)
+- 结直肠癌在年轻人群中发病率上升，数据挑战现行筛查年龄指南，引发公共卫生讨论。 [原文](https://dynomight.net/crc-rates/)
+- 编程语言“函数着色”问题解析，推动async/await等简洁异步模型设计。 [原文](https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/)
+- Minicor (YC P26) 发布无需API的Windows桌面自动化平台，支持RPA工作流、版本控制与LLM验证。 [原文](https://www.minicor.com/)
+- Commodore 64 Basic实现游戏地图俯视摄像机视角，低资源消耗的2D渲染方案。 [原文](https://retrogamecoders.com/overhead-camera-view/)
+- 外包+本地AI模式将比依赖前沿AI实验室更经济，加速分布式AI应用普及。 [原文](https://www.signalbloom.ai/posts/outsourcing-plus-localai-will-soon-become-more-economical-vs-frontier-labs/)
+- DynIP推出支持RFC 2136、IPv6、DNSSEC的动态DNS服务，提升安全性与物联网场景可用性。 [原文](https://dynip.dev/)
+- 荷兰阻止美国收购关键数字基础设施供应商，凸显数字主权担忧。 [原文](https://www.politico.eu/article/netherlands-blocks-us-takeover-vital-digital-supplier/)
+- Rust语言性能分析：零成本抽象与内存安全，接近C/C++，推动系统编程安全替代。 [原文](https://github.com/yugr/rust-slides/)
+- xAI核心团队离职，同时发布Grok构建更新和Codex自定义功能，AI人才竞争加剧。 [原文](https://tldr.tech/ai/2026-05-15)
+- 国产AI实现全球首例自主造AI，训练速度比英伟达Megatron快10%。 [原文](https://www.qbitai.com/2026/05/425511.html)
+- 谷歌DeepMind用AI解决9道埃尔德什问题，其中一道困扰人类56年。 [原文](https://www.qbitai.com/2026/05/425455.html)
+- 荣耀600系列手机发布，搭载4K闪光微单Live技术，国补价2294.15元起。 [原文](https://www.qbitai.com/2026/05/425155.html)
+- 卡帕西在Anthropic最新头衔为技术员工（MTS）。 [原文](https://www.qbitai.com/2026/05/425304.html)
+- 华为发布AI DC数据基础设施全栈方案，加速行业智能化跃升。 [原文](https://www.qbitai.com/2026/05/425296.html)
+- 国产Agent模型闯入全球第一梯队，限时免费开放。 [原文](https://www.qbitai.com/2026/05/424851.html)
+- “卡车界特斯拉”获2亿美元融资，创新电动重卡方案加速卡车电动化。 [原文](https://www.qbitai.com/2026/05/425058.html)
+- GitHub Trending：`hardikpandya/stop-slop` 自动化清理冗余内容，提升开发者效率。 [原文](https://github.com/hardikpandya/stop-slop)
+- GitHub Trending：`DigitalPlatDev/FreeDomain` 提供免费域名服务，降低建站门槛。 [原文](https://github.com/DigitalPlatDev/FreeDomain)
+- GitHub Trending：`Axorax/awesome-free-apps` 收录大量免费优质应用，推动免费软件生态。 [原文](https://github.com/Axorax/awesome-free-apps)
+- GitHub Trending：`jellyfin/jellyfin` 免费开源媒体服务器，提供去中心化替代方案。 [原文](https://github.com/jellyfin/jellyfin)
+
+## 财经板块
+
+- 美国ETF数量首次超过个股数量，被动投资趋势加速，影响指数集中度与流动性。 [原文](https://www.apollo.com/wealth/the-daily-spark/more-etfs-than-stocks)
+- 西班牙因未获赌博许可证，封锁Polymarket和Kalshi等预测市场平台，欧盟监管趋严。 [原文](https://www.reuters.com/business/spain-blocks-prediction-markets-polymarket-kalshi-over-lack-gambling-licences-2026-05-26/)
+- Dropbox CEO Drew Houston宣布卸任，领导层变动或影响云存储行业格局。 [原文](https://www.cnbc.com/2026/05/26/dropbox-ceo-drew-houston-ashraf-alkarmi.html)
+```
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-27.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-27-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-27-doubao-podcast.mp3" type="audio/mpeg" length="16214157" />
+    </item>
+    <item>
+      <title>2026-05-26 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Tue, 26 May 2026 05:13:16 +0800</pubDate>
+      <guid isPermaLink="false">2026-05-26-doubao-podcast</guid>
+      <description>```markdown
+# 2026年05月26日 · 科技财经早报
+
+## 📡 技术板块
+
+- 日本研发出新型高超音速冲压发动机，能使东京至纽约的飞行时间缩短至2小时，有望变革长途航空运输。 [原文](https://www.bgr.com/2178211/japan-hypersonic-engine-ramjet-2-hour-flights-to-us/)
+- 阿拉斯加石油开采复兴引发北极新一波能源投资潮，聚焦国家石油储备区（NPRA）的先进钻探技术，面临环保争议。 [原文](https://fortune.com/2026/05/24/alaska-oil-revival-energy-investment-arctic-drilling-national-petroleum-reserve-npra/)
+- 挪威部署2PB华为闪存存储用于大语言模型训练，标志着华为高端存储进入北欧AI基础设施市场。 [原文](https://www.blocksandfiles.com/flash/2026/05/22/norways-2-petabytes-of-huawei-flash-storage-and-llm-training/5244910)
+- 面向自筹资金创业者的欧洲技术栈方案，每月成本低于10欧元，整合欧盟本土免费及低价云服务，降低技术门槛。 [原文](https://eualternative.eu/guides/bootstrapper-free-tier-eu-stack/)
+- 加州在反对声中提议将Linux从其年龄验证法中豁免，避免强制操作系统收集用户年龄，保护开源系统自由度。 [原文](https://www.tomshardware.com/software/linux/california-moves-to-exempt-linux-from-its-upcoming-age-verification-law-after-backlash-over-forcing-operating-systems-to-collect-users-ages-amendment-proposed-by-the-same-lawmaker-who-wrote-the-original-law)
+- Weave (YC W25) 正在招聘机器学习、人工智能、产品及设计工程师，反映初创公司对AI产品化人才的迫切需求。 [原文](https://jobs.ashbyhq.com/workweave)
+- RentFlow (YC S24) 发布招聘信息，但未提供具体技术亮点或行业影响。 [原文](https://www.ycombinator.com/companies/rentflow/jobs/V2yneIE-senior-ai-ml-lead)
+- Chert 推出 iMessage API，支持企业大规模发送、接收和自动化 iMessage 对话，适用于客户服务等场景。 [原文](https://www.trychert.com)
+- Hive (YC S14) 正在招聘高级后端开发者，支持加州及美国远程办公。 [原文](https://jobs.ashbyhq.com/hive.co/538c47f9-d008-49b7-b0d4-583d9294a481)
+- 荷兰警方扣押800台服务器并逮捕2人，指控其协助网络攻击，打击DDoS等攻击基础设施。 [原文](https://krebsonsecurity.com/2026/05/netherlands-seizes-800-servers-arrests-2-for-aiding-cyberattacks/)
+- 微软取消在威斯康星州建设244英亩数据中心的计划，因社区反对，凸显大型数据中心扩张面临的地方阻力。 [原文](https://www.tmj4.com/news/racine-county/microsoft-pulls-plug-on-plans-for-244-acre-data-center-in-caledonia-after-community-pushback)
+- 日本7-Eleven创始人铃木敏文逝世，他主导引入POS系统和单品管理技术，深刻影响全球便利店行业。 [原文](https://www.referenceforbusiness.com/biography/S-Z/Suzuki-Toshifumi-1932.html)
+- IBM剥离出全球首家纯量子芯片代工厂，采用300mm超导硅晶圆工艺，推动量子计算商业化量产。 [原文](https://futurumgroup.com/insights/2-billion-chips-act-investment-in-quantum-bets-on-ibms-300mm-superconducting-silicon/)
+- Geomatic 是一个命令驱动的几何工作室，支持自动微分，为几何计算与机器学习结合提供新工具。 [原文](https://www.tinyvolt.com/geomatic)
+- Mythos 1 发布，neocloud浪潮兴起，MCP转向无状态化，加速AI基础设施升级。 [原文](https://tldr.tech/ai/2026-05-25)
+- 教皇方济各发布通谕《Magnifica Humanitas》，聚焦人工智能与人类尊严，倡导技术以人为本。 [原文](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
+- 京东JoyInside戴文军提出AI终极形态是融入家居物品，推动智能家居AI化变革。 [原文](https://www.qbitai.com/2026/05/424794.html)
+- Waymo因无人车雨天故障宣布大规模召回并暂停多城Robotaxi服务，暴露自动驾驶恶劣天气技术短板。 [原文](https://www.qbitai.com/2026/05/424610.html)
+- 蚂蚁灵波LingBot-VA论文被机器人顶会RSS 2026接收，让机器人边推演边行动，提升实时决策能力。 [原文](https://www.qbitai.com/2026/05/424581.html)
+- 蚂蚁灵波沈宇军提出物理世界独有模型才是机器人终局，立志打造机器人时代的安卓系统。 [原文](https://www.qbitai.com/2026/05/424584.html)
+- 2026投资界SuperLink大会定档6月10-11日，打造创投生态超级枢纽。 [原文](https://www.qbitai.com/2026/05/424605.html)
+- 华为具身大脑一号位创业，基于认知科学构建世界模型，获得亿元级融资。 [原文](https://www.qbitai.com/2026/05/423455.html)
+- UniPat AI发布SaaS-Bench评测，Claude等模型完全通过率最高仅3.8%，表明AI全自动办公仍属幻想。 [原文](https://www.qbitai.com/2026/05/424277.html)
+- 2026智源大会由图灵奖得主领衔，集结中国大模型第一梯队，现已开放报名。 [原文](https://www.qbitai.com/2026/05/424551.html)
+- Greptile-apps 项目登上 GitHub Trending，推动开源时序数据库应用生态发展。 [原文](https://github.com/apps/greptile-apps)
+- paperless-ngx 开源文档管理系统支持自动分类、OCR与多语言搜索，助力无纸化办公。 [原文](https://github.com/paperless-ngx/paperless-ngx)
+- affaan-m/ECC 项目实现椭圆曲线密码学功能，有望推动加密算法在区块链、物联网等领域的应用。 [原文](https://github.com/affaan-m/ECC)
+- GitHub Trending 上出现 apps/claude 项目，具体技术亮点未提供。 [原文](https://github.com/apps/claude)
+
+## 💰 财经板块
+
+今日暂无财经资讯。
+```
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-26.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-26-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-26-doubao-podcast.mp3" type="audio/mpeg" length="21369357" />
+    </item>
+    <item>
+      <title>2026-05-25 每日资讯播报（豆包双人播客）</title>
+      <pubDate>Mon, 25 May 2026 05:09:18 +0800</pubDate>
+      <guid isPermaLink="false">2026-05-25-doubao-podcast</guid>
+      <description>```markdown
+# 2026年05月25日 - 每日科技播报
+
+&gt; 今日财经板块暂无相关资讯，以下是技术板块全部内容。
+
+## 技术板块
+
+- 澳大利亚四天工作周研究显示员工生产力显著提升，为弹性工作制提供数据支撑。[原文链接](https://scienceaim.com/australia-just-proved-the-four-day-work-week-works-here-is-what-the-data-actually-says/)
+- Flick（YC F25）招聘前端工程师，打造AI电影制作领域的“Figma”，降低电影制作门槛。[原文链接](https://www.ycombinator.com/companies/flick/jobs/Tdu6FH6-senior-frontend-engineer)
+- 内存成本已占AI芯片组件成本的近三分之二，凸显HBM等先进存储技术的关键性，重塑AI硬件成本格局。[原文链接](https://epoch.ai/data-insights/ai-chip-component-cost-shares)
+- 提出贝叶斯建模方法处理数据来源坐标未知问题，为地理统计、环境监测等领域提供不确定性处理新方案。[原文链接](https://christopherkrapu.com/blog/2026/dont-know-where-your-data-is-from/)
+- 文章批评将Claude等AI当作系统架构师，提醒开发者应坚持人类主导设计决策，避免过度依赖AI生成方案。[原文链接](https://www.hollandtech.net/claude-is-not-your-architect/)
+- Usborne 80年代计算机书籍以漫画和趣味故事启蒙编程，游戏化教学影响早期计算机教育。[原文链接](https://usborne.com/us/books/computer-and-coding-books)
+- Ruby for Good 活动组织开发者利用Ruby构建公益项目，推动技术向善。[原文链接](https://ti.to/codeforgood/rubyforgood)
+- DeepSeek推出reasonix原生编码代理，高缓存与低成本降低AI编程工具使用门槛。[原文链接](https://esengine.github.io/DeepSeek-Reasonix/)
+- Apple发布PICO感知图像编解码器，结合感知损失与GAN在低码率下实现高视觉质量。[原文链接](https://apple.github.io/ml-pico/)
+- 研究揭示LLM在后端代码生成中的“约束衰减”现象，对提升复杂代码任务鲁棒性具有警示意义。[原文链接](https://arxiv.org/abs/2605.06445)
+- Greg Brockman访谈讨论OpenAI多模态能力、AI安全与对齐，强调负责任的AGI发展路径。[原文链接](https://fs.blog/knowledge-project-podcast/greg-brockman/)
+- AMD Vivado 2026.1免费版取消Linux支持，仅保留Windows，影响开源及低成本FPGA开发者。[原文链接](https://adaptivesupport.amd.com/s/question/0D5Pd00001YQLdMKAX/why-is-vivado-20261-dropping-linux-support-for-free-tier-?language=en_US)
+- 硅谷投资人张璐预测未来推理将消耗70%算力，训练仅占30%，产业整合速度才是AI落地竞争力。[原文链接](https://www.qbitai.com/2026/05/423382.html)
+- 谷歌CEO承认编码能力落后，但搜索迎来25年来最大改版，AI融入但未全面转向。[原文链接](https://www.qbitai.com/2026/05/423390.html)
+- Anthropic发布Claude官方插件库，登上GitHub趋势榜，标准化接口推动大模型应用生态建设。[原文链接](https://github.com/anthropics/claude-plugins-official)
+- Agent含金量持续提升，大厂集体下场后创业公司仍有差异化机会，聚焦自主决策与工具调用。[原文链接](https://www.qbitai.com/2026/05/423421.html)
+- 胡彦斌正在学习Vibe Coding，新兴编程方式引发跨界关注，推动娱乐与编程领域融合。[原文链接](https://www.qbitai.com/2026/05/423213.html)
+- Anthropic发布knowledge-work-plugins，实现知识工作自动化，推动AI辅助办公效率提升。[原文链接](https://github.com/anthropics/knowledge-work-plugins)
+- shiyu-coder开发的Kronos项目登上GitHub Trending，具体功能需进一步查阅项目主页。[原文链接](https://github.com/shiyu-coder/Kronos)
+- earendil-works/pi项目登上GitHub Trending，具体技术亮点未详细说明。[原文链接](https://github.com/earendil-works/pi)
+- codecrafters-io/build-your-own-x 提供从零构建数据库、编译器、区块链等教程，强调动手实践。[原文链接](https://github.com/codecrafters-io/build-your-own-x)
+- manaflow-ai/cmux 是一个Go语言多路复用库，低开销连接复用提升高并发微服务资源利用率。[原文链接](https://github.com/manaflow-ai/cmux)
+```
+
+本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-25.md`。
+
+- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-25-doubao-podcast.mp3&gt;</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-25-doubao-podcast.mp3" type="audio/mpeg" length="15417549" />
+    </item>
+  </channel>
+</rss>
