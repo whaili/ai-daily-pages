@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:01:34 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:10:47 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-09 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Wed, 09 Dec 2026 05:10:47 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-09-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-09)
+
+**今日重点**
+- [NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET](https://www.slcyber.io/research/nemesiis) · [开源/工程] Hacker News
+- [[宝玉] A great use case for the Gemini Decisions API. The original post cost 1.5 cents and had AI watch 160 videos and make 1,440 judgments to pick...](https://x.com/dotey/status/2130395451685851206) · [X KOL] 本机 Chrome 桥
+- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) · [开源/工程] HuggingFace Blog
+- [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/) · [AI 工程/工具] Simon Willison
+- [Google 发布 Nano Banana 3 图像模型：支持物体级编辑、图层拆分与透明背景输出](https://www.bestblogs.dev/status/2130369392919900410?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/) · [模型/厂商] Google DeepMind Blog
+- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) · [模型/厂商] OpenAI News
+- [Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️](https://tldr.tech/ai/2026-12-08) · [每日精选] TLDR AI
+- [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) · [模型/厂商] Anthropic Research
+- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) · [开源/工程] GitHub Trending
+- [iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey](https://iis2bleed.com/) · [开源/工程] Hacker News
+- [[歸藏] Nano banana 3 is officially out! This new version brings major improvements to image controllability. - Isolate objects by clicking or using...](https://x.com/op7418/status/2130349507137482899) · [X KOL] 本机 Chrome 桥
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) · [开源/工程] HuggingFace Blog
+- [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) · [AI 工程/工具] Simon Willison
+- [Anthropic 前工程师 Gavin Weinberg 辞职捐股权入 Encode 推动 AI 立法：Claude 主导研发占比半年从 1% 涨至 25%，预警 AI 事故最可能死因](https://www.bestblogs.dev/status/2130367962234445835?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+
+**其他动态**
+- [What are OnlyFans creators really selling?](https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling)
+- [Vega](https://www.nianticspatial.com/blog/vega)
+- [A.I. may threaten vital tool for digital security, NSA fears](https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ)
+- [评论梁杰财 GoFundMe：破万捐款皆 PR 作秀，名人捐款榜单曝光](https://www.bestblogs.dev/status/2130367527129886819?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
+- [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
+- [Frank Miller, Comic Book Titan, Dies at 69](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
+- [Google 开源 Anneal：Rust 代码形式化验证器，MIR 译 Lean 4 内核检查](https://www.bestblogs.dev/status/2130348638614479133?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+- [Meta 发布 Muse Ember 1.1：性能提升、成本减半、价格降 30%、限时免费](https://www.bestblogs.dev/status/2130347279265804768?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
+- [The EU is sneaking Chat Control mass surveillance through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance)
+- [英伟达收购 Mellanox 曾向大国承诺不迁关键技术至美，H800 集群已在大国落地](https://www.bestblogs.dev/status/2130344579539067174?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Claude Code 会悄悄起草反馈报告给 Anthropic，可在配置中关闭](https://www.bestblogs.dev/status/2130343199403315584?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [DoorDash 泄露 2.74 亿邮箱，近半未见于既有泄露库，官方通知存疑](https://www.bestblogs.dev/status/2130342431577211208?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Ark 架构：路由器动态决定 Token 走注意力还是 SSM，90% 内存省却](https://www.bestblogs.dev/status/2130341858144641292?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [一加手机早期极端营销案例](https://www.bestblogs.dev/status/2130341382388863068?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)
+- [Instinct 核心产品哲学与信任机制](https://www.bestblogs.dev/status/2130336602576859380?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [The Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16037)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-09-ai-daily-podcast.mp3" type="audio/mpeg" length="11256140" />
+    </item>
     <item>
       <title>2026-12-08 AI 全栈每日播报（Gemini TTS 兜底）</title>
       <pubDate>Tue, 08 Dec 2026 09:01:34 +0800</pubDate>
@@ -2130,46 +2176,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-26-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-26-doubao-podcast.mp3" type="audio/mpeg" length="21369357" />
-    </item>
-    <item>
-      <title>2026-05-25 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Mon, 25 May 2026 05:09:18 +0800</pubDate>
-      <guid isPermaLink="false">2026-05-25-doubao-podcast</guid>
-      <description>```markdown
-# 2026年05月25日 - 每日科技播报
-
-&gt; 今日财经板块暂无相关资讯，以下是技术板块全部内容。
-
-## 技术板块
-
-- 澳大利亚四天工作周研究显示员工生产力显著提升，为弹性工作制提供数据支撑。[原文链接](https://scienceaim.com/australia-just-proved-the-four-day-work-week-works-here-is-what-the-data-actually-says/)
-- Flick（YC F25）招聘前端工程师，打造AI电影制作领域的“Figma”，降低电影制作门槛。[原文链接](https://www.ycombinator.com/companies/flick/jobs/Tdu6FH6-senior-frontend-engineer)
-- 内存成本已占AI芯片组件成本的近三分之二，凸显HBM等先进存储技术的关键性，重塑AI硬件成本格局。[原文链接](https://epoch.ai/data-insights/ai-chip-component-cost-shares)
-- 提出贝叶斯建模方法处理数据来源坐标未知问题，为地理统计、环境监测等领域提供不确定性处理新方案。[原文链接](https://christopherkrapu.com/blog/2026/dont-know-where-your-data-is-from/)
-- 文章批评将Claude等AI当作系统架构师，提醒开发者应坚持人类主导设计决策，避免过度依赖AI生成方案。[原文链接](https://www.hollandtech.net/claude-is-not-your-architect/)
-- Usborne 80年代计算机书籍以漫画和趣味故事启蒙编程，游戏化教学影响早期计算机教育。[原文链接](https://usborne.com/us/books/computer-and-coding-books)
-- Ruby for Good 活动组织开发者利用Ruby构建公益项目，推动技术向善。[原文链接](https://ti.to/codeforgood/rubyforgood)
-- DeepSeek推出reasonix原生编码代理，高缓存与低成本降低AI编程工具使用门槛。[原文链接](https://esengine.github.io/DeepSeek-Reasonix/)
-- Apple发布PICO感知图像编解码器，结合感知损失与GAN在低码率下实现高视觉质量。[原文链接](https://apple.github.io/ml-pico/)
-- 研究揭示LLM在后端代码生成中的“约束衰减”现象，对提升复杂代码任务鲁棒性具有警示意义。[原文链接](https://arxiv.org/abs/2605.06445)
-- Greg Brockman访谈讨论OpenAI多模态能力、AI安全与对齐，强调负责任的AGI发展路径。[原文链接](https://fs.blog/knowledge-project-podcast/greg-brockman/)
-- AMD Vivado 2026.1免费版取消Linux支持，仅保留Windows，影响开源及低成本FPGA开发者。[原文链接](https://adaptivesupport.amd.com/s/question/0D5Pd00001YQLdMKAX/why-is-vivado-20261-dropping-linux-support-for-free-tier-?language=en_US)
-- 硅谷投资人张璐预测未来推理将消耗70%算力，训练仅占30%，产业整合速度才是AI落地竞争力。[原文链接](https://www.qbitai.com/2026/05/423382.html)
-- 谷歌CEO承认编码能力落后，但搜索迎来25年来最大改版，AI融入但未全面转向。[原文链接](https://www.qbitai.com/2026/05/423390.html)
-- Anthropic发布Claude官方插件库，登上GitHub趋势榜，标准化接口推动大模型应用生态建设。[原文链接](https://github.com/anthropics/claude-plugins-official)
-- Agent含金量持续提升，大厂集体下场后创业公司仍有差异化机会，聚焦自主决策与工具调用。[原文链接](https://www.qbitai.com/2026/05/423421.html)
-- 胡彦斌正在学习Vibe Coding，新兴编程方式引发跨界关注，推动娱乐与编程领域融合。[原文链接](https://www.qbitai.com/2026/05/423213.html)
-- Anthropic发布knowledge-work-plugins，实现知识工作自动化，推动AI辅助办公效率提升。[原文链接](https://github.com/anthropics/knowledge-work-plugins)
-- shiyu-coder开发的Kronos项目登上GitHub Trending，具体功能需进一步查阅项目主页。[原文链接](https://github.com/shiyu-coder/Kronos)
-- earendil-works/pi项目登上GitHub Trending，具体技术亮点未详细说明。[原文链接](https://github.com/earendil-works/pi)
-- codecrafters-io/build-your-own-x 提供从零构建数据库、编译器、区块链等教程，强调动手实践。[原文链接](https://github.com/codecrafters-io/build-your-own-x)
-- manaflow-ai/cmux 是一个Go语言多路复用库，低开销连接复用提升高并发微服务资源利用率。[原文链接](https://github.com/manaflow-ai/cmux)
-```
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-25.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-25-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-25-doubao-podcast.mp3" type="audio/mpeg" length="15417549" />
     </item>
   </channel>
 </rss>
