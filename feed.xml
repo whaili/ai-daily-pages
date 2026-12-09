@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:10:47 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:11:44 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-10 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Thu, 10 Dec 2026 05:11:44 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-10-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-10)
+
+**今日重点**
+- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) · [开源/工程] HuggingFace Blog
+- [[宝玉] Google is putting Gemini agents into Gmail and Docs: no extra charge for Workspace business plans, and you can also give your team an AI cow...](https://x.com/dotey/status/2130726177279037717) · [X KOL] 本机 Chrome 桥
+- [Google 将 Gemini Agent 引入 Gmail 和 Docs 的商业化落地与竞争格局分析](https://www.bestblogs.dev/status/2130726177279037717?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) · [模型/厂商] OpenAI News
+- [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/) · [AI 工程/工具] Simon Willison
+- [Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊](https://tldr.tech/ai/2026-12-09) · [每日精选] TLDR AI
+- [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance) · [模型/厂商] Anthropic Research
+- [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) · [开源/工程] GitHub Trending
+- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) · [开源/工程] HuggingFace Blog
+- [[karminski3] The biggest stumbling block in the first round of testing was max thinking intensity. When I was putting together various flashy demos, it w...](https://x.com/karminski3/status/2130583108982607972) · [X KOL] 本机 Chrome 桥
+- [音乐出版商新诉状称 Dario Amodei 批准下载 LibGen 种子](https://www.bestblogs.dev/status/2130720132901294314?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) · [模型/厂商] OpenAI News
+- [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/) · [AI 工程/工具] Simon Willison
+- [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) · [开源/工程] GitHub Trending
+- [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval) · [开源/工程] HuggingFace Blog
+
+**其他动态**
+- [Black Forest Labs 发布 FLUX 3.1 Video 视频模型](https://www.bestblogs.dev/status/2130717179326980441?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 优化 3D 模型材质效果显著提升](https://www.bestblogs.dev/status/2130705456654078337?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [提升 AI 应用效率的底层规律](https://www.bestblogs.dev/status/2130688788254884275?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [量子计算机威胁下的比特币安全警示](https://www.bestblogs.dev/status/2130685690262471136?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Google 为 MIT 部署首台商用量子计算机](https://www.bestblogs.dev/status/2130682501589045531?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Happy Wan 电影打击感实测推荐](https://www.bestblogs.dev/status/2130681124733280589?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 助力发现 20 万新细菌种类的科研突破](https://www.bestblogs.dev/status/2130680861054161147?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [北航 RML 论文详解：神经算子引入显式记忆回路](https://www.bestblogs.dev/status/2130664765022515391?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Sculta：用 Rust 开发的轻量化 AI 3D 建模工具实测](https://www.bestblogs.dev/status/2130663119630553457?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [OpenRouter 2026 AI 年度报告完整链接](https://www.bestblogs.dev/status/2130662386868834376?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [OpenRouter 2026 AI 年度报告：Agent 成为主要用户](https://www.bestblogs.dev/status/2130662384629158345?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 驱动的 2D 游戏开发体验](https://www.bestblogs.dev/status/2130655556805484677?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [腾讯 Hy3D PolyGen 3.0 提升 3D 资产工程可用性](https://www.bestblogs.dev/status/2130654079282294979?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Claude IP 质量检测经验分享](https://www.bestblogs.dev/status/2130650258594254944?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [宇树机器人零日漏洞披露与厂商响应](https://www.bestblogs.dev/status/2130648054403637361?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [CodeAny 解决 Claude 账号封号与隐私问题](https://www.bestblogs.dev/status/2130643317826437535?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Multica 用户好评群体偏向决策者](https://www.bestblogs.dev/status/2130640352713510948?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Fal 平台预告 Flux 3.1 Omini 视频生成模型](https://www.bestblogs.dev/status/2130631869536629048?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [利用链接复制增加权重观察](https://www.bestblogs.dev/status/2130615847521816634?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Nano Banana 3 终极提示词指南解析 AI 视觉工作流](https://www.bestblogs.dev/status/2130614757237633418?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-10-ai-daily-podcast.mp3" type="audio/mpeg" length="10463356" />
+    </item>
     <item>
       <title>2026-12-09 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Wed, 09 Dec 2026 05:10:47 +0800</pubDate>
@@ -2128,54 +2174,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-27-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-27-doubao-podcast.mp3" type="audio/mpeg" length="16214157" />
-    </item>
-    <item>
-      <title>2026-05-26 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Tue, 26 May 2026 05:13:16 +0800</pubDate>
-      <guid isPermaLink="false">2026-05-26-doubao-podcast</guid>
-      <description>```markdown
-# 2026年05月26日 · 科技财经早报
-
-## 📡 技术板块
-
-- 日本研发出新型高超音速冲压发动机，能使东京至纽约的飞行时间缩短至2小时，有望变革长途航空运输。 [原文](https://www.bgr.com/2178211/japan-hypersonic-engine-ramjet-2-hour-flights-to-us/)
-- 阿拉斯加石油开采复兴引发北极新一波能源投资潮，聚焦国家石油储备区（NPRA）的先进钻探技术，面临环保争议。 [原文](https://fortune.com/2026/05/24/alaska-oil-revival-energy-investment-arctic-drilling-national-petroleum-reserve-npra/)
-- 挪威部署2PB华为闪存存储用于大语言模型训练，标志着华为高端存储进入北欧AI基础设施市场。 [原文](https://www.blocksandfiles.com/flash/2026/05/22/norways-2-petabytes-of-huawei-flash-storage-and-llm-training/5244910)
-- 面向自筹资金创业者的欧洲技术栈方案，每月成本低于10欧元，整合欧盟本土免费及低价云服务，降低技术门槛。 [原文](https://eualternative.eu/guides/bootstrapper-free-tier-eu-stack/)
-- 加州在反对声中提议将Linux从其年龄验证法中豁免，避免强制操作系统收集用户年龄，保护开源系统自由度。 [原文](https://www.tomshardware.com/software/linux/california-moves-to-exempt-linux-from-its-upcoming-age-verification-law-after-backlash-over-forcing-operating-systems-to-collect-users-ages-amendment-proposed-by-the-same-lawmaker-who-wrote-the-original-law)
-- Weave (YC W25) 正在招聘机器学习、人工智能、产品及设计工程师，反映初创公司对AI产品化人才的迫切需求。 [原文](https://jobs.ashbyhq.com/workweave)
-- RentFlow (YC S24) 发布招聘信息，但未提供具体技术亮点或行业影响。 [原文](https://www.ycombinator.com/companies/rentflow/jobs/V2yneIE-senior-ai-ml-lead)
-- Chert 推出 iMessage API，支持企业大规模发送、接收和自动化 iMessage 对话，适用于客户服务等场景。 [原文](https://www.trychert.com)
-- Hive (YC S14) 正在招聘高级后端开发者，支持加州及美国远程办公。 [原文](https://jobs.ashbyhq.com/hive.co/538c47f9-d008-49b7-b0d4-583d9294a481)
-- 荷兰警方扣押800台服务器并逮捕2人，指控其协助网络攻击，打击DDoS等攻击基础设施。 [原文](https://krebsonsecurity.com/2026/05/netherlands-seizes-800-servers-arrests-2-for-aiding-cyberattacks/)
-- 微软取消在威斯康星州建设244英亩数据中心的计划，因社区反对，凸显大型数据中心扩张面临的地方阻力。 [原文](https://www.tmj4.com/news/racine-county/microsoft-pulls-plug-on-plans-for-244-acre-data-center-in-caledonia-after-community-pushback)
-- 日本7-Eleven创始人铃木敏文逝世，他主导引入POS系统和单品管理技术，深刻影响全球便利店行业。 [原文](https://www.referenceforbusiness.com/biography/S-Z/Suzuki-Toshifumi-1932.html)
-- IBM剥离出全球首家纯量子芯片代工厂，采用300mm超导硅晶圆工艺，推动量子计算商业化量产。 [原文](https://futurumgroup.com/insights/2-billion-chips-act-investment-in-quantum-bets-on-ibms-300mm-superconducting-silicon/)
-- Geomatic 是一个命令驱动的几何工作室，支持自动微分，为几何计算与机器学习结合提供新工具。 [原文](https://www.tinyvolt.com/geomatic)
-- Mythos 1 发布，neocloud浪潮兴起，MCP转向无状态化，加速AI基础设施升级。 [原文](https://tldr.tech/ai/2026-05-25)
-- 教皇方济各发布通谕《Magnifica Humanitas》，聚焦人工智能与人类尊严，倡导技术以人为本。 [原文](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
-- 京东JoyInside戴文军提出AI终极形态是融入家居物品，推动智能家居AI化变革。 [原文](https://www.qbitai.com/2026/05/424794.html)
-- Waymo因无人车雨天故障宣布大规模召回并暂停多城Robotaxi服务，暴露自动驾驶恶劣天气技术短板。 [原文](https://www.qbitai.com/2026/05/424610.html)
-- 蚂蚁灵波LingBot-VA论文被机器人顶会RSS 2026接收，让机器人边推演边行动，提升实时决策能力。 [原文](https://www.qbitai.com/2026/05/424581.html)
-- 蚂蚁灵波沈宇军提出物理世界独有模型才是机器人终局，立志打造机器人时代的安卓系统。 [原文](https://www.qbitai.com/2026/05/424584.html)
-- 2026投资界SuperLink大会定档6月10-11日，打造创投生态超级枢纽。 [原文](https://www.qbitai.com/2026/05/424605.html)
-- 华为具身大脑一号位创业，基于认知科学构建世界模型，获得亿元级融资。 [原文](https://www.qbitai.com/2026/05/423455.html)
-- UniPat AI发布SaaS-Bench评测，Claude等模型完全通过率最高仅3.8%，表明AI全自动办公仍属幻想。 [原文](https://www.qbitai.com/2026/05/424277.html)
-- 2026智源大会由图灵奖得主领衔，集结中国大模型第一梯队，现已开放报名。 [原文](https://www.qbitai.com/2026/05/424551.html)
-- Greptile-apps 项目登上 GitHub Trending，推动开源时序数据库应用生态发展。 [原文](https://github.com/apps/greptile-apps)
-- paperless-ngx 开源文档管理系统支持自动分类、OCR与多语言搜索，助力无纸化办公。 [原文](https://github.com/paperless-ngx/paperless-ngx)
-- affaan-m/ECC 项目实现椭圆曲线密码学功能，有望推动加密算法在区块链、物联网等领域的应用。 [原文](https://github.com/affaan-m/ECC)
-- GitHub Trending 上出现 apps/claude 项目，具体技术亮点未提供。 [原文](https://github.com/apps/claude)
-
-## 💰 财经板块
-
-今日暂无财经资讯。
-```
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-26.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-26-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-26-doubao-podcast.mp3" type="audio/mpeg" length="21369357" />
     </item>
   </channel>
 </rss>
