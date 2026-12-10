@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:11:44 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:13:11 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-11 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Fri, 11 Dec 2026 05:13:11 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-11-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-11)
+
+**今日重点**
+- [GPT-6.2 Astra 将冷冻电子显微镜蛋白分析效率从数周提升至数小时](https://www.bestblogs.dev/en/status/2131126423024984096?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [[宝玉] Google releases Gemini Transcribe 1 speech-to-text model: about $0.19 per hour of audio, more than 30% cheaper than the previous generation;...](https://x.com/dotey/status/2131092015886524915) · [X KOL] 本机 Chrome 桥
+- [Accurate, robust transcription for real-world audio](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/) · [模型/厂商] Google DeepMind Blog
+- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) · [开源/工程] HuggingFace Blog
+- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) · [模型/厂商] OpenAI News
+- [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) · [AI 工程/工具] Simon Willison
+- [Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐](https://tldr.tech/ai/2026-12-10) · [每日精选] TLDR AI
+- [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) · [开源/工程] GitHub Trending
+- [智能体搜索需尊重查询约束条件](https://www.bestblogs.dev/en/status/2131116745670692914?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [[宝玉] Accepting a $10 billion investment from Nvidia while opposing Nvidia’s chip policies—Dario’s explanation: buying candy doesn’t mean you have...](https://x.com/dotey/status/2131074983820488976) · [X KOL] 本机 Chrome 桥
+- [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) · [模型/厂商] Google DeepMind Blog
+- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) · [开源/工程] HuggingFace Blog
+- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) · [模型/厂商] OpenAI News
+- [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/) · [AI 工程/工具] Simon Willison
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [AA-CalendarBench 完整结果链接](https://www.bestblogs.dev/en/status/2131116111433441460?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AA-CalendarBench 领导模型之间的 Token 效率分析](https://www.bestblogs.dev/en/status/2131116031175516263?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [基于风险的 PR 分类机制](https://www.bestblogs.dev/en/status/2131114535163658399?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [基于代码库的细粒度 Claude 审核策略](https://www.bestblogs.dev/en/status/2131114531279741384?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Claude Approvals Beta：如何设置初始策略文件进行 PR 审核](https://www.bestblogs.dev/en/status/2131114528100237504?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [安全与合规已成智能体工程的关键瓶颈](https://www.bestblogs.dev/en/status/2131113849143345233?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AA-CalendarBench 评估边缘 LLM 在高管日程管理方面的能力](https://www.bestblogs.dev/en/status/2131112781185466700?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Nemotron 模型背后的开放数据](https://www.bestblogs.dev/en/article/6278994040?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [浏览器工具定价模式包含沙箱访问](https://www.bestblogs.dev/en/status/2131109550606729605?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [自定义无头浏览器扩展 AI 智能体访问动态网页内容能力](https://www.bestblogs.dev/en/status/2131109544562680080?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [报文格式参考](https://www.bestblogs.dev/en/article/a609b82695?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AMD AI Academy 启动：免费课程教你打造本地 AI 智能体](https://www.bestblogs.dev/en/status/2131109193486827525?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [求职公告：构建强大的 AI 评估体系](https://www.bestblogs.dev/en/status/2131106204936257698?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Claude Code 与 Duet：主动式 AI 编码工作流](https://www.bestblogs.dev/en/status/2131105499487887415?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Claude Duet 从研究预览阶段正式推出](https://www.bestblogs.dev/en/status/2131102117209464953?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Ollama 本地 AI 指南：Stack Overflow 的 Parth 阐述实用应用](https://www.bestblogs.dev/en/status/2131101064569184368?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [直播 Webinar：探讨 LangChain 智能体的知识工厂概念](https://www.bestblogs.dev/en/status/2131100917093298500?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [访谈公告：聊聊构建 Claude Duet 的经验——Anthropic 的主动式工作智能体](https://www.bestblogs.dev/en/status/2131098623647846595?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Gemini Transcribe Live 1 在首次部分转录中表现提升，从 5.77% 降至 3.46% WER](https://www.bestblogs.dev/en/status/2131096611048858047?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Google 推出 Gemini Transcribe Live 1 与 Gemini Transcribe 1，准确率显著提升](https://www.bestblogs.dev/en/status/2131096601599033634?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-11-ai-daily-podcast.mp3" type="audio/mpeg" length="11505490" />
+    </item>
     <item>
       <title>2026-12-10 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Thu, 10 Dec 2026 05:11:44 +0800</pubDate>
@@ -2125,55 +2171,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-28-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-28-doubao-podcast.mp3" type="audio/mpeg" length="18771309" />
-    </item>
-    <item>
-      <title>2026-05-27 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Wed, 27 May 2026 05:10:05 +0800</pubDate>
-      <guid isPermaLink="false">2026-05-27-doubao-podcast</guid>
-      <description>```markdown
-# 播客节目简介：科技与财经日报
-**日期**：2026年05月27日
-
----
-
-## 技术板块
-
-- 分析Garden Grove化学储罐事故中甲基丙烯酸甲酯的自加速聚合热风险，警示化工存储安全。 [原文](https://www.science.org/content/blog-post/methyl-methacrylate-tank)
-- Sage Care (YC S24) 招聘高级软件工程师，利用AI优化医疗护理患者管理流程。 [原文](https://www.ycombinator.com/companies/sagecare/jobs/xtloH8r-senior-software-engineer)
-- 现代蓝光光驱通过第三方固件解锁翻录GameCube、Wii和Xbox 360游戏的能力，利好游戏保存与模拟器社区。 [原文](https://www.tomshardware.com/video-games/console-gaming/modern-blu-ray-drives-can-now-rip-gamecube-wii-and-xbox-360-games-to-pc-third-party-firmware-unlocks-game-rips-from-physical-media-on-select-players)
-- Stack Overflow因AI冲击转型，推出OverflowAI等工具，重塑开发者生态。 [原文](https://sherwood.news/tech/stack-overflow-forum-dead-thanks-ai-but-companys-still-kicking-ai/)
-- 结直肠癌在年轻人群中发病率上升，数据挑战现行筛查年龄指南，引发公共卫生讨论。 [原文](https://dynomight.net/crc-rates/)
-- 编程语言“函数着色”问题解析，推动async/await等简洁异步模型设计。 [原文](https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/)
-- Minicor (YC P26) 发布无需API的Windows桌面自动化平台，支持RPA工作流、版本控制与LLM验证。 [原文](https://www.minicor.com/)
-- Commodore 64 Basic实现游戏地图俯视摄像机视角，低资源消耗的2D渲染方案。 [原文](https://retrogamecoders.com/overhead-camera-view/)
-- 外包+本地AI模式将比依赖前沿AI实验室更经济，加速分布式AI应用普及。 [原文](https://www.signalbloom.ai/posts/outsourcing-plus-localai-will-soon-become-more-economical-vs-frontier-labs/)
-- DynIP推出支持RFC 2136、IPv6、DNSSEC的动态DNS服务，提升安全性与物联网场景可用性。 [原文](https://dynip.dev/)
-- 荷兰阻止美国收购关键数字基础设施供应商，凸显数字主权担忧。 [原文](https://www.politico.eu/article/netherlands-blocks-us-takeover-vital-digital-supplier/)
-- Rust语言性能分析：零成本抽象与内存安全，接近C/C++，推动系统编程安全替代。 [原文](https://github.com/yugr/rust-slides/)
-- xAI核心团队离职，同时发布Grok构建更新和Codex自定义功能，AI人才竞争加剧。 [原文](https://tldr.tech/ai/2026-05-15)
-- 国产AI实现全球首例自主造AI，训练速度比英伟达Megatron快10%。 [原文](https://www.qbitai.com/2026/05/425511.html)
-- 谷歌DeepMind用AI解决9道埃尔德什问题，其中一道困扰人类56年。 [原文](https://www.qbitai.com/2026/05/425455.html)
-- 荣耀600系列手机发布，搭载4K闪光微单Live技术，国补价2294.15元起。 [原文](https://www.qbitai.com/2026/05/425155.html)
-- 卡帕西在Anthropic最新头衔为技术员工（MTS）。 [原文](https://www.qbitai.com/2026/05/425304.html)
-- 华为发布AI DC数据基础设施全栈方案，加速行业智能化跃升。 [原文](https://www.qbitai.com/2026/05/425296.html)
-- 国产Agent模型闯入全球第一梯队，限时免费开放。 [原文](https://www.qbitai.com/2026/05/424851.html)
-- “卡车界特斯拉”获2亿美元融资，创新电动重卡方案加速卡车电动化。 [原文](https://www.qbitai.com/2026/05/425058.html)
-- GitHub Trending：`hardikpandya/stop-slop` 自动化清理冗余内容，提升开发者效率。 [原文](https://github.com/hardikpandya/stop-slop)
-- GitHub Trending：`DigitalPlatDev/FreeDomain` 提供免费域名服务，降低建站门槛。 [原文](https://github.com/DigitalPlatDev/FreeDomain)
-- GitHub Trending：`Axorax/awesome-free-apps` 收录大量免费优质应用，推动免费软件生态。 [原文](https://github.com/Axorax/awesome-free-apps)
-- GitHub Trending：`jellyfin/jellyfin` 免费开源媒体服务器，提供去中心化替代方案。 [原文](https://github.com/jellyfin/jellyfin)
-
-## 财经板块
-
-- 美国ETF数量首次超过个股数量，被动投资趋势加速，影响指数集中度与流动性。 [原文](https://www.apollo.com/wealth/the-daily-spark/more-etfs-than-stocks)
-- 西班牙因未获赌博许可证，封锁Polymarket和Kalshi等预测市场平台，欧盟监管趋严。 [原文](https://www.reuters.com/business/spain-blocks-prediction-markets-polymarket-kalshi-over-lack-gambling-licences-2026-05-26/)
-- Dropbox CEO Drew Houston宣布卸任，领导层变动或影响云存储行业格局。 [原文](https://www.cnbc.com/2026/05/26/dropbox-ceo-drew-houston-ashraf-alkarmi.html)
-```
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-27.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-27-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-27-doubao-podcast.mp3" type="audio/mpeg" length="16214157" />
     </item>
   </channel>
 </rss>
