@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:13:11 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:13:21 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-12 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Sat, 12 Dec 2026 05:13:21 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-12-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-12)
+
+**今日重点**
+- [[宝玉] This 1:1 recreation of the Paris Métro made with GPT-6.3 Astra is pretty cool too, and it even has live data! You can ride as a passenger or...](https://x.com/dotey/status/2131490276443304375) · [X KOL] 本机 Chrome 桥
+- [GPT-6.3 Astra 用 Blender 复原水晶宫](https://www.bestblogs.dev/status/2131472708349436365?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) · [模型/厂商] OpenAI News
+- [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) · [模型/厂商] Google DeepMind Blog
+- [Advice for new people in ML](https://www.interconnects.ai/p/advice-for-new-people-in-ml) · [深度观点] Interconnects
+- [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) · [AI 工程/工具] Simon Willison
+- [SpaceX Colossus 3 💻, Anthropic R&amp;D accelerates 📈, Gemini Transcribe 1 🎙️](https://tldr.tech/ai/2026-12-11) · [每日精选] TLDR AI
+- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) · [开源/工程] HuggingFace Blog
+- [xtool-org/xtool](https://github.com/xtool-org/xtool) · [开源/工程] GitHub Trending
+- [[歸藏] Midjourney V9—this style might be a bit more like a character design sheet.](https://x.com/op7418/status/2131321635433283778) · [X KOL] 本机 Chrome 桥
+- [Anthropic Claude 智能体发现人类未曾见过的基因家族](https://www.bestblogs.dev/status/2131472319742931093?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) · [模型/厂商] OpenAI News
+- [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) · [AI 工程/工具] Simon Willison
+- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) · [开源/工程] HuggingFace Blog
+- [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [OpenAI 发布 GPT-6.3 Astra：三倍额度降价，新增音视频原生支持](https://www.bestblogs.dev/status/2131470490195697806?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Claude 智能体发现新基因家族：AI 科学探索实践案例](https://www.bestblogs.dev/status/2131464459004572111?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Anthropic 内部演讲：技术乐观与适度恐惧的 AI 研发哲学](https://www.bestblogs.dev/status/2131462196211097884?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 视频技能开源：小球坠落解压视频生成](https://www.bestblogs.dev/status/2131443050023121306?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Agent 流派的悖论：企业永恒的硬约束与实体化工作流的兴亡](https://www.bestblogs.dev/status/2131428772603957333?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Mirelo Audio-to-MIDI 2.0 声转乐谱模型升级发布](https://www.bestblogs.dev/status/2131422176343670860?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Midjourney V9 图像生成缺乏 AI 特色](https://www.bestblogs.dev/status/2131418070099116229?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Claude 驱动 Kling 4.5 Preview 生成《天柱》日本高达动画片段](https://www.bestblogs.dev/status/2131410134723383471?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [百度反作弊团队创始人揭露 SEM 作弊生态及站长正道之路](https://www.bestblogs.dev/status/2131383927528886753?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Google Gemini 4 通过单句指令控制机械臂抓取透明试管](https://www.bestblogs.dev/status/2131375425343660420?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Kling 4.5 Preview 视频生成能力直出 45 秒片段](https://www.bestblogs.dev/status/2131362694494388585?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [ElevenAI 桌面版体验评测：语音输入流畅但隐私配置复杂](https://www.bestblogs.dev/status/2131344260092113135?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [MiniMax 还有高手！内部模型 MIM，今起向科研机构分级开放](https://www.bestblogs.dev/article/110e445932?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Alook：多 Agent 协作平台实现 Claude Code、Codex、Cursor 跨设备协同工作](https://www.bestblogs.dev/status/2131336688589005104?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Geoffrey Hinton 神经替代思想实验震撼分享](https://www.bestblogs.dev/status/2131323601945276723?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [开源 AI 查验工具隐私透明：从代码到法律边界](https://www.bestblogs.dev/status/2131319389349986478?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [YuE2-RS-FTW-4.6B 开源音乐模型发布](https://www.bestblogs.dev/status/2131315492090749191?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [网易有道 CEO 周枫：2026 年终观察——生产力 AI 的起点](https://www.bestblogs.dev/article/b3b325a896?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [无问芯穹中标广东联通产互 AI+PC 项目，以端云协同全栈技术加速端侧智能落地](https://www.bestblogs.dev/article/e7f826f7fe?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 订阅开销暴露：每月超 2600 元的实际成本](https://www.bestblogs.dev/status/2131305876560769443?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-12-ai-daily-podcast.mp3" type="audio/mpeg" length="14451319" />
+    </item>
     <item>
       <title>2026-12-11 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Fri, 11 Dec 2026 05:13:11 +0800</pubDate>
@@ -2124,53 +2170,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-29-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-29-doubao-podcast.mp3" type="audio/mpeg" length="12937581" />
-    </item>
-    <item>
-      <title>2026-05-28 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Thu, 28 May 2026 05:11:44 +0800</pubDate>
-      <guid isPermaLink="false">2026-05-28-doubao-podcast</guid>
-      <description>```markdown
-# 播客节目简介 — 2026年05月28日
-
-## 技术板块
-
-- Valve将Steam Deck售价上调超过200美元，反映组件成本上升或供需调整 [原文](https://www.theverge.com/games/938340/valve-steam-deck-price-increase)
-- YouTube将自动标记AI生成的视频，提升透明度应对虚假信息风险 [原文](https://variety.com/2026/digital/news/youtube-ai-video-labels-automatic-detection-1236758865/)
-- 在越狱的Kindle上成功运行Rust与Slint应用，展现低功耗硬件上的原生UI开发潜力 [原文](https://sverre.me/blog/rust-on-kindle/)
-- 多智能体LLM系统自动发现并复现软件漏洞，提升网络安全检测效率 [原文](https://arxiv.org/abs/2605.21779)
-- 介绍Gemini、Gopher和Finger等替代HTTPS的轻量化去中心化互联网协议 [原文](https://brennan.day/gemini-gophers-and-fingers-oh-my-alternative-internets-beyond-https/)
-- 经典游戏《模拟城市3000》通过现代技术升级至4K分辨率，延长怀旧游戏生命周期 [原文](https://www.thran.uk/writ/hdid/2025/12/simcity-3k-in-4k.html)
-- 加拿大从瑞典萨博采购GlobalEye预警机，减少对美依赖，影响全球防务供应链格局 [原文](https://www.theguardian.com/world/2026/may/27/canada-sweden-saab-globaleye-aircraft)
-- Reflex (YC W23) 正在招聘软件工程师、增长和GTM岗位 [原文](https://www.ycombinator.com/companies/reflex/jobs)
-- 研究揭示压力破坏海马体对重叠事件的整合，影响记忆推理，为PTSD等疾病提供新靶点 [原文](https://www.science.org/doi/10.1126/sciadv.aea5496?user_id=66c4bf745d78644b3aa57b08)
-- DuckDuckGo无AI搜索引擎访问量增长28%，反映用户对AI搜索的抵触情绪 [原文](https://www.pcgamer.com/hardware/duckduckgos-ai-free-search-saw-nearly-28-percent-more-visits-in-the-week-following-googles-insistence-that-people-love-ai-mode/)
-- 开源紧急求助页面，通过短信和邮件发送地理位置等信息，提供个人应急通信方案 [原文](https://help.delduca.org)
-- 开源工作空间（邮件、文档、表格、云盘），支持Web和iOS，提供私有化部署办公套件 [原文](https://tinycld.org/)
-- Last.fm脱离母公司独立运营，增强用户数据自主权，推动音乐流媒体去中心化 [原文](https://support.last.fm/t/last-fm-is-now-independent/118591)
-- XLIDE将VBA开发环境从Excel中剥离，无需安装Office即可编写和调试VBA代码 [原文](https://github.com/WilliamSmithEdward/xlide_vscode)
-- 谷歌发布Gemini 3.5 Flash模型；AI专家Karpathy加入Anthropic；OpenAI推出保证容量服务 [原文](https://tldr.tech/ai/2026-05-20)
-- Mini Micro幻想计算机基于MiniScript语言，降低创意编码门槛 [原文](https://miniscript.org/MiniMicro/index.html#about)
-- Grok发布Build CLI工具；AI硬件市场快速增长；教皇利奥警告AI伦理风险 [原文](https://tldr.tech/ai/2026-05-26)
-- 乔尼·艾维参与法拉利设计；华为芯片技术突破；Webwright推出AI工具 [原文](https://tldr.tech/tech/2026-05-26)
-- 大厂押注1400亿参数Agent生态，传统流量护城河面临瓦解，竞争转向智能体能力 [原文](https://www.qbitai.com/2026/05/425881.html)
-- 北大&amp;港中文&amp;上海AI Lab推出VGGT-Edit，5秒完成3D场景编辑，提速120倍 [原文](https://www.qbitai.com/2026/05/425870.html)
-- OpenAI挖来曾效力F1车队的公关人才，强化品牌营销与行业影响力 [原文](https://www.qbitai.com/2026/05/425857.html)
-- 复旦系具身智能初创公司获近亿元天使轮融资，聚焦触觉感知机器人 [原文](https://www.qbitai.com/2026/05/425660.html)
-- DeepSeek开发自动研究Agent，人类仅需2小时动脑即可完成论文，其余由Agent撰写 [原文](https://www.qbitai.com/2026/05/425523.html)
-- OpenAI员工分享Codex自我蒸馏方法，一段提示词即可让AI消除重复劳动 [原文](https://www.qbitai.com/2026/05/425810.html)
-- MoneyPrinterTurbo利用AI实现短视频自动生成，降低内容制作门槛 [原文](https://github.com/harry0703/MoneyPrinterTurbo)
-- Twenty开源CRM登顶GitHub Trending，提供现代化界面与高度自定义客户管理 [原文](https://github.com/twentyhq/twenty)
-- claude-code-harness集成Claude模型实现代码辅助，降低AI编码工具使用门槛 [原文](https://github.com/Chachamaru127/claude-code-harness)
-
-## 财经板块
-
-- 暂无相关资讯
-```
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-28.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-28-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-28-doubao-podcast.mp3" type="audio/mpeg" length="18771309" />
     </item>
   </channel>
 </rss>
