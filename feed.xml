@@ -5,7 +5,52 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:13:21 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:11:04 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-13 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Sun, 13 Dec 2026 05:11:04 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-13-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-13)
+
+**今日重点**
+- [Is your son giving his computer an allowance?](https://dennis.text-incubation.com/) · [开源/工程] Hacker News
+- [[歸藏] Haha, xqc is really blowing up lately. Vibe coding is becoming entertainment. Making games is the game with the most freedom.](https://x.com/op7418/status/2131802681350197642) · [X KOL] 本机 Chrome 桥
+- [Devin Bots 新功能扩展：支持连接和控制本地设备](https://www.bestblogs.dev/status/2131776753366614299?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) · [AI 工程/工具] Simon Willison
+- [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) · [开源/工程] GitHub Trending
+- [Show HN: OiaPeda, a tiny jukebox on your home WiFi](https://github.com/victorcarrico/oiapeda) · [开源/工程] Hacker News
+- [[karminski3] Here’s a quick test report on GPT 6.3 Astra for everyone. I’m sure you’ve all seen the various flashy demos of 6.3 Astra, but can it beat Fa...](https://x.com/karminski3/status/2131644693137990066) · [X KOL] 本机 Chrome 桥
+- [Meta 开源 Grog3D：从照片生成完整 3D 场景模型](https://www.bestblogs.dev/status/2131772120971755732?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/) · [AI 工程/工具] Simon Willison
+- [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) · [开源/工程] GitHub Trending
+- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · [开源/工程] Hacker News
+- [[宝玉] Made some videos with GPT 6.3 Astra](https://x.com/dotey/status/2131626187004780878) · [X KOL] 本机 Chrome 桥
+- [揭穿 micro1 借指控中国实验室进行商业投诚](https://www.bestblogs.dev/status/2131764626337456170?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [Show HN: Hacker News Power Tools](https://veeragoni.github.io/hackernews-powertools/)
+- [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
+- [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
+- [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
+- [Southern Ocean nears shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)
+- [Where we live, and where we don't](https://wherewelive.bogachev.fr/)
+- [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
+- [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
+- [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
+- [Renoise Desktop AI 代理剪辑实测](https://www.bestblogs.dev/status/2131751150970130490?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Astra 6.3 发布引发的 AI 现实反思](https://www.bestblogs.dev/status/2131746899061608497?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [利用 Google 会员权益加速 AI 3D 渲染](https://www.bestblogs.dev/status/2131743773319475518?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [利用 GPT-6.3 Astra 优化 Blender 建模与渲染工作流](https://www.bestblogs.dev/status/2131732895127794016?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
+- [Show HN: No Slop UI](https://no-slop-ui.dev/)
+- [Astra 生成 3D 建模宣传视频](https://www.bestblogs.dev/status/2131718635031015717?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Show HN: Building a peer to peer "internet"](https://github.com/plainprince/pwb)
+- [摩根大通高管 5 大预测：AI 热潮的清算时刻​ | 摩根大通 | 迈克尔·塞姆巴莱斯特 | AI 资本开支 | 信用利差 | 债务清算 | 2027 预测 | 安全与韧性 | 英伟达 | 开放权重模型](https://www.bestblogs.dev/video/03117fb1a?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Apple Store subscription trial sign-ups](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-13-ai-daily-podcast.mp3" type="audio/mpeg" length="10456968" />
+    </item>
     <item>
       <title>2026-12-12 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Sat, 12 Dec 2026 05:13:21 +0800</pubDate>
@@ -2120,56 +2165,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-30-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-30-doubao-podcast.mp3" type="audio/mpeg" length="28023597" />
-    </item>
-    <item>
-      <title>2026-05-29 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Fri, 29 May 2026 05:09:58 +0800</pubDate>
-      <guid isPermaLink="false">2026-05-29-doubao-podcast</guid>
-      <description>```markdown
-# 2026年5月29日 科技财经日报
-
-## 📌 技术板块
-
-- Caio 是一个针对超过50万个技术职位的简洁搜索引擎，专注提供干净、无干扰的搜索体验。 [原文](https://caio-jobs.com/)
-- Sam Altman和Anthropic CEO Dario Amodei近期收回此前关于“AI导致工作末日”的预测，强调AI将更多作为辅助工具。 [原文](https://fortune.com/2026/05/26/sam-altman-dario-amodei-walking-back-ai-jobs-apocalypse-prophecies-ipo/)
-- Hacker News提问帖：创业者成功需要多长时间？尝试了多少想法？ [原文](https://news.ycombinator.com/item?id=48315206)
-- Bricks and Minifigs被指控窃取一位老人价值20万美元的乐高收藏，暴露二手收藏品交易中的信任漏洞。 [原文](https://mybricklog.com/blog/bricks-minifigs-corporate-stole-old-mans-200000-lego-collection)
-- 使用Postgres即可实现持久化工作流，无需额外中间件，利用ACID事务与消息队列保证可靠执行。 [原文](https://www.dbos.dev/blog/postgres-is-all-you-need-for-durable-execution)
-- 文章列举了LLM常见“气味”（问题特征），如过度自信、幻觉、重复输出等，提醒开发者警惕模型陷阱。 [原文](https://shvbsle.in/various-llm-smells/)
-- Bitburner是一款基于编程的增量游戏，通过编写JavaScript脚本自动执行任务，融合编程学习与游戏化进程。 [原文](https://bitburner-official.github.io/)
-- Anthropic以9650亿美元估值完成650亿美元H轮融资，创AI领域融资纪录，用于开发前沿AI模型及安全研究。 [原文](https://www.anthropic.com/news/series-h)
-- py-sql-cleaner 是一个CLI工具，用于格式化Python文件中嵌入的SQL，可原地格式化或提取到.sql文件。 [原文](https://github.com/enumura1/py-sql-cleaner)
-- 作者通过学习写作的科学方法（认知科学原理）从厌恶写作变为高效写作者，帮助科研人员突破写作障碍。 [原文](https://www.science.org/content/article/i-hated-writing-until-i-learned-there-s-science-it)
-- 一项跨党派修正案被否决，该修正案原本可阻止警察使用车牌识别（LPR）技术，隐私保护受挫。 [原文](https://ipvm.com/reports/bipartisan-alpr-amendment-killed)
-- Claude Code推出动态工作流功能，允许开发者用自然语言定义并灵活调整自动化任务流程。 [原文](https://claude.com/blog/introducing-dynamic-workflows-in-claude-code)
-- Anthropic发布Claude Opus 4.8，显著提升推理准确性和代码生成质量，降低幻觉率。 [原文](https://www.anthropic.com/news/claude-opus-4-8)
-- 介绍了Lone Lisp Heap，一种为Lisp语言设计的专用内存堆，通过紧凑对象布局与分代回收减少碎片、提升性能。 [原文](https://www.matheusmoreira.com/articles/lone-lisp-heap)
-- 探讨LLVM SLP向量化器成本模型的调优方法，改进成本计算以提升自动向量化效率。 [原文](https://blog.kaving.me/blog/tuning-llvms-slp-vectorizer-cost-model/)
-- Endive是字节码联盟推出的JVM原生WebAssembly运行时，将Wasm模块编译为JVM字节码执行，性能接近原生。 [原文](https://github.com/bytecodealliance/endive)
-- OpenAI推出私有MCP增强多模态能力，Cognition获260亿美元估值，ElevenLabs发布Music v2。 [原文](https://tldr.tech/ai/2026-05-28)
-- SpaceX治理调整，NASA选定蓝色起源，Chrome内置AI上线，航天竞争加剧，AI深入浏览器端。 [原文](https://tldr.tech/tech/2026-05-27)
-- DeepSeek V4实现芯模协同，推动国产算力生态进入飞轮加速阶段，软硬件协同优化。 [原文](https://www.qbitai.com/2026/05/426293.html)
-- 沙钢与钉钉签约，将AI助手“悟空”引入钢铁生产场景，提升行业生产力。 [原文](https://www.qbitai.com/2026/05/426223.html)
-- 某公司全球首创物理AGI“双金字塔”体系，以世界模型接棒语言模型，推动通用机器人进入家庭时代。 [原文](https://www.qbitai.com/2026/05/426237.html)
-- 5篇AI生成的数学论文被接收，背后为00后创始人洪乐潼，公司获14亿元融资，标志AI在数学研究领域取得突破。 [原文](https://www.qbitai.com/2026/05/426198.html)
-- 7B参数医学AI智能体通过视觉定位技术击败o3、GPT-5等大模型，达到医学AI Agent关键拐点。 [原文](https://www.qbitai.com/2026/05/426150.html)
-- AI让非技术人员（包括8岁孩子）也能开发操作系统，一人公司拿下千万订单，编程门槛大幅降低。 [原文](https://www.qbitai.com/2026/05/426069.html)
-- 斯隆奖得主戴亮全职加盟复旦大学，将显著提升相关学科国际竞争力。 [原文](https://www.qbitai.com/2026/05/425959.html)
-- 微软推出Markitdown工具，可将PDF、Word、HTML等多种文件格式高效转换为Markdown。 [原文](https://github.com/microsoft/markitdown)
-- byoungd/English-level-up-tips 是GitHub Trending项目，系统梳理英语学习路径与方法，引发开发者社区广泛关注。 [原文](https://github.com/byoungd/English-level-up-tips)
-- GitHub Trending热门项目obra/superpowers，具体功能尚未公开，引发开发者关注。 [原文](https://github.com/obra/superpowers)
-- revfactory/harness 登上GitHub Trending榜单，有望在DevOps或自动化领域产生影响。 [原文](https://github.com/revfactory/harness)
-
-## 💰 财经板块
-
-*（今日暂无财经相关资讯，敬请期待后续内容。）*
-
-```
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-29.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-29-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-29-doubao-podcast.mp3" type="audio/mpeg" length="12937581" />
     </item>
   </channel>
 </rss>
