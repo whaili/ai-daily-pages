@@ -5,7 +5,49 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:11:04 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:13:31 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-14 AI 全栈每日播报（Gemini TTS 兜底）</title>
+      <pubDate>Mon, 14 Dec 2026 05:13:31 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-14-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-14)
+
+**今日重点**
+- [机甲自定义已更新](https://www.bestblogs.dev/status/2132157820556697782?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [[歸藏] 6.3 Astra's endless-map mecha flight game The mecha customization feature has been updated and is available to try in the original post.](https://x.com/op7418/status/2132157642479141165) · [X KOL] 本机 Chrome 桥
+- [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) · [AI 工程/工具] Simon Willison
+- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) · [开源/工程] GitHub Trending
+- [6.3 Astra 做的无限地图机甲飞行游戏](https://www.bestblogs.dev/status/2132157642479141165?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [[歸藏] A mecha flight game made by GPT-6.3 Astra running in continuous mode for 6 hours Give it a try: https:// changfeng-guizang.op7418.chatgpt.si...](https://x.com/op7418/status/2132077646934888751) · [X KOL] 本机 Chrome 桥
+- [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) · [AI 工程/工具] Simon Willison
+- [antoniaci/blackbird](https://github.com/antoniaci/blackbird) · [开源/工程] GitHub Trending
+- [视频模型迎来大降价，AI 助理明年必有一战](https://www.bestblogs.dev/podcast/971c78cd7?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [[宝玉] Grok](https://x.com/dotey/status/2132010166023238052) · [X KOL] 本机 Chrome 桥
+- [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润](https://www.bestblogs.dev/podcast/f736d0906?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [其实有了 AI 之后，再说代码数量和效率其实意义不大了。 在 - 即刻 App](https://www.bestblogs.dev/article/403b969463?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [2026 年度 AI 十大趋势发布｜量子位智库](https://www.bestblogs.dev/article/4f33dbcebd?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027](https://www.bestblogs.dev/article/ec123af392?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [自制音频分离工具，基于 GPT-6.3 Astra](https://www.bestblogs.dev/status/2132113424788213845?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Astra 6.3 的沉迷：用 AI 创造无尽的视频](https://www.bestblogs.dev/status/2132113286967730294?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [使用 Renoise MCP 与 GPT-6.3 Astra 生成周杰伦夜曲 MV](https://www.bestblogs.dev/status/2132112601274630442?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AmphionLive：实时语音对话模型发布](https://www.bestblogs.dev/status/2132103513954308552?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [创建视频 VI 模板，平衡效率与真诚](https://www.bestblogs.dev/status/2132092930387333370?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [GEO 项目工作台：提升客户满意度和合作效率的创新工具](https://www.bestblogs.dev/status/2132073983436865951?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Linux 7.5 内核正式引入 AI 原生开发工作流](https://www.bestblogs.dev/status/2132072288992583960?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [关于人类定义新生产关系的能力](https://www.bestblogs.dev/status/2132061703898861705?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [使用 GPT-6.3 Astra 重建圆明园的初步成果展示](https://www.bestblogs.dev/status/2132052702209425580?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 带来的情感冲击与社交反思](https://www.bestblogs.dev/status/2132051627607785895?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [前 GitHub Copilot 负责人开源 FDE Cookbook：30 道 AI 系统设计题与驻场工程师实战指南](https://www.bestblogs.dev/status/2132041503572648353?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [自建渲染集群为 GTP-6.3 Astra 加速，存储升级至 4T](https://www.bestblogs.dev/status/2132033090902229031?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [采用异构混推方案，性价比最高能达到海外主流算力方案的 3 倍｜商汤大装置宣善明@MEET2027](https://www.bestblogs.dev/article/b2dfd0c94b?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [OpenAI 证明π与 e 代数独立，只用 21 页](https://www.bestblogs.dev/article/1366db17dc?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [公开 1 个用 GPT 6.3 Astra 跑高精度 3D 的新技巧](https://www.bestblogs.dev/article/865f56b414?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Character AI 破产出售因未成年隐私被叫停](https://www.bestblogs.dev/status/2131981710585950493?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-14-ai-daily-podcast.mp3" type="audio/mpeg" length="1708244" />
+    </item>
     <item>
       <title>2026-12-13 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Sun, 13 Dec 2026 05:11:04 +0800</pubDate>
@@ -2005,166 +2047,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-31-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-31-doubao-podcast.mp3" type="audio/mpeg" length="19925325" />
-    </item>
-    <item>
-      <title>2026-05-30 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Sat, 30 May 2026 05:17:04 +0800</pubDate>
-      <guid isPermaLink="false">2026-05-30-doubao-podcast</guid>
-      <description>好的，这是根据您提供的今日资讯生成的播客节目简介（Show Notes）。
-
----
-
-# 今日科技速览 | 2026年05月30日
-
-欢迎收听今日的科技与财经播报。本期节目将为您盘点2026年5月30日这一天，在技术前沿与财经领域发生的重大事件和有趣动态。
-
-### 💻 技术板块
-
-- **微软0-day漏洞争端升级，研究员威胁再次泄露利用代码**
-    研究人员因与微软在漏洞披露上的争议升级，威胁再次公开Windows漏洞利用代码，可能加剧用户安全风险。
-    [阅读原文](https://www.theregister.com/security/2026/05/28/microsoft-0-day-feud-escalates-as-researcher-threatens-another-windows-exploit-dump/5248085)
-
-- **Tiny-vLLM: 高性能C++与CUDA LLM推理引擎**
-    一个轻量级、高性能的LLM推理引擎，主打极简架构和CUDA加速，旨在降低大模型在边缘设备的部署门槛。
-    [阅读原文](https://github.com/jmaczan/tiny-vllm)
-
-- **加州议会通过《保护我们的游戏法案》**
-    法案要求游戏开发商在停服时提供离线模式或移植，保护玩家数字资产，对游戏保存和数字所有权产生重要影响。
-    [阅读原文](https://www.invenglobal.com/articles/22330/stop-killing-games-movement-gains-momentum-california-assembly-passes-game-protection-bill)
-
-- **Shift公司：免费清洁服务，只为训练未来家用机器人**
-    通过免费提供家庭清洁服务收集真实环境数据，用真实场景数据提升机器人泛化能力，可能加速家用服务机器人的商业化。
-    [阅读原文](https://www.theverge.com/ai-artificial-intelligence/939765/ai-training-data-startup-shift-free-cleaning)
-
-- **Rothko：用天气数据生成抽象艺术**
-    一款根据当前天气数据（温度、湿度等）实时生成马克·罗斯科风格色块画的网页工具，对数据可视化与生成艺术有启发意义。
-    [阅读原文](https://rothko.joonas.wtf/)
-
-- **CVE-Bench: 评估LLM代理修复真实世界漏洞的新基准**
-    使用真实CVE数据，测试AI代理自动修复代码的能力，为衡量AI在安全修复中的实用性提供了标准化测试方法。
-    [阅读原文](https://giovannigatti.github.io/cve-bench/)
-
-- **探索：渲染差异（Rendering Diffs）技术**
-    文章探讨了一种高效的差异计算与渲染方法，旨在优化前端性能，减少不必要的重绘，提升Web应用的交互流畅度。
-    [阅读原文](https://pierre.computer/writing/on-rendering-diffs)
-
-- **TV Explorer：为免费在线电视带来高级UI**
-    为免费在线电视添加了高级用户界面，改善了浏览和发现体验，可能推动免费电视服务的易用性提升。
-    [阅读原文](https://tvexplorer.live)
-
-- **SQLite：持久化工作流的唯一选择**
-    文章介绍使用SQLite作为持久化工作流引擎的核心存储，无需外部数据库或消息队列，简化架构并提升可靠性。
-    [阅读原文](https://obeli.sk/blog/sqlite-is-all-you-need-for-durable-workflows/)
-
-- **Robinhood 允许AI代理自动交易股票**
-    Robinhood开放API，允许用户授权AI代理自动执行股票交易，降低自动化交易门槛，可能重塑散户投资模式。
-    [阅读原文](https://techcrunch.com/2026/05/27/robinhood-now-lets-your-ai-agents-trade-stocks/)
-
-- **Liquid AI 发布 8B-A1B 混合专家模型**
-    新模型总参数量8B但每次仅激活约1B，训练数据达38T tokens，通过高效稀疏激活实现推理速度与性能的平衡，有望降低边缘部署门槛。
-    [阅读原文](https://www.liquid.ai/blog/lfm2-5-8b-a1b)
-
-- **研究表明：CAPTCHA 仍能有效检测 AI 代理**
-    研究显示，通过分析细微交互模式等高级技术，现有CAPTCHA仍能有效识别AI，验证了其在反自动化领域的有效性。
-    [阅读原文](https://research.roundtable.ai/captchas-detect-ai/)
-
-- **GTA 6 开发者成立工会**
-    Rockstar Games员工宣布成立工会，旨在改善工作条件和权益，是游戏行业劳工组织化的重要里程碑。
-    [阅读原文](https://rockstarintel.com/gta-6-developers-announce-rockstar-games-union/)
-
-- **xAI对Cursor设限、DeepSWE、中国AI旅行限制**
-    xAI对Cursor工具设置使用限制，DeepSWE推出新AI编程助手，中国实施AI相关旅行限制，推动AI工具规范化并加剧技术壁垒。
-    [阅读原文](https://tldr.tech/ai/2026-05-27)
-
-- **Opus 4.7 Fast、Qwen Image 2.0、Serverless GPUs**
-    发布Opus 4.7 Fast模型加速推理，Qwen Image 2.0提升图像生成质量，推出serverless GPU降低算力成本，推动AI应用普惠化。
-    [阅读原文](https://tldr.tech/ai/2026-05-13)
-
-- **Qwen 3.7、Cursor Composer 2.5、Anthropic收购Stainless**
-    Qwen 3.7发布强化推理能力的新模型；Cursor Composer 2.5提升多文件代码编辑效率；Anthropic收购Stainless整合API工具链。
-    [阅读原文](https://tldr.tech/ai/2026-05-19)
-
-- **Nvidia投资400亿美元、Anthropic收购算力、Mistral增长**
-    英伟达、Anthropic与Mistral的动向凸显AI行业资本与算力集中趋势，推动基础设施竞争和技术迭代。
-    [阅读原文](https://tldr.tech/ai/2026-05-11)
-
-- **Claude自我改进智能体、Anthropic SpaceX合作、ProgramBench**
-    Anthropic推出Claude自我改进智能体，与SpaceX合作，并发布编程基准，涵盖AI在太空应用及编程评估标准化。
-    [阅读原文](https://tldr.tech/ai/2026-05-07)
-
-- **特斯拉机器人工厂、太空数据中心、推送通知的未来**
-    特斯拉建设机器人工厂；太空数据中心利用卫星降低能耗；推送通知的未来融合AI预测用户意图。
-    [阅读原文](https://tldr.tech/tech/2026-05-28)
-
-- **Starship v3发射、AI对就业影响、代理身份认证**
-    Starship v3提升运力；研究量化AI对白领岗位的替代风险；推出面向AI代理的身份认证协议。
-    [阅读原文](https://tldr.tech/tech/2026-05-25)
-
-- **空气Pod摄像头、GPT-Realtime-2、Cloudflare AI裁员**
-    苹果AirPods或将集成摄像头；GPT-Realtime-2实现实时语音交互；Cloudflare裁减AI团队优化成本。
-    [阅读原文](https://tldr.tech/tech/2026-05-08)
-
-- **比亚迪自研4nm AI芯片**
-    比亚迪自研的4nm AI芯片，制程对标英伟达，算力超越特斯拉，用于智能驾驶，展现自主技术突破。
-    [阅读原文](https://www.qbitai.com/2026/05/426557.html)
-
-- **面壁智能“开源周”：定义端侧AI终局**
-    面壁智能通过“开源周”系统性展示端侧AI技术布局，推动端侧AI标准化与普及。
-    [阅读原文](https://www.qbitai.com/2026/05/426542.html)
-
-- **PPIO入选「2026 Global AI 100」**
-    PPIO凭借AI技术实力入选，展现了在分布式云与边缘计算领域的技术创新，引领中国企业出海浪潮。
-    [阅读原文](https://www.qbitai.com/2026/05/426548.html)
-
-- **光帆科技与腾讯出行达成战略合作**
-    光帆科技与腾讯出行服务合作，并开启新一轮预售，预计将推动出行服务智能化升级。
-    [阅读原文](https://www.qbitai.com/2026/05/426552.html)
-
-- **全球首个商用AI主机发布，免费赠送5亿Tokens**
-    全球首个商用AI主机发布，免费赠送5亿Tokens，大幅降低AI应用成本，有望推动行业革新。
-    [阅读原文](https://www.qbitai.com/2026/05/426479.html)
-
-- **腾讯AI游戏创作平台：零基础也能制作大作**
-    腾讯推出AI游戏创作平台，大幅降低游戏开发门槛，推动下一波AI创作浪潮在游戏领域爆发。
-    [阅读原文](https://www.qbitai.com/2026/05/426447.html)
-
-- **腾讯发布智能体创意工作室Miora**
-    腾讯发布智能体创意工作室Miora，让个人用户拥有完整创意设计能力，赋能个人创作者。
-    [阅读原文](https://www.qbitai.com/2026/05/426400.html)
-
-- **清华团队打造“智能算力电网”，Token成本降40%**
-    清华系团队通过优化算力调度，将大模型单位Token成本降低40%，有望推动AI普惠。
-    [阅读原文](https://www.qbitai.com/2026/05/426353.html)
-
-- **全球首个“事件级预测”具身智能世界模型发布**
-    该模型实现从按帧学动作到按事件理解世界的技术跨越，推动具身智能认知层级跃升。
-    [阅读原文](https://www.qbitai.com/2026/05/426366.html)
-
-- **Claude 4.8炸场：支持数百子智能体并行任务**
-    Claude 4.8支持数百子智能体并行执行长时间任务，部分能力超越Mythos，显著提升AI自主性。
-    [阅读原文](https://www.qbitai.com/2026/05/426314.html)
-
-- **GitHub Trending 项目合集**
-    - [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)
-    - [taste-skill](https://github.com/Leonxlnx/taste-skill)
-    - [cursor/plugins](https://github.com/cursor/plugins)
-    - [run-llama/liteparse](https://github.com/run-llama/liteparse)
-    - [galilai-group/stable-worldmodel](https://github.com/galilai-group/stable-worldmodel)
-
-### 📈 财经板块
-
-- **加拿大陷入技术性衰退**
-    加拿大统计局数据显示2026年5月GDP下滑，经济连续两季负增长，可能抑制科技行业融资与扩张，削弱北美技术市场信心。
-    [阅读原文](https://www.cbc.ca/news/business/recession-gdp-may-2026-statscan-9.7216352)
-
----
-
-以上就是本期节目的全部内容。感谢您的收听，我们下期再见！如果您觉得内容不错，欢迎订阅我们的播客，并在各大平台给我们点赞留言。
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-30.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-30-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-30-doubao-podcast.mp3" type="audio/mpeg" length="28023597" />
     </item>
   </channel>
 </rss>
