@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:13:31 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:13:54 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-15 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Tue, 15 Dec 2026 05:13:54 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-15-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-15)
+
+**今日重点**
+- [[宝玉] skydive helps users fold origami cranes, adjusting the tutorial video based on their progress. Feels like using a sledgehammer to crack a nu...](https://x.com/dotey/status/2132577002725020126) · [X KOL] 本机 Chrome 桥
+- [ChatGPT Skydive：语音控制 Mac 操作，速度提升 10 倍](https://www.bestblogs.dev/status/2132572492434682273?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) · [模型/厂商] OpenAI News
+- [Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek) · [深度观点] Interconnects
+- [GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐](https://tldr.tech/ai/2026-12-14) · [每日精选] TLDR AI
+- [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) · [AI 工程/工具] Simon Willison
+- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) · [开源/工程] GitHub Trending
+- [[歸藏] Does OpenAI have something new?](https://x.com/op7418/status/2132515761642209704) · [X KOL] 本机 Chrome 桥
+- [ChatGPT 整合 Chat 与 Work，额度共享机制解析](https://www.bestblogs.dev/status/2132542309090603305?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Meet Skydive](https://openai.com/index/meet-skydive) · [模型/厂商] OpenAI News
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · [AI 工程/工具] Simon Willison
+- [openai/openai-cookbook](https://github.com/openai/openai-cookbook) · [开源/工程] GitHub Trending
+- [[karminski3] A whole bunch of Chinese-made flash models are about to drop, and I reckon even DeepSeek is going to be left reeling......](https://x.com/karminski3/status/2132474920294924731) · [X KOL] 本机 Chrome 桥
+- [Google 发布全新版 Gemini Agent：长对话与免费任务执行](https://www.bestblogs.dev/status/2132541837277598174?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [At CodeRabbit, a designer turns ideas into software with Codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex) · [模型/厂商] OpenAI News
+
+**其他动态**
+- [DeepSeek V4.1-Flash-1214 发布：多工具并行与电脑操作能力升级](https://www.bestblogs.dev/status/2132540123375907306?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [GPT-6.3 Astra 还原梅根·马克尔笔迹](https://www.bestblogs.dev/status/2132538462364631345?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [为 Open Artifacts 评论添加标注功能](https://www.bestblogs.dev/status/2132536226469015818?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [GPT-6.3 Astra 在浏览器中实现照片级 3D 渲染实践](https://www.bestblogs.dev/status/2132532523557122376?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 黑科技揭秘：跨平台订阅+双语翻译](https://www.bestblogs.dev/status/2132510810413162566?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Suno v6.1 版本发布，声音更清晰](https://www.bestblogs.dev/status/2132510373517603312?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Mimik 神器实现操作录屏自动生成图文教程](https://www.bestblogs.dev/status/2132505902771027973?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [CUDA-X 正在成为现实世界物理引擎 蒙娜丽莎渲染演示](https://www.bestblogs.dev/status/2132505644645195916?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Kling 4.5 内部测试案例分享](https://www.bestblogs.dev/status/2132494922930680172?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Kling 4.5 预览版发布](https://www.bestblogs.dev/status/2132494786926133459?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 优化网络速度：构建网络体检工具](https://www.bestblogs.dev/status/2132491951098466641?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [作者制作文旅宣传片 Skills，承诺明日免费开源](https://www.bestblogs.dev/status/2132477112628002855?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [DeepSeek-V4.1-Flash 发布及华为 Ascend 950DT 加速器优化计划](https://www.bestblogs.dev/status/2132475059180609932?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [从 LLM 到 JEPA：预测范式的跨越论述](https://www.bestblogs.dev/status/2132466567829213198?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [阿里 QwenAudio 推出 CosyVoice 免费语音键盘，实现语音转文本、翻译、邮件写作](https://www.bestblogs.dev/status/2132465883448525075?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Manus 创始人张涛分享 AI 时代的产品创新](https://www.bestblogs.dev/status/2132463535242518966?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Vite 高危漏洞 CVE-2026-140097 被用于窃取 AI 工具凭证](https://www.bestblogs.dev/status/2132460619399913497?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [[歸藏] DeepSeek-V4.1 flash 1214 released What has it been eating to get its Terminal bench 4.1 score up this high? It’s almost on par with 6.2 Sol ...](https://x.com/op7418/status/2132453159348187555)
+- [Linus Torvalds 讽刺 AI 卷王与美国加班文化 7.4-rc7 发布](https://www.bestblogs.dev/status/2132445514524143840?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [细节更清晰，生成更可控｜Seed3D 3.0 正式发布](https://www.bestblogs.dev/article/1191647bd0?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-15-ai-daily-podcast.mp3" type="audio/mpeg" length="14437620" />
+    </item>
     <item>
       <title>2026-12-14 AI 全栈每日播报（Gemini TTS 兜底）</title>
       <pubDate>Mon, 14 Dec 2026 05:13:31 +0800</pubDate>
@@ -1976,77 +2022,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-01-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-01-doubao-podcast.mp3" type="audio/mpeg" length="27206829" />
-    </item>
-    <item>
-      <title>2026-05-31 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Sun, 31 May 2026 05:13:42 +0800</pubDate>
-      <guid isPermaLink="false">2026-05-31-doubao-podcast</guid>
-      <description># 2026年05月31日 播客节目简介
-
-## 技术板块
-
-- 奥斯卡获奖《星球大战》剪辑师玛西娅·卢卡斯去世，享年80岁。她以开创性的剪辑手法赋予《星球大战》标志性节奏与情感冲击，深刻影响了现代电影叙事和科幻片行业标准。 [阅读原文](https://www.bbc.com/news/articles/cvgzy64j9l1o)
-- 一个纯Rust编写的操作系统，自带TCP/IP和TLS 1.3协议栈，能直接获取实时网页。技术亮点在于完全用Rust实现网络栈，无需依赖外部库或C代码，提升了安全性与可控性。该开源项目展示了Rust在操作系统和网络协议领域的潜力。 [阅读原文](https://github.com/rfi-irfos/rusty-penguin)
-- Jef Raskin 提出了Macintosh的早期概念，倡导直观、易用的用户界面和一体化设计，其理念直接影响了苹果产品的交互方式，为个人电脑行业的人机交互革新奠定了基础。 [阅读原文](https://lowendmac.com/2013/jef-raskin-the-visionary-behind-the-mac/)
-- 研究了合法TLS窃听的并行重构方法，通过并行加速TLS会话重建，提升了合法监听的效率，对网络监控与隐私合规平衡有重要影响。 [阅读原文](https://remyhax.xyz/posts/reproducing-lawful-tls-wiretapping/)
-- 将500年朝鲜王朝宫廷预兆的历史数据转化为现代化可观测性仪表盘，技术亮点在于用运维监控工具可视化古代记录，开创历史数据与可观测性领域结合的新范式。 [阅读原文](https://ajin.im/is/building/omen.ops/)
-- Oxide Computer推出“消失的服务处理器”技术，将服务处理器功能集成到主系统芯片中，消除独立SP硬件，降低功耗与成本，推动开放、可审计的数据中心硬件设计，影响行业标准化进程。 [阅读原文](https://oxide.computer/blog/cosmo-sp)
-- EY加拿大发布网络安全报告，其中大部分引用系AI幻觉生成的虚假内容。事件暴露了企业在专业报告中未充分核实AI生成信息的风险，或影响咨询行业对AI工具使用的信任与审计标准。 [阅读原文](https://gptzero.me/investigations/ey)
-- 文章探讨人类持续通过表情、语调等非语言信号广播情感数据，可能涉及情感识别技术应用，对隐私及人际交互领域产生影响。 [阅读原文](https://www.tonyrice.me/emotional-intelligence/)
-- 分析了Intel 8087浮点协处理器的微码，重点揭示了寄存器交换机制的技术实现细节，展示了早期浮点芯片内部设计逻辑，对理解x86浮点架构演进有参考价值。 [阅读原文](https://www.righto.com/2026/05/microcode-inside-intel-8087-floating.html)
-- 研究发现，更年期后记忆衰退与大脑中雌激素生成减少有关，而非仅卵巢功能下降。技术亮点在于首次揭示大脑局部雌激素合成对认知的关键作用。该发现为更年期认知障碍的靶向治疗提供了新方向，有望推动神经内分泌领域研究。 [阅读原文](https://news.northwestern.edu/stories/2026/05/memory-decline-after-menopause-linked-to-loss-of-estrogen-production-in-brain-tissue)
-- 通过高度图实时渲染体素地形，无需纹理即可生成逼真地貌。该技术源自1990年代游戏《Comanche》，展示了极简算法的高效性能，为低硬件成本下的3D地形渲染提供了经典参考。 [阅读原文](https://s-macke.github.io/VoxelSpace/)
-- Helios 估算英国任意地址的插电式太阳能板发电量及电费价值。技术亮点：利用政府 LIDAR 数据模拟实际天际线遮挡。行业影响：助力英国刚合法化的插电式太阳能市场，帮助用户评估收益。 [阅读原文](https://helios.southlondonscientific.com/)
-- OpenBSD团队实现了openrsync，一个rsync的替代实现，注重代码安全性和简洁性，遵循OpenBSD严格审计标准。该工具为系统管理员提供了更可靠的远程文件同步选择，推动了开源同步工具的安全实践。 [阅读原文](https://github.com/kristapsdz/openrsync)
-- Werner Herzog与Paul Cronin对谈，内容涉及电影创作与艺术哲学，无技术亮点或行业影响。 [阅读原文](https://fsgworkinprogress.com/2014/09/26/insignificant-bullets-evil-poachers-and-l-a-culture/)
-- 教皇利奥在其首份通谕中抨击技术救世主义，批判将技术视为解决一切问题的盲目信仰，呼吁警惕技术对人的异化，引发宗教与科技伦理领域的广泛讨论。 [阅读原文](https://www.economist.com/europe/2026/05/28/leos-first-encyclical-attacks-technological-messianism)
-- Gemini Extended Thinking 增强推理能力，ChatGPT 拓展金融功能，Claude Code 实现规模化编程。技术亮点在于深度思考、金融场景适配与代码扩展，推动AI在复杂推理、金融服务和软件开发领域的应用。 [阅读原文](https://tldr.tech/ai/2026-05-18)
-- 发布了GPT-5.5 Instant快速推理模型、SubQ 12M超长上下文技术及Gemini Flash升级版。亮点包括毫秒级响应、1200万token上下文窗口和轻量化部署。行业影响：推动实时交互、长文档分析和边缘AI应用，降低算力成本。 [阅读原文](https://tldr.tech/ai/2026-05-06)
-- 请提供文章正文内容，当前仅看到标题，无法提取核心信息。 [阅读原文](https://tldr.tech/ai/2026-05-04)
-- 请提供文章正文内容，以便提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-29)
-- Google IO发布AI技术更新，Karpathy加入Anthropic强化安全研究，SpaceX与Cursor合作推动航天编程自动化，加速AI行业应用与跨领域融合。 [阅读原文](https://tldr.tech/tech/2026-05-20)
-- App Store 推出智能代理功能，提升应用发现与交互体验；Alexa 集成 AI 购物能力，实现语音下单与个性化推荐；Notion 发布开发者平台，开放 API 和插件生态，推动协作工具可扩展性。 [阅读原文](https://tldr.tech/tech/2026-05-14)
-- 请提供文章内容，以便提取核心信息并生成摘要。目前仅有标题，无法进行提取操作。 [阅读原文](https://tldr.tech/tech/2026-05-15)
-- Googlebooks更新、Starship v3技术升级、Android系统大改版，涵盖数字图书、可重复使用火箭与移动OS革新，对各自行业产生重要影响。 [阅读原文](https://tldr.tech/tech/2026-05-13)
-- 请提供文章正文内容，以便我从中提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-12)
-- 请提供文章正文内容，以便我提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-11)
-- 英伟达清华团队提出Gamma-World，将世界模型从单智能体扩展到多智能体交互仿真，技术亮点在于支持多人共处场景，推动世界模型在多智能体协同与交互领域的应用发展。 [阅读原文](https://www.qbitai.com/2026/05/426643.html)
-- 请提供文章正文内容，以便提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-06)
-- 请提供文章正文内容，以便提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-04)
-- 某位AI专家帮助谷歌Gemini在IMO中首夺金牌，其技术亮点是强化数学推理能力，推动了AI在竞赛级数学领域的突破。此人曾是钢琴神童，差点成为职业钢琴家。 [阅读原文](https://www.qbitai.com/2026/05/426706.html)
-- GitHub Trending 新增 sponsors/explore 功能，让用户更便捷地发现和赞助开源项目，降低支持门槛，促进开源生态可持续发展。 [阅读原文](https://github.com/sponsors/explore)
-- GitHub Trending板块聚焦开发者动态，展示热门项目与个人，反映社区技术潮流。 [阅读原文](https://github.com/trending/developers)
-- 缺乏具体内容，无法提取摘要。 [阅读原文](https://github.com/sponsors/affaan-m)
-- Dependabot 是 GitHub 的自动化依赖更新工具，能自动检测项目中的过时或有安全漏洞的依赖，并创建拉取请求进行更新。其技术亮点在于无需人工干预即可保持依赖最新，提升开发效率与安全性。该工具已成为开源社区依赖管理的标准实践，显著降低了供应链安全风险。 [阅读原文](https://github.com/apps/dependabot)
-- GitHub Trending中apps/github-actions项目利用GitHub Actions实现自动化CI/CD流程，技术亮点是灵活的YAML配置与多平台集成，降低运维门槛，推动开发者效率提升。 [阅读原文](https://github.com/apps/github-actions)
-- Crosstalk-Solutions 的 project-nomad 登顶 GitHub Trending，该项目具体内容及技术细节尚未披露，但获得社区高度关注，有望引发分布式或云原生领域的新讨论。 [阅读原文](https://github.com/Crosstalk-Solutions/project-nomad)
-- 一个从零开始训练大语言模型的开源项目，登上GitHub趋势榜，提供了完整的训练流程实现，降低了LLM开发入门门槛，推动社区学习与复现。 [阅读原文](https://github.com/FareedKhan-dev/train-llm-from-scratch)
-- FlClash是一款基于Flutter开发的跨平台Clash代理客户端，技术亮点在于统一的现代化UI与多端适配，简化代理配置管理，提升了用户体验。其开源特性推动了代理工具生态的跨平台化和易用性发展。 [阅读原文](https://github.com/chen08209/FlClash)
-- OpenBMB开源VoxCPM，实现语音与文本多模态融合，基于CPM架构优化语音编码与生成，支持语音对话。技术亮点在于高效跨模态对齐，降低语音AI门槛，推动中文语音交互应用发展。 [阅读原文](https://github.com/OpenBMB/VoxCPM)
-- ruvnet/RuView 在 GitHub Trending 上受到关注。具体功能、技术亮点及行业影响待官方披露。 [阅读原文](https://github.com/ruvnet/RuView)
-
-## 财经板块
-
-- 彼得·蒂尔将家人迁至阿根廷总统米莱执政的自由主义国家。此举凸显科技界对米莱经济改革的支持，可能吸引更多硅谷资本和人才关注阿根廷，影响当地科技生态与政策走向。 [阅读原文](https://www.ft.com/content/3d7ab893-1842-4c6c-a3d9-26871d79dde4)
-- 霍尔木兹海峡危机引发集装箱运费急剧上涨，凸显地缘政治风险对全球航运供应链的直接冲击，推高贸易成本并加剧运力紧张。 [阅读原文](https://www.lloydslist.com/LL1157327/Hormuz-crisis-side-effect-a-sharp-rise-in-container-shipping-rates)
-- OpenRouter完成1.13亿美元B轮融资。其核心是构建统一API网关，智能路由至多个大模型，降低开发者切换成本。此次融资凸显AI基础设施中间层价值，以及投资者对模型聚合与优化平台的高度关注。 [阅读原文](https://openrouter.ai/announcements/series-b)
-- Accenture以12亿美元收购Downdetector与Speedtest（Ookla）。前者实时监测网络服务中断，后者提供网络性能测试。此举将增强Accenture在数字基础设施监测领域的数据能力，可能重塑行业服务整合格局。 [阅读原文](https://www.theverge.com/tech/889234/downdetector-ookla-speedtest-sold-accenture)
-- Anthropic与微软达成合作，Cursor实现30亿美元年化收入，并总结了云代理开发的关键经验教训，推动AI应用商业化与行业落地。 [阅读原文](https://tldr.tech/ai/2026-05-22)
-- Anthropic与SpaceX达成450亿美元合作；Google推出Agent Executor，强化AI代理执行能力；OpenAI加速推进IPO进程，显示AI行业资本运作与商业化竞争加剧。 [阅读原文](https://tldr.tech/ai/2026-05-21)
-- Anthropic推出面向小型企业的Claude产品，CFO受访透露财务策略，行业数据显示AI采用率持续攀升。 [阅读原文](https://tldr.tech/ai/2026-05-14)
-- Y Combinator持有OpenAI股份获利；Gemini API新增Webhooks功能，提升实时交互能力；AI初创公司与私募股权合作加速商业化落地。 [阅读原文](https://tldr.tech/ai/2026-05-05)
-- Google发布AI广告技术，Elon Musk加强对SpaceX的控制，Chrome推出面向AI代理的开发者工具。这些进展分别推动广告智能化、航天领域权力集中及AI开发工具生态发展。 [阅读原文](https://tldr.tech/tech/2026-05-22)
-- 请提供文章正文内容，否则无法提取核心信息。 [阅读原文](https://tldr.tech/tech/2026-05-21)
-- 请提供文章内容，以便提取核心信息并生成摘要。目前仅有标题，无法进行提取操作。 [阅读原文](https://tldr.tech/tech/2026-05-19)
-- 请提供文章正文内容，以便我提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-18)
-- 请提供文章正文内容，以便我提取核心信息并生成摘要。 [阅读原文](https://tldr.tech/tech/2026-05-14)
-- OpenAI高管动态、亚马逊推出供应链服务、Redis发布数组功能，分别涉及财务、物流与数据库领域的技术更新与行业影响。 [阅读原文](https://tldr.tech/tech/2026-05-05)
-- 亚马逊推出新策略，Starship v3实现重大技术突破，另探讨非传统职业路径的行业影响。 [阅读原文](https://tldr.tech/tech/2026-05-18)
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-05-31.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-31-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-05-31-doubao-podcast.mp3" type="audio/mpeg" length="19925325" />
     </item>
   </channel>
 </rss>
