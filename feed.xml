@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:13:54 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:10:51 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-16 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Wed, 16 Dec 2026 05:10:51 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-16-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-16)
+
+**今日重点**
+- [[宝玉] Paper shredders are no longer reliable either. GPT 6.3 Astra can reconstruct documents shredded by a paper shredder with a single overhead s...](https://x.com/dotey/status/2132939876123525275) · [X KOL] 本机 Chrome 桥
+- [Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot) · [开源/工程] Hacker News
+- [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) · [AI 工程/工具] Claude Code Releases
+- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) · [开源/工程] HuggingFace Blog
+- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) · [模型/厂商] OpenAI News
+- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) · [模型/厂商] Google DeepMind Blog
+- [个人数据长期采集与本地工程的必要性](https://www.bestblogs.dev/status/2132877858078945343?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Ask HN: How do I stop getting dumber](https://simonwillison.net/2026/Dec/15/hn-50906511/) · [AI 工程/工具] Simon Willison
+- [Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads) · [深度观点] Interconnects
+- [OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡](https://tldr.tech/ai/2026-12-15) · [每日精选] TLDR AI
+- [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents) · [模型/厂商] Anthropic Research
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) · [开源/工程] GitHub Trending
+- [[歸藏] I never expected Claude to be the first to build this feature. I still remember suggesting this idea to Kaijie when he first showed me Macar...](https://x.com/op7418/status/2132760816336379999) · [X KOL] 本机 Chrome 桥
+- [Pwned Rewind](https://rewind.haveibeenpwned.com/) · [开源/工程] Hacker News
+- [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) · [开源/工程] HuggingFace Blog
+
+**其他动态**
+- [A Public Acme CA That Signs with ML-DSA – Smallstep](https://pqc.step.toys/)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
+- [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
+- [The judgement bubble](https://openai.com/index/the-judgement-bubble)
+- [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
+- [Windows testing 2 new sub system NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
+- [Kyber – An OSS in-database reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper)
+- [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)
+- [ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+- [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+- [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018)
+- [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
+- [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)
+- [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
+- [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)
+- [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
+- [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
+- [注意算法更新中 Quote 权重与不感兴趣影响](https://www.bestblogs.dev/status/2132823907543789976?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-16-ai-daily-podcast.mp3" type="audio/mpeg" length="7117426" />
+    </item>
     <item>
       <title>2026-12-15 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Tue, 15 Dec 2026 05:13:54 +0800</pubDate>
@@ -1909,119 +1955,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-02-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-02-doubao-podcast.mp3" type="audio/mpeg" length="11477133" />
-    </item>
-    <item>
-      <title>2026-06-01 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Mon, 01 Jun 2026 05:16:26 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-01-doubao-podcast</guid>
-      <description>```markdown
-# 2026年6月1日 播客节目简介
-
-**日期**：2026年6月01日  
-**节目标题**：AI突破、硬件热潮与开源新势力
-
----
-
-## 技术板块
-
-- **Streambed：实时流式传输 Postgres 至 Iceberg** — 无缝连接传统数据库与数据湖，支持 Postgres Wire 协议，为实时分析场景提供便捷集成。  
-  [原文链接](https://github.com/viggy28/streambed)
-
-- **Steam Deck 北美涨价后 24 小时售罄** — 强劲市场需求与掌机热度持续高涨，凸显用户忠诚度与品类韧性。  
-  [原文链接](https://arstechnica.com/gaming/2026/05/despite-price-hike-steam-deck-is-already-sold-out-in-north-america/)
-
-- **2004 年 OOM_pardon 补丁回顾：保护关键进程免遭误杀** — 允许用户标记进程不被 OOM 杀手终止，提升桌面稳定性。  
-  [原文链接](https://lwn.net/Articles/104185/)
-
-- **电影《Backrooms》首周 8100 万美元惊悚片纪录** — 低成本惊悚片市场潜力被重新评估。  
-  [原文链接](https://variety.com/2026/film/box-office/backrooms-box-office-record-opening-weekend-obsession-jumps-star-wars-crumbles-1236763355/)
-
-- **Deflock 项目：美国已映射超 10 万个车牌识别摄像头** — 众包监控追踪，提升公众对大规模监控的认知。  
-  [原文链接](https://deflock.org/)
-
-- **肌酸补充剂可提升脑能量、减缓阿尔茨海默认知衰退 30%** — 为神经保护提供新方向，或影响认知健康领域。  
-  [原文链接](https://thesciverse.org/scientists-found-that-the-creatine-supplement-millions-take-for-muscle-gains-is-quietly-raising-brain-energy-levels-and-slowing-early-alzheimers-cognitive-decline-by-30/)
-
-- **AI 时代原型设计速度飞跃** — 代码生成与快速迭代工具降低试错成本，重塑软件开发早期阶段。  
-  [原文链接](https://darylcecile.net/notes/speed-of-prototyping-age-of-ai)
-
-- **每日口服药 daraxonrasib 使胰腺癌生存时间翻倍** — 靶向疗法为最致命癌症带来突破。  
-  [原文链接](https://www.theguardian.com/society/2026/may/31/daily-pill-daraxonrasib-double-survival-time-pancreatic-pancreas-cancer-clinical-trial)
-
-- **1-Bit Bonsai Image 4B：40 亿参数图像生成模型本地运行** — 1-bit 量化技术降低硬件门槛，推动边缘 AI 图像生成。  
-  [原文链接](https://prismml.com/news/bonsai-image-4b)
-
-- **Linux 内核 Restartable Sequences（rseq）** — 用户空间可重启序列实现无系统调用原子操作，提升多线程性能。  
-  [原文链接](https://justine.lol/rseq/)
-
-- **Odysseus：自托管 AI 工作空间** — 支持本地模型运行，注重数据隐私，推动企业级去中心化 AI 部署。  
-  [原文链接](https://github.com/pewdiepie-archdaemon/odysseus)
-
-- **Cloudflare Turnstile 强制 WebGL 指纹识别** — 增强反机器人能力但引发隐私担忧。  
-  [原文链接](https://hacktivis.me/articles/cloudflare-turnstile-webgl-fingerprinting)
-
-- **美联航 767 因蓝牙设备名称触发警报返航** — 蓝牙命名可能干扰航空电子系统，引发安全规范关注。  
-  [原文链接](https://simpleflying.com/united-airlines-767-returns-newark-bluetooth-name-alert/)
-
-- **FROST：基于 SSD 时序的远程浏览器指纹识别** — 利用 OPFS 存储时序实现高精度设备识别，威胁用户隐私。  
-  [原文链接](https://hannesweissteiner.com/pdfs/frost.pdf)
-
-- **Atomic Editor：CodeMirror 6 的 Obsidian 风格实时预览** — 降低所见即所得编辑器构建门槛。  
-  [原文链接](https://kenforthewin.github.io/atomic-editor/)
-
-- **将数据中心 GPU（NVIDIA V100）装入游戏 PC** — 成功驱动专业计算卡，降低本地大模型运行硬件门槛。  
-  [原文链接](https://blog.tymscar.com/posts/v100localllm/)
-
-- **DDIM 之父宋佳铭宣布离职** — DDIM 技术改进扩散模型采样效率，深远影响 AIGC 领域。  
-  [原文链接](https://www.qbitai.com/2026/05/427104.html)
-
-- **复旦×通义提出 CUA 训练范式** — 解决 Agent 工具选择困难，优化模型决策能力。  
-  [原文链接](https://www.qbitai.com/2026/05/427005.html)
-
-- **英伟达自研 CPU 曝光，或推出类似 MacBook Pro 笔记本** — 挑战传统 CPU 厂商格局。  
-  [原文链接](https://www.qbitai.com/2026/05/426991.html)
-
-- **机器人原生世界动作模型：首创业时空一体架构** — 复旦系团队半年获 5 轮融资。  
-  [原文链接](https://www.qbitai.com/2026/05/426984.html)
-
-- **τ0-WM：最大规模开源具身世界模型** — 基于 17800 小时真机数据预训练，推动机器人感知研究。  
-  [原文链接](https://www.qbitai.com/2026/05/426832.html)
-
-- **亚马逊王晓野：Token 贵因低质数据过多，世界模型应演进多智能体仿真** — 降低 AI 训练成本。  
-  [原文链接](https://www.qbitai.com/2026/05/426970.html)
-
-- **港大黄超：AI 原生时代应让世界适应 Agent** — CLI 是 Agent 母语，颠覆人机交互范式。  
-  [原文链接](https://www.qbitai.com/2026/05/426819.html)
-
-- **MiniMax：Token 无上限与全员 Agent 化** — 零成本认知协同，推动企业 AI 原生组织重构。  
-  [原文链接](https://www.qbitai.com/2026/05/426793.html)
-
-- **D4Vinci/Scrapling：异步轻量爬虫库** — 简化网页数据采集，提升开发者效率。  
-  [原文链接](https://github.com/D4Vinci/Scrapling)
-
-- **github/docs：官方文档开源协作模式** — 推动技术文档公开治理与社区共建。  
-  [原文链接](https://github.com/github/docs)
-
-- **supermemoryai/supermemory：AI 记忆管理工具** — 智能索引历史对话，实现个性化 recall。  
-  [原文链接](https://github.com/supermemoryai/supermemory)
-
-- **nicobailon/pi-subagents：轻量分布式任务协同框架** — 推动边缘设备 AI 代理规模化部署。  
-  [原文链接](https://github.com/nicobailon/pi-subagents)
-
-- **emmabostian/developer-portfolios：开发者个人作品集合集** — 提供前端灵感与学习资源。  
-  [原文链接](https://github.com/emmabostian/developer-portfolios)
-
----
-
-## 财经板块
-
-- **本日无财经资讯** — 全部资讯集中技术领域，暂无财经相关新闻。
-```
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-01.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-01-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-01-doubao-podcast.mp3" type="audio/mpeg" length="27206829" />
     </item>
   </channel>
 </rss>
