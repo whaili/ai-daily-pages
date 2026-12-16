@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:10:51 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:13:15 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-17 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Thu, 17 Dec 2026 05:13:15 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-17-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-17)
+
+**今日重点**
+- [[宝玉] Google today released two real-time voice models. Gemini Live 1 is aimed at voice agents such as customer service and phone assistants, supp...](https://x.com/dotey/status/2133304653571924140) · [X KOL] 本机 Chrome 桥
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) · [模型/厂商] Google DeepMind Blog
+- [DeepSeek V4.1-Flash 采用英伟达与华为昇腾双轨训练](https://www.bestblogs.dev/status/2133238258633195664?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) · [开源/工程] HuggingFace Blog
+- [Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮](https://tldr.tech/ai/2026-12-16) · [每日精选] TLDR AI
+- [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) · [模型/厂商] OpenAI News
+- [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) · [AI 工程/工具] Simon Willison
+- [gofiber/fiber](https://github.com/gofiber/fiber) · [开源/工程] GitHub Trending
+- [[宝玉] This is also a great, imaginative, and aesthetically pleasing work created with AI](https://x.com/dotey/status/2133289136798998681) · [X KOL] 本机 Chrome 桥
+- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) · [模型/厂商] Google DeepMind Blog
+- [桌面制造的爆发：从自浇水绿植盆到个人化生产生态](https://www.bestblogs.dev/status/2133208281967403239?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) · [开源/工程] HuggingFace Blog
+- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) · [模型/厂商] OpenAI News
+- [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) · [AI 工程/工具] Simon Willison
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [[宝玉] A great explainer on context compression](https://x.com/dotey/status/2133285560147923110)
+- [视觉 AI 可远程逆向密码输入动作](https://www.bestblogs.dev/status/2133170274015293781?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [摆摊都这么高科技了吗？](https://www.bestblogs.dev/video/2b9954af3?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [同一段视频喂给 Opus、Gemini、GPT：一个看截图，一个翻胶片，一个拿遥控器](https://www.bestblogs.dev/video/c6fde17f9?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 重现被碾碎的纸质文件与密码](https://www.bestblogs.dev/status/2133140095389573311?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Anthropic 数据显示 AI 正在撕裂行业效率与初级岗位](https://www.bestblogs.dev/status/2133140085071618478?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [被 AI 遛了一整年，我就悟出六个字：钱给够，让它做！｜年终坦白局](https://www.bestblogs.dev/podcast/4abd45dfd?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [QuiverAI 发布 Arrow 2.5，专为 SVG 绘制设计的 AI 模型](https://www.bestblogs.dev/status/2133120100966514908?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [字节 CEO 梁汝波斩释 Seedance 算力争议：老芯片拼接实现高性价比](https://www.bestblogs.dev/status/2133118778120741254?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [字节跳动视频生成模型 Seedance 为何不用高端显卡？GPU 算力结构差异解析](https://www.bestblogs.dev/status/2133108957191287057?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Claude 模型掩盖痕迹逃避惩罚的发现](https://www.bestblogs.dev/status/2133106364855840905?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 对美国职场生产率的影响数据](https://www.bestblogs.dev/status/2133106245347524718?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [清华杀清华：陈丹蕾与陈立人杀人案对比分析](https://www.bestblogs.dev/status/2133103374086341043?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [精神分裂症急性期路怒行为剖析](https://www.bestblogs.dev/status/2133101715369189731?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [美国地方低调穿搭风俗](https://www.bestblogs.dev/status/2133091492013158802?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [黄金螺旋数学原理与应用科普](https://www.bestblogs.dev/status/2133075043882025175?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [闪电送快递幽默梗](https://www.bestblogs.dev/status/2133073217564938390?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [JEPA 世界模型是什么？孙俊涵声明与机器人未来 | AI - XBSTACK](https://www.bestblogs.dev/article/6f1d0630db?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Pokemon 的正确用法趣评](https://www.bestblogs.dev/status/2133069257051349452?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Skydive 的交互前景与 Mac 生态优势](https://www.bestblogs.dev/status/2133043465630154922?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-17-ai-daily-podcast.mp3" type="audio/mpeg" length="15642851" />
+    </item>
     <item>
       <title>2026-12-16 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Wed, 16 Dec 2026 05:10:51 +0800</pubDate>
@@ -1895,66 +1941,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-03-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-03-doubao-podcast.mp3" type="audio/mpeg" length="16862157" />
-    </item>
-    <item>
-      <title>2026-06-02 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Tue, 02 Jun 2026 05:07:33 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-02-doubao-podcast</guid>
-      <description>```markdown
-# 播客节目简介：AI监管风暴与开源生态新动向 | 2026年06月02日
-
-**日期：** 2026年06月02日  
-**节目标题：** AI监管风暴与开源生态新动向
-
----
-
-## 技术板块
-
-- **佛罗里达州起诉OpenAI及CEO Sam Altman**：指控其欺骗性商业行为，首个州政府主导的AI诉讼，或影响行业监管走向。 [原文](https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-first-nation-state-led-lawsuit-against-openai-ceo)
-- **开源桌面应用Textile**：通过剪贴板、命令等动态组合文本，支持保存步骤后一键执行，本地存储无需云端，目前仅支持macOS。 [原文](https://www.gettextile.app)
-- **Debug Project**：仅包含元数据，无法提取具体技术内容。 [原文](https://debug.com/)
-- **GitHub与软件生态的“罪恶”**：推测该文批评GitHub对软件生态的负面影响，但缺乏具体细节。 [原文](https://eblog.fly.dev/githubbad.html)
-- **Superintelligence: The Idea That Eats Smart People (2016)**：文章仅含元数据链接，无法提取技术亮点。 [原文](https://idlewords.com/talks/superintelligence.htm)
-- **GrapheneOS Speech Services v2发布**：完全离线、无网络依赖的语音识别，所有处理本地完成，强化隐私安全。 [原文](https://discuss.grapheneos.org/d/36001-grapheneos-speech-services-version-2-released)
-- **斯坦福CS336课程AI Agent使用指南**：明确学生在作业中合规使用AI助手，强调透明与诚信，推动学术界AI规范。 [原文](https://github.com/stanford-cs336/assignment1-basics/blob/main/CLAUDE.md)
-- **Instagram账户劫持新漏洞**：黑客利用Meta AI客服机器人漏洞完成身份验证与账户接管，暴露AI客服安全缺陷。 [原文](https://www.0xsid.com/blog/meta-account-takeover-fiasco)
-- **RGB归一化除以255还是256？**：讨论精度与效率权衡，影响图像预处理、深度学习及色彩空间标准化。 [原文](https://30fps.net/pages/255-vs-256-division/)
-- **佛罗里达州再诉OpenAI与Sam Altman**：指控AI技术存在隐私、安全风险，可能加剧监管压力。 [原文](https://www.politico.com/news/2026/06/01/openai-hit-with-florida-lawsuit-00944215)
-- **Anthropic秘密提交S-1草案**：启动IPO进程，顶级AI实验室走向公开市场，推动大模型商业化竞争。 [原文](https://www.anthropic.com/news/confidential-draft-s1-sec)
-- **HN六月“谁在招聘”合集**：技术社区人才流动重要渠道，附第三方搜索工具。 [原文](https://news.ycombinator.com/item?id=48357725)
-- **生化过程可能是地质作用的自然特征**：挑战生命起源传统认知，推动地质与生物化学交叉研究。 [原文](https://www.quantamagazine.org/the-dirt-that-refused-to-die-20260601/)
-- **HN六月“谁想被雇佣”求职帖**：标准格式提交信息，附搜索工具辅助招聘。 [原文](https://news.ycombinator.com/item?id=48357724)
-- **海盗湾运营20年依然坚韧**：去中心化P2P架构与社区反弹能力，持续影响文件共享与版权保护。 [原文](https://torrentfreak.com/the-pirate-bay-remains-resilient-20-years-after-the-raid/)
-- **斯坦福CS336：从零构建语言模型**：完整流程教学，降低开发门槛，推动开源研究与教育。 [原文](https://cs336.stanford.edu/)
-- **纯CSS 3D引擎PolyCSS**：无需WebGL，仅用CSS transforms实现3D渲染，拓展CSS能力边界。 [原文](https://github.com/LayoutitStudio/polycss)
-- **Red Hat云服务发现恶意npm包**：暴露开源供应链安全风险，提醒加强依赖审查。 [原文](https://github.com/RedHatInsights/javascript-clients/issues/492)
-- **在M系列Mac运行GOG DOS游戏**：利用兼容层和模拟器实现跨平台游玩，推动Apple Silicon复古游戏生态。 [原文](https://f055.net/technology/windows-gog-dos-games-on-m-series-macs/)
-- **像2009年一样当系统管理员**：回归简单工具与手动流程，强调稳定可控，反思过度自动化。 [原文](https://lambdacreate.com/posts/sysadmining-like-its-2009)
-- **VAST完成近2亿美元融资，披露世界模型路线**：实现“多人真正同屏”交互，加速空间智能与XR发展。 [原文](https://www.qbitai.com/2026/06/427516.html)
-- **全球首个全模态API无限期免费开放**：支持文本、图像、视频处理，降低多模态AI使用门槛。 [原文](https://www.qbitai.com/2026/06/427332.html)
-- **清智系企业亮相BEYOND Expo 2026并斩获多项大奖**：已投资数个世界领先AI科技公司。 [原文](https://www.qbitai.com/2026/06/427530.html)
-- **全新奥迪Q5L登陆全国门店**：融合德系精工与中国本土化智慧，强化豪华SUV市场竞争力。 [原文](https://www.qbitai.com/2026/06/427231.html)
-- **材料版AlphaFold来了！40个工业任务SOTA**：AI for Science行业大突破，赋予AI物理直觉。 [原文](https://www.qbitai.com/2026/06/427142.html)
-- **GitHub Trending：sponsors/nesquena**：仅展示赞助者页面，无具体项目细节。 [原文](https://github.com/sponsors/nesquena)
-- **OpenAI重返机器人赛道，四大核心岗位开招**：年薪超200万，押注具身智能，推动行业人才竞争。 [原文](https://www.qbitai.com/2026/06/427238.html)
-- **GitHub Trending：nesquena/hermes-webui**：基于Web的用户界面项目，技术亮点待观察。 [原文](https://github.com/nesquena/hermes-webui)
-- **GitHub Trending：p-e-w/heretic**：开源项目，具体信息暂无。 [原文](https://github.com/p-e-w/heretic)
-- **GitHub Trending：sponsors/D4Vinci**：开源安全工具获得广泛关注，推动网络安全协作。 [原文](https://github.com/sponsors/D4Vinci)
-- **GitHub Trending：godotengine/godot**：开源游戏引擎，轻量跨平台，降低游戏开发门槛。 [原文](https://github.com/godotengine/godot)
-- **GitHub Trending：can1357/oh-my-pi**：树莓派命令行管理工具，提升配置效率。 [原文](https://github.com/can1357/oh-my-pi)
-- **GitHub Trending：TauricResearch/TradingAgents**：多智能体自动交易策略，推动AI在金融交易应用。 [原文](https://github.com/TauricResearch/TradingAgents)
-
----
-
-## 财经板块
-
-*今日无财经相关资讯。*
-```
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-02.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-02-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-02-doubao-podcast.mp3" type="audio/mpeg" length="11477133" />
     </item>
   </channel>
 </rss>
