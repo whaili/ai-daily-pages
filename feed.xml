@@ -5,7 +5,52 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:13:15 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:12:43 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-18 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Fri, 18 Dec 2026 05:12:43 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-18-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-18)
+
+**今日重点**
+- [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519) · [开源/工程] Hacker News
+- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) · [开源/工程] HuggingFace Blog
+- [Global post-election report](https://openai.com/index/global-post-election-report) · [模型/厂商] OpenAI News
+- [为什么设计大模型架构，要从硬件出发？｜MiniMax M4 稀疏注意力 MSA2 详解【MM 请开麦】](https://www.bestblogs.dev/video/5c53988f8?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡](https://tldr.tech/ai/2026-12-17) · [每日精选] TLDR AI
+- [datasette-enrichments 0.7a0](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) · [AI 工程/工具] Simon Willison
+- [9.6 CVE in RedHat's Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227) · [开源/工程] Hacker News
+- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) · [开源/工程] HuggingFace Blog
+- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) · [模型/厂商] OpenAI News
+- [用 GPT-6.3 Astra 做完这些视频后，我仿佛看到了 AI 绘画的“六指时刻”](https://www.bestblogs.dev/article/44167e8ebb?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/) · [AI 工程/工具] Simon Willison
+- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/) · [开源/工程] Hacker News
+- [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) · [开源/工程] HuggingFace Blog
+- [Reddit 上的 DeepSeek V4.1 Flash 配置分级榜](https://www.bestblogs.dev/article/1ae866cfc2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+
+**其他动态**
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
+- [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
+- [Claude Conjectures](https://www.anthropic.com/conjectures)
+- [Tasklet (YC P26) Is Hiring for Customer Success in SF](https://tasklet.ai/careers/customer-success-engineer)
+- [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
+- [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+- [Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/)
+- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
+- [Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM](https://openii.gs/)
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+- [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)
+- [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
+- [BX3D Engine for NES](https://www.bxfoundry.com/bx3d/)
+- [UK House of Lords to be replaced with elected Senate](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt)
+- [Sergey Brin's remaking of Google](https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0)
+- [Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107)
+- [BotLearn 招人：给 AI 打下手的那种](https://www.bestblogs.dev/article/a8e061719f?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 时代的组织摩擦现象](https://www.bestblogs.dev/status/2133466810393694223?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 时代的窍门：用最好的模型，如果模型还无法解决问题，那就等更好的！](https://www.bestblogs.dev/article/adc3a0ee0e?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-18-ai-daily-podcast.mp3" type="audio/mpeg" length="9987029" />
+    </item>
     <item>
       <title>2026-12-17 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Thu, 17 Dec 2026 05:13:15 +0800</pubDate>
@@ -1867,80 +1912,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-04-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-04-doubao-podcast.mp3" type="audio/mpeg" length="15579405" />
-    </item>
-    <item>
-      <title>2026-06-03 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Wed, 03 Jun 2026 05:11:46 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-03-doubao-podcast</guid>
-      <description># 2026年06月03日 · 播客节目简介
-
-**节目标题：AI 多模态落地加速，Token 经济学遭遇寒流**
-
----
-
-## 🔧 技术板块
-
-- **MiniMax M3 一手实测：能识别老黄 PPT 上 74 个 Logo，并规划南锣同款路线** — 多模态复杂场景理解与导航结合，展现 AI 视觉识别与实用落地潜力。  
-  [原文链接](https://www.qbitai.com/2026/06/428092.html)
-
-- **OpenAI 挖走中科大少年班校友（12 岁上大学、哈佛最年轻正教授）及苏炜杰** — 顶级 AI 人才争夺加剧，凸显行业对顶尖研究者的渴求。  
-  [原文链接](https://www.qbitai.com/2026/06/428003.html)
-
-- **Mythos 1 发布 + neocloud 市场爆发 + MCP 协议转向无状态化** — 无服务器架构、低成本 GPU 集群普及、协议可扩展性提升，降低 AI 部署门槛。  
-  [原文链接](https://tldr.tech/ai/2026-05-25)
-
-- **全球 AI 原生达人营销头号平台诞生，头部厂商集体买单，入驻达人超 10 万** — AI 原生营销平台正成为行业头号玩家。  
-  [原文链接](https://www.qbitai.com/2026/06/427922.html)
-
-- **百度文心发布 PaddleOCR-VL-1.6：准确率突破 96.33%，刷新文档解析 SOTA** — 已上线官网，支持网页端和 API 调用。  
-  [原文链接](https://www.qbitai.com/2026/06/427754.html)
-
-- **“豆包汽车” 目标市场 10 万-20 万，国资入主后赛力斯让权** — 国有资本深度参与，或重塑中低端新能源车竞争格局。  
-  [原文链接](https://www.qbitai.com/2026/06/427760.html)
-
-- **字节开源统一框架 Bernini：给 DiT 配 “大模型军师”，AI 视频编辑先理解再动手** — 引入语义理解指导生成，提升编辑可控性，开源加速技术迭代。  
-  [原文链接](https://www.qbitai.com/2026/06/427810.html)
-
-- **Qwen3.7-Plus 上线阿里云百炼，多模态智能体新基座，可一键复刻桌面端专业软件** — 降低专业软件使用门槛，推动 AI 在复杂工作流中的应用。  
-  [原文链接](https://www.qbitai.com/2026/06/427730.html)
-
-- **清华 AIR 开源 UniLab：3 分钟训练人形机器人运控，速度提升 10 倍，Mac 上也能跑** — 大幅缩短训练时间，降低硬件门槛，加速机器人研发落地。  
-  [原文链接](https://www.qbitai.com/2026/06/427729.html)
-
-- **招商局狮子山人工智能实验室推出 LiOS 系统，打通具身智能全链路** — 从仿真到多形态真机，解决复杂家庭柔性物体操作，推动具身模型落地。  
-  [原文链接](https://www.qbitai.com/2026/06/427472.html)
-
-- **老黄的 Token 经济学翻车，微软、亚马逊等主要客户纷纷弃用** — token 热潮降温，行业对相关技术路线信心动摇。  
-  [原文链接](https://www.qbitai.com/2026/06/427541.html)
-
-- **GitHub Copilot CLI 上线：终端内自然语言获取命令建议** — 集成 GPT 模型实时生成命令，降低 CLI 使用门槛，提升开发效率。  
-  [原文链接](https://github.com/apps/github-copilot-cli)
-
-- **affaan-m/ECC 登上 GitHub Trending** — 项目具体内容待确认，请关注后续更新。  
-  [原文链接](https://github.com/affaan-m/ECC)
-
-- **jamwithai 开源 Production Agentic RAG Course** — 构建生产级 Agentic RAG 系统，集成代理推理与检索增强生成，开发者社区关注。  
-  [原文链接](https://github.com/jamwithai/production-agentic-rag-course)
-
-- **stefan-jansen/Machine-Learning-for-Trading：完整的量化交易 ML 教程与代码** — 覆盖特征工程、模型选择、回测全流程，降低量化策略实践门槛。  
-  [原文链接](https://github.com/stefan-jansen/machine-learning-for-trading)
-
-- **Open-LLM-VTuber：基于大语言模型的开源 VTuber 框架** — 支持多种 LLM 驱动虚拟角色实时对话与表情联动，推动开源 AI 交互创新。  
-  [原文链接](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber)
-
-- **reconurge/flowsint 登上 GitHub Trending** — 技术亮点与行业影响有待进一步了解。  
-  [原文链接](https://github.com/reconurge/flowsint)
-
----
-
-## 💰 财经板块
-
-- 今日暂无财经资讯。
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-03.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-03-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-03-doubao-podcast.mp3" type="audio/mpeg" length="16862157" />
     </item>
   </channel>
 </rss>
