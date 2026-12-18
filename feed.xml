@@ -5,7 +5,52 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:12:43 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:13:48 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-19 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Sat, 19 Dec 2026 05:13:48 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-19-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-19)
+
+**今日重点**
+- [上海科技馆夜话：AI 和机器人大爆发，人类怎么办？](https://www.bestblogs.dev/video/9d8298c03?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) · [模型/厂商] OpenAI News
+- [Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/) · [AI 工程/工具] Simon Willison
+- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) · [开源/工程] HuggingFace Blog
+- [Mistral 5 ðŸš€, Inkling Interaction ðŸ‘€, Perplexity for Engineering ðŸ§‘â€ðŸ’»Â](https://tldr.tech/ai/2026-12-18) · [每日精选] TLDR AI
+- [commaai/openpilot](https://github.com/commaai/openpilot) · [开源/工程] GitHub Trending
+- [Elad Gil 预测 AI 2027：能力指数增长 VS 落地线性爬坡](https://www.bestblogs.dev/status/2133919929053442208?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) · [模型/厂商] OpenAI News
+- [llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/) · [AI 工程/工具] Simon Willison
+- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) · [开源/工程] HuggingFace Blog
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · [开源/工程] GitHub Trending
+- [Stripe 75 亿买 OpenRouter 10 亿买 Metronome：AI 计费新基建全景解读](https://www.bestblogs.dev/status/2133919774384026031?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) · [模型/厂商] OpenAI News
+- [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/) · [AI 工程/工具] Simon Willison
+
+**其他动态**
+- [Claude Code 团队 90%代码 AI 完成：测试闭环是编程 Agent 安全底线](https://www.bestblogs.dev/status/2133919700153176520?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [上班是社会最高效的隔离方式](https://www.bestblogs.dev/status/2133916723191406827?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Agent 效率提升：八条让 Astra 焕发万种可能的硬核技巧](https://www.bestblogs.dev/status/2133916425786138999?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [财富密码：资本为何会为你提供启动资金](https://www.bestblogs.dev/status/2133915044333380044?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [出海流量矩阵实操：30 账号 1800 组图文轮播实现 1200 万月播放](https://www.bestblogs.dev/status/2133910868606034138?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [销售阻力拆解：为何客户说“再考虑一下”背后藏着五个防御雷区](https://www.bestblogs.dev/status/2133905396293325280?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 时代个人定位：通才与世界观的平衡](https://www.bestblogs.dev/status/2133903496059449353?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [期权卖方稳定盈利的五条硬规矩](https://www.bestblogs.dev/status/2133903384579395739?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [视频剪辑效率提升的硬核实操指南](https://www.bestblogs.dev/status/2133903301829906872?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Grok Bot Code Mode 实战教程：20 步提升调用效率](https://www.bestblogs.dev/status/2133903211371057198?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [B2B 个人品牌获客的五阶段实战体系拆解](https://www.bestblogs.dev/status/2133903106702528658?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [我把整个人生喂给了 AI](https://www.bestblogs.dev/video/c7bbb446b?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [当 AI 读懂业务对话：企业工作流智能体如何走进业务现场](https://www.bestblogs.dev/article/40a8f3efca?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 基础概念因果链全景图解](https://www.bestblogs.dev/status/2133842386363335139?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [TapTap 游戏上架全流程 AI 助手指南](https://www.bestblogs.dev/status/2133841367600386193?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [无人脸 AI 账号变现路径全解析](https://www.bestblogs.dev/status/2133841259093787106?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [高能动性实操训练法](https://www.bestblogs.dev/status/2133841112096022690?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [零基础 AI+Blender 3D 动画制作全流程](https://www.bestblogs.dev/status/2133838815148282114?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 驾驶大型 PR 的七层代码审查方法](https://www.bestblogs.dev/status/2133838651352064045?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [能量是经济体增长的底层驱动力](https://www.bestblogs.dev/status/2133838494418288774?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-19-ai-daily-podcast.mp3" type="audio/mpeg" length="13064875" />
+    </item>
     <item>
       <title>2026-12-18 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Fri, 18 Dec 2026 05:12:43 +0800</pubDate>
@@ -1792,126 +1837,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-05-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-05-doubao-podcast.mp3" type="audio/mpeg" length="21867597" />
-    </item>
-    <item>
-      <title>2026-06-04 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Thu, 04 Jun 2026 05:10:14 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-04-doubao-podcast</guid>
-      <description># 🎙️ 技术播客 2026-06-04
-
-**今日节目标题：** 本地优先AI记忆层、Elixir渐进类型、后量子加密与更多技术动态
-
----
-
-## 💻 技术板块
-
-- **Mnemo – 本地优先的AI记忆层** (Rust, SQLite, petgraph)：为任意LLM提供持久化记忆管理，强调隐私与离线可用。  
-  [查看原文](https://github.com/zaydmulani09/mnemo)
-
-- **Elixir v1.20 正式发布，引入渐进类型系统**：允许逐步添加类型注解，提升代码安全性与可维护性，吸引更多类型安全开发者。  
-  [查看原文](https://elixir-lang.org/blog/2026/06/03/elixir-v1-20-0-released/)
-
-- **Rootshell – 冰岛托管的端到端加密邮件服务**：利用冰岛法律环境增强隐私保护，提供更安全的通信选项。  
-  [查看原文](https://rootshell.is)
-
-- **使用Doom Emacs构建iOS应用**：通过配置Swift/ObjC模式和集成Xcode工具链，拓展Emacs在iOS开发中的实用场景。  
-  [查看原文](https://wassimans.com/blog/building-ios-apps-with-doom-emacs/)
-
-- **Brume – 24复音多音色桌面合成器（CM5平台）**：支持多声部独立演奏，为桌面音乐制作和现场表演提供紧凑强大的新选择。  
-  [查看原文](https://brume.aftertone.co/)
-
-- **Ted Chiang：人工智能没有意识**：指出AI本质是模式匹配而非理解，警示避免拟人化误判。  
-  [查看原文](https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/)
-
-- **胚胎“基因刹车”机制揭示四肢形态塑造**：发现遗传调控关键步骤，推动发育生物学与再生医学研究。  
-  [查看原文](https://nouvelles.umontreal.ca/en/article/2026/06/02/how-embryos-shape-their-limbs-a-key-discovery-of-genetic-brakes)
-
-- **Gooey – Zig语言的GPU加速UI框架**：利用GPU实现高性能图形渲染，为Zig生态带来高效跨平台UI方案。  
-  [查看原文](https://github.com/duanebester/gooey)
-
-- **Skyvern (YC S23) 招聘开源爱好者DevRel工程师**：旨在加强开源AI社区建设与开发者支持，凸显开源AI人才需求增长。  
-  [查看原文](https://www.ycombinator.com/companies/skyvern/jobs/1qRTlVx-founding-developer-marketing-open-source-ai)
-
-- **Hyper (YC P26) – 共享“公司大脑”赋能代理开发**：整合内部信息构建知识图谱，克服信息碎片化瓶颈，提升AI代理任务完成效率。  
-  [查看原文](https://news.ycombinator.com/item?id=48387095)
-
-- **德州仪器新型5532芯片性能与老版本存在差异**：工艺或参数调整可能促使音频设备重新评估设计方案。  
-  [查看原文](https://groupdiy.com/threads/the-new-ti-5532-chips-are-not-5532s-weve-used-for-decades.93707/)
-
-- **MacBook Neo 需求火爆，苹果产量翻倍**：市场反响强烈，有望重塑笔记本行业竞争格局。  
-  [查看原文](https://www.macrumors.com/2026/06/03/macbook-neo-production-doubled-says-kuo/)
-
-- **Google发布Gemma 4 12B开源多模态模型**：无编码器架构直接处理像素，统一文本与图像理解，降低计算成本，推动多模态AI民主化。  
-  [查看原文](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/)
-
-- **乐鑫ESP32-S31：Wi-Fi 6 + 蓝牙5.2 + AI加速器**：双核RISC-V架构，显著提升低功耗物联网设备连接性能与能效。  
-  [查看原文](https://www.espressif.com/en/products/socs/esp32-s31)
-
-- **Let's Encrypt 启用后量子混合证书**：结合椭圆曲线与抗量子算法，推动全球TLS生态向后量子密码迁移。  
-  [查看原文](https://letsencrypt.org/2026/06/03/pq-certs)
-
-- **Meta允许员工选择工作中免追踪时段（最长30分钟）**：赋予员工隐私控制权，推动科技公司平衡监控效率与员工权益。  
-  [查看原文](https://www.bbc.com/news/articles/c93x0k194yno)
-
-- **患者自述：确诊抗NMDA受体脑炎的经历**：详细描述发病、诊断、治疗与康复过程，提供重要患者视角。  
-  [查看原文](https://burntsushi.net/encephalitis/)
-
-- **DaVinci Resolve 21 发布，新增AI语音转文字、智能场景检测等**：优化多用户协作，巩固专业后期制作领域领先地位。  
-  [查看原文](https://www.blackmagicdesign.com/products/davinciresolve/whatsnew)
-
-- **TLDR AI 周报：微软Copilot超级应用泄露、Minimax M3、Nvidia N1X**：分别推动AI应用生态、模型能力与硬件算力突破。  
-  [查看原文](https://tldr.tech/ai/2026-06-01)
-
-- **TLDR AI 周报：Grok构建进展、Codex定制化、xAI大规模离职**：技术亮点与AI人才流动关注。  
-  [查看原文](https://tldr.tech/ai/2026-05-15)
-
-- **TLDR 科技周报：Anthropic IPO、Nvidia AI PC、搜索转向代码生成**：推动AI硬件普及，降低开发者门槛。  
-  [查看原文](https://tldr.tech/tech/2026-06-02)
-
-- **卧安机器人OneModel 1.7：隐式通路打通具身智能关键断层**：从视觉理解到动作执行的精准物理交互突破。  
-  [查看原文](https://www.qbitai.com/2026/06/428703.html)
-
-- **跨维智能登顶世界模型榜单WorldArena**：复杂环境推理与泛化能力突破，国产AI达国际领先水平。  
-  [查看原文](https://www.qbitai.com/2026/06/428435.html)
-
-- **Meta Skill 可能推出新技能平台（OpenSquilla）**：开源或集成AI能力，行业影响待观察。  
-  [查看原文](https://www.qbitai.com/2026/06/428335.html)
-
-- **GitHub Sponsors 板块关注：chopratejas**（具体技术亮点未提供）  
-  [查看原文](https://github.com/sponsors/chopratejas)
-
-- **NousResearch/hermes-agent – Hermes模型AI代理框架**：支持工具调用与自主任务执行，推动开源代理生态。  
-  [查看原文](https://github.com/NousResearch/hermes-agent)
-
-- **chopratejas/headroom – 智能滚动隐藏/显示页面元素**：优化移动端浏览体验，推动前端UI交互精细化。  
-  [查看原文](https://github.com/chopratejas/headroom)
-
-- **aquasecurity/trivy – 容器镜像漏洞扫描工具**：快速检测CVE及配置风险，推动云原生安全实践普及。  
-  [查看原文](https://github.com/aquasecurity/trivy)
-
-- **jwasham/coding-interview-university – 编程面试知识体系**：系统整理数据结构与算法，帮助开发者备战技术面试。  
-  [查看原文](https://github.com/jwasham/coding-interview-university)
-
-- **odoo/odoo – 开源ERP系统**：模块化架构集成CRM、财务、库存等，推动中小企业数字化管理转型。  
-  [查看原文](https://github.com/odoo/odoo)
-
-- **opendataloader-pdf – 高效PDF数据加载器**：支持复杂文档解析与多格式转换，简化AI训练数据准备。  
-  [查看原文](https://github.com/opendataloader-project/opendataloader-pdf)
-
----
-
-## 📊 财经板块
-
-今日暂无相关财经资讯。
-
----
-
-*感谢收听本期节目，我们下期再见！*
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-04.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-04-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-04-doubao-podcast.mp3" type="audio/mpeg" length="15579405" />
     </item>
   </channel>
 </rss>
