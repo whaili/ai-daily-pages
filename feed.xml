@@ -5,7 +5,36 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:13:48 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:12:26 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-20 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Sun, 20 Dec 2026 05:12:26 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-20-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-20)
+
+**今日重点**
+- [1 万个 Agent 如何让先进制造业企业提效?](https://www.bestblogs.dev/video/472cf1308?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) · [深度观点] Interconnects
+- [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) · [AI 工程/工具] Simon Willison
+- [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) · [开源/工程] GitHub Trending
+- [迈克尔·乔丹：智能的火花不在模型里​ | 迈克尔·乔丹 | 人工智能 | 信息不对称 | 契约理论 | 统计契约理论 | 非负上鞅 | 差分隐私 | AlphaFold | DAI 2026​](https://www.bestblogs.dev/video/d6c458e13?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) · [开源/工程] GitHub Trending
+- [Anthropic 开源 Rattle，AI 代码不用 Code Review 了？](https://www.bestblogs.dev/article/283dded479?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [KuKu Remote 开启 AI 远程控制新时代](https://www.bestblogs.dev/status/2134140832651587651?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [拆解高效留存的产品设计技巧](https://www.bestblogs.dev/status/2134140460436521154?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Dan Koe 在 AI 时代摆脱打工依赖的路径](https://www.bestblogs.dev/status/2134138967167766963?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [MiniSkydive: 基于 DeepSeek-V4.1 探索开源 Skydive](https://www.bestblogs.dev/article/25bc1dbf91?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）](https://www.bestblogs.dev/article/8d3ea7fa55?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 视频又变天了？视频模型御三家扎堆更新，哪家强](https://www.bestblogs.dev/video/6efdbb9b9?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [OpenAI CFO：手握 1300 亿现金，IPO 却仍无时间表 | OpenAI |萨拉·弗莱尔 | CFO 访谈 | IPO | ChatGPT | 广告平台 | GPU 融资 | 自研芯片 | AI 泡沫](https://www.bestblogs.dev/video/fc7535afd?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [2027，拉开差距的是 AI 之外的 3 种能力](https://www.bestblogs.dev/video/c1c6a62ac?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [php/php-src](https://github.com/php/php-src)
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-20-ai-daily-podcast.mp3" type="audio/mpeg" length="13145823" />
+    </item>
     <item>
       <title>2026-12-19 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Sat, 19 Dec 2026 05:13:48 +0800</pubDate>
@@ -1789,54 +1818,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-06-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-06-doubao-podcast.mp3" type="audio/mpeg" length="17486541" />
-    </item>
-    <item>
-      <title>2026-06-05 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Fri, 05 Jun 2026 05:14:10 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-05-doubao-podcast</guid>
-      <description># 2026年06月05日 · 科技解码
-
-## 技术板块
-
-- CERN开发的Castor分布式存储管理器，用于管理海量实验数据，支持PB级扩展 [原文链接](https://castor.web.cern.ch/content/home.html)
-- Meta在智能眼镜中部署人脸识别功能，可实时识别联系人，引发隐私争议 [原文链接](https://www.buchodi.com/meta-glasses-facial-recognition/)
-- Anthropic在递归自我改进方面取得进展，AI能自主优化自身架构与训练流程 [原文链接](https://www.anthropic.com/institute/recursive-self-improvement)
-- 华为发布KVarN，为vLLM提供原生KV-cache量化后端，提升大模型推理效率 [原文链接](https://github.com/huawei-csl/KVarN)
-- Ashby工程团队将AI集成到招聘平台，利用自然语言处理优化简历筛选与匹配 [原文链接](https://www.ashbyhq.com/blog/engineering/ai-ashby-engineering-and-the-future)
-- 2026年4月，全球风能和太阳能发电量首次超过天然气，达成可再生能源里程碑 [原文链接](https://electrek.co/2026/05/20/in-a-first-wind-solar-generated-more-power-than-gas-globally-april-2026/)
-- AccessOwl（YC S22）招聘AI TypeScript工程师，旨在连接300个SaaS工具实现自动化集成 [原文链接](https://www.ycombinator.com/companies/accessowl/jobs/hfWAhVp-ai-enabled-senior-software-engineer-typescript-focus)
-- Cost.dev 重新设计面向编码代理的CLI，将Claude token使用量降低79%，API成本降低67% [原文链接](https://cost.dev/)
-- 法国-伊朗作家、《Persepolis》作者Marjane Satrapi去世，享年56岁 [原文链接](https://www.france24.com/en/culture/20260604-french-iranian-author-marjane-satrapi-author-of-persepolis-dies-at-56)
-- Ian's Secure Shoelace Knot 发明安全鞋带结，利用摩擦力自锁结构提升牢固性 [原文链接](https://www.fieggen.com/shoelace/secureknot.htm)
-- Gaussian Point Splatting 提出基于高斯函数的点云渲染方法，实现高效实时图形 [原文链接](https://momentsingraphics.de/Siggraph2026.html)
-- Uruky（欧盟版Kagi替代）新增图片搜索和URL重写功能，提供2小时免费试用 [原文链接](https://uruky.com/?il=en)
-- UC Berkeley计算机课程中学生过度依赖AI导致数学技能下降，不及格率显著上升 [原文链接](https://www.dailycal.org/news/campus/academics/failing-grades-soar-as-professors-see-greater-ai-usage-dwindling-math-skills-in-uc-berkeley/article_16fad0bf-02cb-4b8c-8d88-888ffd9f8608.html)
-- 作者构建漏洞应用并花1500美元测试LLM能否自主渗透，LLM成功率有限 [原文链接](https://kasra.blog/blog/i-spent-1500-seeing-if-llms-could-hack-my-app/)
-- DeepSeek完成新一轮融资，Meta模型发布延迟，谷歌推出Gemma 4 12B模型 [原文链接](https://tldr.tech/ai/2026-06-04)
-- 谷歌发布Gemini 3.5 Flash轻量模型，Karpathy加入Anthropic，OpenAI推出保障容量服务 [原文链接](https://tldr.tech/ai/2026-05-20)
-- Grok推出CLI工具提升AI开发效率；AI硬件市场竞争加剧；教皇利奥警告AI伦理风险 [原文链接](https://tldr.tech/ai/2026-05-26)
-- Jony Ive参与法拉利设计，华为芯片技术突破，Webwright推出创新AI工具 [原文链接](https://tldr.tech/tech/2026-05-26)
-- 中国公司在CVPR 2026展示物理AI闭环飞轮技术，吸引英伟达、特斯拉、Waymo关注 [原文链接](https://www.qbitai.com/2026/06/429130.html)
-- 中国足球小将夺冠，比亚迪携手提供新能源技术支持，助力青少年足球走向世界 [原文链接](https://www.qbitai.com/2026/06/429186.html)
-- 比亚迪与中国石化深化战略合作，共建智慧能源生态，推动充换电和清洁能源场景落地 [原文链接](https://www.qbitai.com/2026/06/428933.html)
-- 全球领先视觉大模型团队率先布局隐空间世界模型，这是LeCun重点押注的方向 [原文链接](https://www.qbitai.com/2026/06/428790.html)
-- 英博数科在CCIG 2026首次公开EBFlex私有化算力管理平台，聚焦高校科研场景 [原文链接](https://www.qbitai.com/2026/06/428942.html)
-- GitLab加入裁员潮，反映硅谷科技公司Q1裁员同比增长40% [原文链接](https://www.qbitai.com/2026/06/429117.html)
-- 一个GPT Plus会员的费用足以支持机器人运行一个月的世界模型，展示成本优势 [原文链接](https://www.qbitai.com/2026/06/428791.html)
-- 戴盟机器人完成亿元融资，阿里通义多模态大牛加盟攻关物理世界模型 [原文链接](https://www.qbitai.com/2026/06/428778.html)
-- Greptile-apps 是基于AI的代码搜索与理解工具，支持自然语言检索代码库 [原文链接](https://github.com/apps/greptile-apps)
-- copilot-pull-request-reviewer 利用GitHub Copilot自动审查拉取请求，提升开源协作效率 [原文链接](https://github.com/apps/copilot-pull-request-reviewer)
-- NVIDIA cosmos项目登上GitHub Trending，用于构建可扩展物理世界模拟与生成式AI框架 [原文链接](https://github.com/NVIDIA/cosmos)
-- lfnovo/open-notebook项目登上GitHub Trending榜单 [原文链接](https://github.com/lfnovo/open-notebook)
-
-## 财经板块
-
-- Robotaxi两大龙头企业同日官宣，A股投资者可直接买入相关股票，标志自动驾驶行业商业化加速 [原文链接](https://www.qbitai.com/2026/06/428954.html)
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-05.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-05-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-05-doubao-podcast.mp3" type="audio/mpeg" length="21867597" />
     </item>
   </channel>
 </rss>
