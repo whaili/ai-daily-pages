@@ -5,7 +5,46 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:12:26 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:11:31 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-21 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Mon, 21 Dec 2026 05:11:31 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-21-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-21)
+
+**今日重点**
+- [【年终复盘⑤】AI 带给我的 10 个 Aha Moments｜许华哲的 2026：破壳创业第一年，物理 AI 与人的底层 DNA](https://www.bestblogs.dev/podcast/0d92e833b?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/) · [AI 工程/工具] Simon Willison
+- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) · [开源/工程] GitHub Trending
+- [《堡垒之夜》如何打破传统 FPS 游戏的边界与玩法](https://www.bestblogs.dev/status/2134689664204435805?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/) · [AI 工程/工具] Simon Willison
+- [immich-app/immich](https://github.com/immich-app/immich) · [开源/工程] GitHub Trending
+- [Astra 6.3 开启许愿编程新时代，释放野心从 Build 到 Sell](https://www.bestblogs.dev/podcast/a3a2bd1ca?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [Unity CLI Loop：让 AI Agent 直接操作 Unity 编辑器的开源工具](https://www.bestblogs.dev/status/2134685826500219273?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [MLNLP 2026 倒计时一周！第五届机器学习算法与自然语言处理大会，近 30 场前沿报告免费听！](https://www.bestblogs.dev/article/04adae6c7e?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [同行评审变「同群评审」？ICLR 被曝涉嫌串通审稿](https://www.bestblogs.dev/article/202edce147?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 员工离真正上岗还有多远？浙大阿里提出「组织智能」框架](https://www.bestblogs.dev/article/535f27f0a0?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [StatMate：科研圖表自動化與數據審計 Agent Skill](https://www.bestblogs.dev/status/2134656722010521900?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [clawbio：AI Drug Discovery 的 PharmGKB Agent Skill 演示](https://www.bestblogs.dev/status/2134642481014645014?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI、数论、张量、计算复杂性：震惊瘫坐的十二月](https://www.bestblogs.dev/article/1740eca312?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Mirli：基于本地 AI 音频生成与 MCP 协议的游戏开发工具](https://www.bestblogs.dev/status/2134639995927548055?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [PPTX Skill：AI 自动化学术海报与演示稿制作神器](https://www.bestblogs.dev/status/2134638397356716036?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [镜头一切，白发父亲又年轻了？华科团队提出 Film World Model，让 AI 先排一遍戏，再拍电影](https://www.bestblogs.dev/article/9d3dcd5620?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [R2GSkills：AI Agent 从 Verilog 到芯片布局的完整 EDA 工具链](https://www.bestblogs.dev/status/2134636527456309615?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [SpikeLab：神經電生理 Spike-Train 分析的 Python Agent Skills](https://www.bestblogs.dev/status/2134635443228455299?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [今天参加启师傅 AI 客厅两周年活动，全程有过半在认真听讲。 - 即刻 App](https://www.bestblogs.dev/article/a894191d11?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [MAST：STM 掃描隨機探針顯微鏡的 AI Agent 介面](https://www.bestblogs.dev/status/2134622823213654345?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [解析央行量化宽松（QE）的运作机制与影响](https://www.bestblogs.dev/status/2134620077442113568?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [哈萨比斯：还没到 AGI，奇点已在山脚 | Demis Hassabis | DeepMind | AGI | 奇点 | AlphaFold | Gemini 4 | AI 安全 | 可验证领域](https://www.bestblogs.dev/video/dd5684cb8?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [img2threejs：从图片生成可编程的 Three.js 3D 模型](https://www.bestblogs.dev/status/2134582807729258570?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [2026 年末，人类的整个科技文明正在 10 倍加速](https://www.bestblogs.dev/article/b095f5c7bf?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [awesome-gamedev-agent-skills：82 个 AI 游戏开发技能库](https://www.bestblogs.dev/status/2134555141261210084?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [单条推文阅读超 4000 万次！马斯克李飞飞强推 2027 最强 AI 发展预测：人类将分成三个阶层](https://www.bestblogs.dev/article/7022797942?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-21-ai-daily-podcast.mp3" type="audio/mpeg" length="10765262" />
+    </item>
     <item>
       <title>2026-12-20 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Sun, 20 Dec 2026 05:12:26 +0800</pubDate>
@@ -1758,66 +1797,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-07-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-07-doubao-podcast.mp3" type="audio/mpeg" length="17630829" />
-    </item>
-    <item>
-      <title>2026-06-06 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Sat, 06 Jun 2026 05:12:08 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-06-doubao-podcast</guid>
-      <description># 2026年6月6日 科技前沿播客
-
-**今日日期：** 2026年6月6日  
-**节目标题：** AI算力爆发、边缘智能突破、开源安全警钟——全球科技日报
-
----
-
-## 技术板块
-
-- **Transformer架构被证明本质简洁**：ICLR 2026杰出论文揭示理论新方向。[论文链接](https://openreview.net/pdf?id=Yxz92UuPLQ)
-- **Google每月向SpaceX支付9.2亿美元租用xAI数据中心算力**：AI算力争夺战白热化。[CNBC报道](https://www.cnbc.com/2026/06/05/google-to-pay-spacex-920-million-a-month-for-xai-compute-capacity.html)
-- **GitHub误删Slack和Teams集成订阅**：运维事故警示变更审核的重要性。[GitHub Status](https://www.githubstatus.com/incidents/2nmfnbknhlnv)
-- **英国政府弃用Stripe，转向荷兰Adyen**：数字支付服务迈向主权化与全球化。[The Register](https://www.theregister.com/public-sector/2026/06/04/govuk-goes-dutch-on-payments-as-it-dumps-stripe/5250763)
-- **Mantine-datatable等多开源项目遭入侵，所有者账号被冻结**：开源供应链安全再敲警钟。[GitHub讨论](https://github.com/icflorescu/mantine-datatable/discussions/813)
-- **VC糟糕故事三则（仅含链接）**：未提供有效摘要。[X链接](https://twitter.com/eastdakota/status/2062860530360959273) | [Hacker News](https://news.ycombinator.com/item?id=48414869)
-- **General Instinct开源InstinctRazor：边缘设备运行Qwen3.5-122B模型**：从245GB压至48GiB，VRAM峰值仅8GB。[HN发布](https://news.ycombinator.com/item?id=48414869)
-- **Google发布Gemma 4 QAT量化感知训练模型**：移动端与笔记本高效推理新突破。[Google Blog](https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/)
-- **微软开源pg_durable，数据库内持久化执行**：无需外部编排，降低系统复杂度。[GitHub](https://github.com/microsoft/pg_durable)
-- **批评Conventional Commits规范：重格式轻实质**：引发提交规范价值反思。[原文](https://sumnerevans.com/posts/software-engineering/stop-using-conventional-commits/)
-- **新型零废物海水淡化技术问世**：直接将海水转化为饮用水，突破传统副产物处理难题。[罗切斯特大学](https://www.rochester.edu/newscenter/what-is-desalination-definition-ocean-water-704732/)
-- **倡导100%人类原创工作网站上线**：AI时代呼唤人文价值。[human-made.work](https://www.human-made.work/)
-- **宇航员因ISS空气泄漏紧急避难后获准返回**：快速应急能力保障长期载人任务安全。[BBC新闻](https://www.bbc.com/news/live/c4g44ew3g1kt)
-- **荷兰政府规定仅欧洲公司可运营DigiD数字身份平台**：数据主权与安全合规趋势加强。[NL Times](https://nltimes.nl/2026/06/05/dutch-govt-will-allow-european-company-operate-digid-platform)
-- **Claude是否增加了rsync的bug？（无正文）**：未提供具体分析。[文章链接](https://alexispurslane.github.io/rsync-analysis/)
-- **Lowfat：可插拔CLI过滤器，平均节省91.8%的LLM token**：单二进制，支持agent hook或shell包装。[GitHub](https://github.com/zdk/lowfat)
-- **家庭实验室IP KVM全面评测**：延迟、画质、远程稳定性对比，自建服务器选型参考。[Jeff Geerling](https://www.jeffgeerling.com/blog/2026/i-tested-every-ip-kvm/)
-- **Nango（YC W23）招聘资深后端工程师**：开发基础设施公司扩招。[Nango Careers](https://nango.dev/careers)
-- **Anthropic Opus 4.8模型发布，估值9650亿美元；微软编程模型更新**：AI大模型竞争白热化。[TLDR AI](https://tldr.tech/ai/2026-05-29)
-- **量子“魔法”赋予时空引力**：量子纠缠+非Clifford性度量揭示引力新机制。[Quanta Magazine](https://www.quantamagazine.org/entanglement-builds-space-time-now-magic-gives-it-gravity-20260603/)
-- **iMessage智能代理、Anthropic呼吁暂停训练、开源代码审查项目发布**：AI安全与协作效率焦点。[TLDR Tech](https://tldr.tech/tech/2026-06-05)
-- **SpaceX治理调整、NASA选择蓝色起源、Chrome内置AI**：航天与浏览器AI生态进展。[TLDR Tech](https://tldr.tech/tech/2026-05-27)
-- **英特尔用CPU将AI算力密度推至新高**：Agentic AI算力焦虑新解法。[量子位](https://www.qbitai.com/2026/06/431045.html)
-- **国星宇航与腾讯云签署“星算”计划**：卫星计算+AI云服务融合新生态。[量子位](https://www.qbitai.com/2026/06/430757.html)
-- **智源&amp;清华Brainμ登上Science**：脑科学多模态基础模型揭示记忆-睡眠调控神经机制。[量子位](https://www.qbitai.com/2026/06/431033.html)
-- **WPS笔记正式发布，AI贯穿全过程**：定位信息入口，提升办公效率。[量子位](https://www.qbitai.com/2026/06/431014.html)
-- **华为云发布Agentic AI系列新品**：自主智能体赋能千行百业。[量子位](https://www.qbitai.com/2026/06/431027.html)
-- **腾讯云WorkBuddy企业版发布**：从超级个体到超级团队的AI效率工具。[量子位](https://www.qbitai.com/2026/06/430758.html)
-- **奥特曼、Dario、哈萨比斯联合呼吁加强DNA安全立法**：基因数据保护需行业规范。[量子位](https://www.qbitai.com/2026/06/429711.html)
-- **全球首个机器人训练楼盘开盘**：30万套住宅专为具身智能机器人训练打造。[量子位](https://www.qbitai.com/2026/06/429349.html)
-- **B站启动AI创造公开赛**：打造中国版Build in Public，推动AI+视频创作。[量子位](https://www.qbitai.com/2026/06/430752.html)
-- **优先让10万台机器狗进入家庭**：呼吁消费级机器人落地而非盲目投入人形机器人。[量子位](https://www.qbitai.com/2026/06/429968.html)
-- **MiroFish项目登GitHub Trending**：当日热门开源项目。[GitHub](https://github.com/666ghj/MiroFish)
-- **PaddleOCR开源OCR工具库受关注**：百度飞桨出品，多语言轻量化部署。[GitHub](https://github.com/PaddlePaddle/PaddleOCR)
-- **Agent-Reach项目登GitHub Trending**：聚焦智能体技术。[GitHub](https://github.com/Panniantong/Agent-Reach)
-
----
-
-## 财经板块
-
-*今日暂无财经板块相关资讯。*
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-06.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-06-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-06-doubao-podcast.mp3" type="audio/mpeg" length="17486541" />
     </item>
   </channel>
 </rss>
