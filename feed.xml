@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:11:31 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:12:49 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-22 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Tue, 22 Dec 2026 05:12:49 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-22-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-22)
+
+**今日重点**
+- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [开源/工程] Hacker News
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) · [开源/工程] HuggingFace Blog
+- [Introducing OpenAI Voyager](https://openai.com/index/voyager) · [模型/厂商] OpenAI News
+- [过去赚钱靠信息差，未来赚钱靠工程化能力。 什么叫工程化能力 - 即刻 App](https://www.bestblogs.dev/article/6bacf22156?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥](https://tldr.tech/ai/2026-12-21) · [每日精选] TLDR AI
+- [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude) · [模型/厂商] Anthropic Research
+- [The Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) · [AI 工程/工具] Simon Willison
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) · [开源/工程] GitHub Trending
+- [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) · [开源/工程] Hacker News
+- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) · [开源/工程] HuggingFace Blog
+- [The next generation of game development](https://openai.com/index/next-generation-game-development) · [模型/厂商] OpenAI News
+- [Hy4.1 flash 开放公测](https://www.bestblogs.dev/article/9deb5ed473?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) · [开源/工程] GitHub Trending
+- [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) · [开源/工程] Hacker News
+- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) · [模型/厂商] OpenAI News
+
+**其他动态**
+- [Git 2.98.0 Released](https://lwn.net/Articles/1115628/)
+- [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
+- [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/)
+- [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
+- [Pi Roam](https://pi.dev/roam)
+- [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
+- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
+- [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)
+- [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
+- [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
+- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
+- [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
+- [I am not afraid for the future of mathematics](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/)
+- [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
+- [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
+- [OpenSkydive Supports Any Agent Integration](https://www.bestblogs.dev/status/2134949209904435421?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
+- [代码怎么变视频？真相竟是把时间停死狂截 6600 张图！AI 写代码渲染机制全拆解](https://www.bestblogs.dev/video/4184a3939?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [关于 Personal Agent (PA) 主动性与边界设计的思考](https://www.bestblogs.dev/article/0cf00d57f5?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [记忆方案对比图与架构示意](https://www.bestblogs.dev/status/2134928612218585570?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-22-ai-daily-podcast.mp3" type="audio/mpeg" length="13252890" />
+    </item>
     <item>
       <title>2026-12-21 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Mon, 21 Dec 2026 05:11:31 +0800</pubDate>
@@ -1725,78 +1771,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-08-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-08-doubao-podcast.mp3" type="audio/mpeg" length="22943277" />
-    </item>
-    <item>
-      <title>2026-06-07 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Sun, 07 Jun 2026 05:12:16 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-07-doubao-podcast</guid>
-      <description># 2026年06月07日 播客节目简介
-
-**节目标题：** 科技前沿速递 · 第73期  
-**日期：** 2026年6月7日（周日）
-
----
-
-## 📡 技术板块
-
-今日共有 43 条技术资讯，涵盖 AI、开源、硬件仿真、操作系统、区块链等热点领域。
-
----
-
-- **Universal Memory Protocol 推出智能体记忆共享格式** — 标准化 AI 代理记忆表示，提升互操作性与协作效率。 [链接](https://universalmemoryprotocol.io/)
-- **Ntsc-rs 开源模拟电视与 VHS 噪点效果** — Rust 编写，性能高效，适用于复古视频创作与后期制作。 [链接](https://ntsc.rs/)
-- **英格兰和威尔士警方被叫停 AI 用于法庭陈述** — 担忧不准确与偏见，凸显司法系统 AI 风险。 [链接](https://www.ft.com/content/229e5949-3ebc-4151-8a86-a01b5e259241)
-- **Zeroserve：零配置 Web 服务器，支持 eBPF 脚本扩展** — 简化云原生部署，降低 eBPF 门槛。 [链接](https://su3.io/posts/introducing-zeroserve)
-- **五角大楼将以色列对美间谍威胁调至最高级别** — 盟国情报关系紧张，未涉及具体技术细节。 [链接](https://www.nbcnews.com/politics/national-security/pentagon-raised-threat-israeli-spying-us-highest-level-sources-say-rcna348565)
-- **Python 指导委员会要求暂停 JIT 项目** — 即时编译优化受阻，可能影响社区性能预期。 [链接](https://discuss.python.org/t/an-announcement-from-the-steering-council-regarding-the-jit-project/107638)
-- **论文：统一决策树与扩散模型** — 实现可解释树结构与连续生成流的双向转换，推动模型统一。 [链接](https://arxiv.org/abs/2605.00414)
-- **告别 fork() + exec()，Linux 引入更优进程创建方案** — posix_spawn() 与 clone3() 减少开销，优化容器与服务管理。 [链接](https://lwn.net/SubscriberLink/1076018/16f01bbbb8e0d1f0/)
-- **用 MicroPython + WASM 在沙箱中运行 Python** — 轻量级隔离，适用于在线编程与 IoT 安全执行。 [链接](https://simonwillison.net/2026/Jun/6/micropython-in-a-sandbox/)
-- **《宝可梦 绿宝石》移植到 WebAssembly，跑出 10 万 FPS** — 极致性能，推动复古游戏 Web 化新高度。 [链接](https://pokeemerald.com/)
-- **Mbodi AI (YC P25) 招聘创始机器学习工程师（机器人方向）** — 聚焦智能机器人系统研发。 [链接](https://www.ycombinator.com/companies/mbodi-ai/jobs/WYAcNkX-founding-machine-learning-engineer)
-- **HN 热议：为什么社区对 AI 如此反感？** — 用户注重功能而非代码，AI 可加速部署，执行速度比优雅更重要。 [链接](https://news.ycombinator.com/item?id=48420827)
-- **标普 500 拒绝放行 SpaceX、OpenAI、Anthropic 入场** — 指数盈利门槛与高估值科技公司矛盾加剧。 [链接](https://arstechnica.com/tech-policy/2026/06/sp-500-blocks-fast-spacex-entry-wont-waive-rule-for-unprofitable-ai-firms/)
-- **现代相机镜头维修深度拆解（2024）** — Sigma 45mm 排线焊接与光学校准技术难点。 [链接](https://salvagedcircuitry.com/sigma-45mm.html)
-- **OpenAI 私有 MCP、Cognition 估值 260 亿、ElevenLabs Music v2** — AI 安全交互、编程投资、音乐生成三线并进。 [链接](https://tldr.tech/ai/2026-05-28)
-- **Codex Sites、微软新模型、Anthropic 成本争议** — 技术进展与商业争议共存。 [链接](https://tldr.tech/ai/2026-06-03)
-- **Opus 4.7 Fast、Qwen Image 2.0、无服务器 GPU** — 推理加速、多模态图像、低成本部署。 [链接](https://tldr.tech/ai/2026-05-13)
-- **Nvidia 投资 400 亿、Anthropic 收购算力、Mistral 增长** — AI 基础设施投入加大，算力竞争白热化。 [链接](https://tldr.tech/ai/2026-05-11)
-- **SpaceX IPO 定价、Meta 企业 AI 智能体、谷歌笔记本端 LLM** — 融资、商业 AI、端侧大模型同步推进。 [链接](https://tldr.tech/tech/2026-06-04)
-- **微软 Scout、AI 原生岗位、Autoresearch 漏洞修复** — AI 融入开发工作流，推动原生应用落地。 [链接](https://tldr.tech/tech/2026-06-03)
-- **SpaceX 财务状况、OpenAI IPO 文件、代理友好单体仓库** — 财务透明化与多代理协作技术。 [链接](https://tldr.tech/tech/2026-05-21)
-- **Google 视频 AI 泄露、Satya 出席 OpenAI 审判、AWS Claude 平台** — 技术泄露、法律纠纷、云上 AI 部署。 [链接](https://tldr.tech/tech/2026-05-12)
-- **Meta AI 产品落地、OpenAI 实现盈利、代码维护成本攀升** — 商业化加速与技术债务风险。 [链接](https://tldr.tech/tech/2026-05-11)
-- **马斯克是 SpaceX 面子，她才是里子** — Gwynne Shotwell 的运营管理能力推动火箭商业化。 [链接](https://www.qbitai.com/2026/06/431371.html)
-- **Hinton 警告：AI 已有意识** — 人类需接受不再是唯一智能，引发伦理重审。 [链接](https://www.qbitai.com/2026/06/431349.html)
-- **今年 CVPR 看点是广东：何恺明获至高大奖，广工大打破垄断** — 广东计算机视觉技术突破。 [链接](https://www.qbitai.com/2026/06/431186.html)
-- **AI 圈创新比赛：不要大厂，只赌脑洞** — 观众投币决定前十，激发民间活力。 [链接](https://www.qbitai.com/2026/06/431287.html)
-- **港股鞋王千百度一夜转型为 AI 数据公司** — 传统鞋企跨界科技，业务双主业驱动。 [链接](https://www.qbitai.com/2026/06/431056.html)
-- **mvanhorn/last30days-skill** — 追踪近 30 天技能活动统计，适用于能力复盘与招聘评估。 [链接](https://github.com/mvanhorn/last30days-skill)
-- **MemPalace/mempalace** — AI 辅助记忆宫殿技术，开源工具推动记忆增强应用。 [链接](https://github.com/MemPalace/mempalace)
-- **danielmiessler/Personal_AI_Infrastructure** — 个人 AI 基础设施，模块化设计与隐私优先。 [链接](https://github.com/danielmiessler/Personal_AI_Infrastructure)
-- **sponsors/danielmiessler** — 信息不足，仅标注 GitHub Trending。 [链接](https://github.com/sponsors/danielmiessler)
-- **sponsors/sveltejs** — Svelte 无虚拟 DOM 编译时架构，引领前端零运行时方向。 [链接](https://github.com/sponsors/sveltejs)
-- **openai/plugins** — ChatGPT 插件系统，开启大模型工具化生态。 [链接](https://github.com/openai/plugins)
-- **sveltejs/svelte** — 编译时前端框架，挑战 React/Vue 运行时方案。 [链接](https://github.com/sveltejs/svelte)
-- **nginx/nginx** — 主流 Web 服务器持续热度，推动高性能网络基础设施发展。 [链接](https://github.com/nginx/nginx)
-- **sponsors/obra** — 新晋 Trending，具体技术未披露。 [链接](https://github.com/sponsors/obra)
-- **golang/go** — Go 语言官方仓库持续高热度，开发者影响力广泛。 [链接](https://github.com/golang/go)
-- **sponsors/santifer** — 社区活跃项目，获得赞助商关注。 [链接](https://github.com/sponsors/santifer)
-
----
-
-## 💰 财经板块
-
-今日暂无可用的财经资讯，后续将为您持续追踪市场动态与资本风向。
-
----
-
-*感谢收听，我们下期再见！*
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-07.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-07-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-07-doubao-podcast.mp3" type="audio/mpeg" length="17630829" />
     </item>
   </channel>
 </rss>
