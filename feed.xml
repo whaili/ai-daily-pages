@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:12:49 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:12:45 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-23 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Wed, 23 Dec 2026 05:12:45 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-23-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-23)
+
+**今日重点**
+- [Blood – Programming Language](https://github.com/anomalyco/blood) · [开源/工程] Hacker News
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) · [模型/厂商] OpenAI News
+- [GPT-Ada 大战 Opus 5.6，纯代码视频一夜打翻天！](https://bestblogs.dev/article/12323dab7a?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) · [模型/厂商] Google DeepMind Blog
+- [Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐](https://tldr.tech/ai/2026-12-22) · [每日精选] TLDR AI
+- [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter) · [模型/厂商] Anthropic Research
+- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) · [AI 工程/工具] Simon Willison
+- [MengTo/Skills](https://github.com/MengTo/Skills) · [开源/工程] GitHub Trending
+- [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) · [开源/工程] Hacker News
+- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) · [模型/厂商] OpenAI News
+- [美团这波真省心，直接把整个本地生活装进了 Personal Agent](https://bestblogs.dev/article/733f13a565?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) · [AI 工程/工具] Simon Willison
+- [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) · [开源/工程] GitHub Trending
+- [My challenge to everyone making TLA+ model checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/) · [开源/工程] Hacker News
+- [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) · [模型/厂商] OpenAI News
+
+**其他动态**
+- [Anthropic's Crypto-Notes](https://github.com/anthropics/crypto-notes)
+- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+- [Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)
+- [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)
+- [Anthropic is speedrunning the "trust" problem](https://news.ycombinator.com/item?id=51010557)
+- [Show HN: Walk through Apple's first office](https://www.designshippers.com/apple/#walk)
+- [Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)
+- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
+- [You probably want to train your own decision model](https://www.gradiated.com/library/train-your-own-decision-model/)
+- [W3C Security incident of 19–20 December 2026](https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/)
+- [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
+- [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
+- [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)
+- [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
+- [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/)
+- [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)
+- [Kimi K3.2 Flash 发布了，专为速度和成本效益而打造](https://bestblogs.dev/article/f097d52d0e?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [“暂置勿论”四个字，三家都拿来当武器｜《持械入宋》第 12 季地图全复盘](https://bestblogs.dev/video/afce6df65?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 日报：月之暗面发布 Kimi K3.2Flash；DeepSeek 或将推 C 端付费功能；昆仑万维发布音乐模型 Mureka V9.6](https://bestblogs.dev/article/25b3ca382c?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-23-ai-daily-podcast.mp3" type="audio/mpeg" length="13955710" />
+    </item>
     <item>
       <title>2026-12-22 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Tue, 22 Dec 2026 05:12:49 +0800</pubDate>
@@ -1662,115 +1708,6 @@
 
 - 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-09-doubao-podcast.mp3&gt;</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-09-doubao-podcast.mp3" type="audio/mpeg" length="9927981" />
-    </item>
-    <item>
-      <title>2026-06-08 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Mon, 08 Jun 2026 05:15:57 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-08-doubao-podcast</guid>
-      <description># 播客节目简介：每日科技速递
-
-**日期：2026年06月08日**  
-**本期节目将带您快速了解今日最值得关注的科技与财经资讯。**
-
----
-
-## 🧪 技术板块
-
-1. **数学界发布《莱顿人工智能与数学宣言》**，明确AI在数学研究中的使用原则，强调可重复性与透明性。  
-   → [原文链接](https://www.lms.ac.uk/news/leiden-declaration-on-ai-and-mathematics)
-
-2. **低蛋白饮食可延长动物寿命**，通过调节代谢与mTOR通路延缓衰老，为营养与抗衰老研究提供新思路。  
-   → [原文链接](https://knowablemagazine.org/content/article/living-world/2026/low-protein-diet-animals-live-longer)
-
-3. **互联网架构的端到端设计加剧错误信息与政治极化**，研究呼吁反思网络治理架构，以降低对民主的系统性风险。  
-   → [原文链接](https://www.science.org/doi/10.1126/science.aei2409)
-
-4. **全球IPv4地址空间完成全面映射**，可视化展示IP分配状况，助力网络资源管理与安全研究。  
-   → [原文链接](https://worldip.io/)
-
-5. **浏览器中像素级还原Office Open XML文档**，推动Web端Office文档预览体验升级。  
-   → [原文链接](https://github.com/yukiyokotani/office-open-xml-viewer)
-
-6. **Proliferate（YC S25）招聘创始工程师**，旨在构建开源版Codex，推动AI编程工具的技术民主化。  
-   → [原文链接](https://www.ycombinator.com/companies/proliferate/jobs/L3copvK-founding-engineer)
-
-7. **修复并驱动1948年IBM 604电子计算器的闸流管模块**，为早期计算机硬件考古提供珍贵参考。  
-   → [原文链接](https://www.righto.com/2026/06/ibm-604-thyraton-tube-module.html)
-
-8. **纯Go实现的SQLite移植版（无CGo依赖）**，简化Go项目中的SQLite集成与跨平台部署。  
-   → [原文链接](https://gitlab.com/cznic/sqlite)
-
-9. **社区呼吁Anthropic为Linux发布官方Claude桌面客户端**，获376票支持，反映跨平台需求强烈。  
-   → [原文链接](https://github.com/anthropics/claude-code/issues/65697)
-
-10. **Lathe：基于LLM生成交互式技术教程的Go CLI工具**，让用户亲手编码学习，推动LLM从“替做”转向“辅助思考”。  
-    → [原文链接](https://github.com/devenjarvis/lathe)
-
-11. **Kyushu：自托管WebAssembly沙箱用于隔离JavaScript工作线程**，提升多租户场景下的代码安全性。  
-    → [原文链接](https://kyushu.dev/)
-
-12. **2025年IOCCC获奖作品公布**，展现极其晦涩的C语言编程艺术，激励开发者探索语言边界。  
-    → [原文链接](https://www.ioccc.org/2025/)
-
-13. **Public Domain Image Archive 上线**，提供高质量公共领域图像，降低创作者获取素材门槛。  
-    → [原文链接](https://pdimagearchive.org/)
-
-14. **论文《Tokenomics》量化代理型软件工程中的Token消耗模式**，为优化LLM驱动的开发工具提供数据基础。  
-    → [原文链接](https://arxiv.org/abs/2601.14470)
-
-15. **Anthropic与微软达成合作**，集成Claude模型至Azure云服务；Cursor年收入达30亿美元；云智能体项目总结安全与可靠性教训。  
-    → [原文链接](https://tldr.tech/ai/2026-05-22)
-
-16. **xAI对Cursor编辑器设置使用限制**；DeepSWE推出AI编程助手；中国实施AI旅行限制。  
-    → [原文链接](https://tldr.tech/ai/2026-05-27)
-
-17. **Anthropic与SpaceX达成450亿美元交易**；谷歌推出Agent Executor；OpenAI加速IPO进程。  
-    → [原文链接](https://tldr.tech/ai/2026-05-21)
-
-18. **谷歌推出交互模型与Gemini Omni多模态界面**；SpaceXAI整合星链与AI推理赋能太空计算。  
-    → [原文链接](https://tldr.tech/ai/2026-05-12)
-
-19. **特斯拉建设机器人工厂**；太空数据中心利用卫星边缘计算；推送通知技术革新。  
-    → [原文链接](https://tldr.tech/tech/2026-05-28)
-
-20. **苹果Siri AI泄露新特性**；Opus 4.8模型发布；Claude Code推出动态工作流。  
-    → [原文链接](https://tldr.tech/tech/2026-05-29)
-
-21. **Google IO发布AI集成功能**；Karpathy加入Anthropic；SpaceX与Cursor合作提升开发效率。  
-    → [原文链接](https://tldr.tech/tech/2026-05-20)
-
-22. **OpenAI芯片核心人物在量产前夜转投Anthropic**，或影响芯片量产计划，加剧人才竞争。  
-    → [原文链接](https://www.qbitai.com/2026/06/431499.html)
-
-23. **地平线CEO余凯对离职员工创业持开放态度**，不设竞业限制，推动自动驾驶技术人才生态扩散。  
-    → [原文链接](https://www.qbitai.com/2026/06/431931.html)
-
-24. **国产开源AI视频框架实现5分钟长视频高一致性生成**，技术指标达全球第一梯队。  
-    → [原文链接](https://www.qbitai.com/2026/06/431401.html)
-
-25. **AI课程单节收费17万元，吸引花旗、美银等华尔街客户**，展示AI在高端金融培训市场的商业潜力。  
-    → [原文链接](https://www.qbitai.com/2026/06/431487.html)
-
-26. **马斯克发布39页SpaceX计划**，拟通过史上最大IPO募集资金，加速星舰、星链等革命性技术。  
-    → [原文链接](https://www.qbitai.com/2026/06/431694.html)
-
-27. **GitHub Trending热门项目**：OpenCV因技术更新再度登榜，Dependabot自动化依赖更新工具受关注，llama.cpp实现大模型本地推理，TapXWorld/ChinaTextbook开源中国教材资源。  
-    → 详情见 [GitHub Trending](https://github.com/trending/developers)
-
----
-
-## 💰 财经板块
-
-*（今日暂无财经相关资讯，敬请期待后续节目。）*
-
----
-
-**感谢收听，我们下期再见！**
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-08.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-08-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-08-doubao-podcast.mp3" type="audio/mpeg" length="22943277" />
     </item>
   </channel>
 </rss>
