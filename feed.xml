@@ -5,7 +5,53 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:12:45 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:10:53 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-24 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Thu, 24 Dec 2026 05:10:53 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-24-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-24)
+
+**今日重点**
+- [Reverse-engineering a tiny 1980s chip that plays Christmas tunes](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html) · [开源/工程] Hacker News
+- [现在入局 AI 晚了吗？和硅谷一线的华人创业者聊完，我觉得还早得很](https://bestblogs.dev/video/426f56746e?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) · [AI 工程/工具] Simon Willison
+- [v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) · [AI 工程/工具] Claude Code Releases
+- [METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐](https://tldr.tech/ai/2026-12-23) · [每日精选] TLDR AI
+- [Animating worlds](https://openai.com/index/animating-worlds) · [模型/厂商] OpenAI News
+- [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) · [开源/工程] GitHub Trending
+- [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) · [开源/工程] Hacker News
+- [巨头环伺之下，如何做出世界第一的视频模型？｜对谈 Sand AI，复盘 MAGI-2 的几个关键决策](https://bestblogs.dev/podcast/63b5662a3?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) · [AI 工程/工具] Simon Willison
+- [vitejs/vite](https://github.com/vitejs/vite) · [开源/工程] GitHub Trending
+- [The Technobenedictine Way](https://longnow.org/ideas/digital-monasticism-benedict-john-last/) · [开源/工程] Hacker News
+- [从开源生态到 AI 编程，从技术门槛的降低到普通人的创造机会，我们想和庄老师一起探讨：](https://bestblogs.dev/video/95b05c50f?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/) · [AI 工程/工具] Simon Willison
+- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [Auditors Got a Peek Inside Anthropic. They Came Away Spooked](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/)
+- [What happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
+- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
+- [Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
+- [Shellvetica](https://eieio.games/shellvetica/)
+- [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
+- [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
+- [Is technological stagnation behind construction's poor productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
+- [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
+- [AI 开源项目是如何成长起来的？](https://bestblogs.dev/video/6209b5257?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)
+- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
+- [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
+- [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
+- [The UK Web Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
+- [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)
+- [无所不能的代码大模型会顺手吃掉机器人吗？206 亿巨头 PI 联创泼冷水：只靠仿真和看视频，就像当年 RLHF 一样是死路｜奇点折射](https://bestblogs.dev/article/083ea5c850?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [我的一人公司，终于能生成超级爆款了](https://bestblogs.dev/article/8de5aadf10?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [优化 QPS 与 P99，为什么多数情况下多副本优于分片？100 万向量实测](https://bestblogs.dev/article/29834660f9?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Pico Space Pro 与 GPT-6.3 Astra 实现《清明上河图》现实版「超梦」](https://bestblogs.dev/status/2135647970234392869?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-24-ai-daily-podcast.mp3" type="audio/mpeg" length="9315598" />
+    </item>
     <item>
       <title>2026-12-23 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Wed, 23 Dec 2026 05:12:45 +0800</pubDate>
@@ -1634,80 +1680,6 @@
 - OpenAI发起价格战，降低AI服务门槛，加剧行业竞争。 [原文](https://tldr.tech/tech/2026-06-11)
 ```</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-20.mp3" type="audio/mpeg" length="8165325" />
-    </item>
-    <item>
-      <title>2026-06-09 每日资讯播报（豆包双人播客）</title>
-      <pubDate>Tue, 09 Jun 2026 05:07:06 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-09-doubao-podcast</guid>
-      <description>```markdown
-# 🎙️ 科技与财经双周报 | 2026年06月09日
-
-## 📅 今日播报
-
----
-
-## 💻 技术板块
-
-1. **OpenAI获政府投资，谷歌达成大型计算交易，微软推出Scout机器人** — 三者分别推动政策合规、基础设施升级与行业智能化。  
-   [原文链接](https://tldr.tech/ai/2026-06-08)
-
-2. **蚂蚁集团推出海外AI支付解决方案，支持商户实现全球智能体运营** — 通过可信赖程度判断提升支付安全，推动跨境AI支付应用。  
-   [原文链接](https://www.qbitai.com/2026/06/432587.html)
-
-3. **Apple与OpenAI竞争加剧，Netflix探索AI动画，目标基元新方法** — 加速AI在影视与机器人领域的应用变革。  
-   [原文链接](https://tldr.tech/tech/2026-05-15)
-
-4. **苹果举行秘密AI会议，谷歌与SpaceX达成卫星互联网合作，行业提出“意图债务”概念** — 警示代码中未明确目标导致的技术债累积。  
-   [原文链接](https://tldr.tech/tech/2026-06-08)
-
-5. **高德发布ABot-Earth0.5：跨越2D蒸馏模式，以3D原生驱动高一致性场景生成** — 提升地图与三维重建领域的生成精度与效率。  
-   [原文链接](https://www.qbitai.com/2026/06/432489.html)
-
-6. **高考数学AI PK：ChatGPT vs 豆包** — 反映AI在教育领域的应用竞争与能力差异。  
-   [原文链接](https://www.qbitai.com/2026/06/432425.html)
-
-7. **“2026新一代人工智能（深圳）创业创新大赛”正式启动** — 面向AI创业者，推动深圳人工智能产业创新与生态建设。  
-   [原文链接](https://www.qbitai.com/2026/06/432581.html)
-
-8. **马斯克SpaceX路演PPT：60页，值1.77万亿美元** — 强调AI在航天领域的核心作用，推动行业投资转向智能技术。  
-   [原文链接](https://www.qbitai.com/2026/06/432084.html)
-
-9. **高通点赞广汽埃安N60智驾大赛获亚军，文远知行WRD 3.0亮相高通峰会** — 体现端到端智驾方案的落地能力与行业认可。  
-   [原文链接](https://www.qbitai.com/2026/06/432055.html)
-
-10. **中国团队重新定义计算机：让矩阵归模拟，让逻辑归数字** — 新芯片将矩阵运算效率提升万倍，远超英伟达。  
-    [原文链接](https://www.qbitai.com/2026/06/432062.html)
-
-11. **原力灵机抢先入局：大模型看Coding，具身看Picking** — 聚焦编程与抓取领域的技术突破。  
-    [原文链接](https://www.qbitai.com/2026/06/432417.html)
-
-12. **Andyyyy64/whichllm — GitHub Trending** — 提供大语言模型选择工具，帮助用户对比不同LLM。  
-    [原文链接](https://github.com/Andyyyy64/whichllm)
-
-13. **phuryn/pm-skills — GitHub Trending** — 项目详情暂未提供。  
-    [原文链接](https://github.com/phuryn/pm-skills)
-
-14. **Roboflow发布Supervision开源库** — 提供计算机视觉模型集成、标注、过滤与追踪工具，降低CV开发门槛。  
-    [原文链接](https://github.com/roboflow/supervision)
-
-15. **pre-commit-ci — GitHub Trending** — 自动化预提交钩子检查服务，提升开发效率与代码质量。  
-    [原文链接](https://github.com/apps/pre-commit-ci)
-
----
-
-## 💰 财经板块
-
-*今日暂无财经相关资讯。*
-
----
-
-**🎧 感谢收听，我们下期再见！**
-```
-
-本期为 **火山语音播客大模型（双人对话）** 基于当日播报稿自动生成，文稿可参考 `data/2026-06-09.md`。
-
-- 收听：&lt;http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-09-doubao-podcast.mp3&gt;</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-09-doubao-podcast.mp3" type="audio/mpeg" length="9927981" />
     </item>
   </channel>
 </rss>
