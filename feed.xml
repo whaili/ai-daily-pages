@@ -5,7 +5,46 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:10:53 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:10:30 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-25 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Fri, 25 Dec 2026 05:10:30 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-25-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-25)
+
+**今日重点**
+- [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/) · [开源/工程] Hacker News
+- [XR-Harness 在 RoboDojo 仿真中怎样改进 DeepSeek 和 GPT-6 Astra？](https://bestblogs.dev/article/62309ebd36?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐](https://tldr.tech/ai/2026-12-24) · [每日精选] TLDR AI
+- [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) · [AI 工程/工具] Simon Willison
+- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) · [开源/工程] Hacker News
+- [[BugFix][Trace] Fix trace gating， FD leak， vLLM 0.35.0 hooks， and offline parsing by ly989264 · Pull Request #28219 · vllm-project/vllm-ascend](https://bestblogs.dev/article/90a3d9a760?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html) · [开源/工程] Hacker News
+- [营销、游戏、金融、短剧等工作台上新，还能对话定制专属工作台](https://bestblogs.dev/article/670aca2e2d?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+
+**其他动态**
+- [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
+- [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
+- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
+- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+- [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
+- [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
+- [I built a live commentator for my kids' table hockey game](https://simedw.com/2026/12/23/tinyrink-ice-hockey/)
+- [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
+- [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/)
+- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
+- [接盘你的年终汇报！WPS 的这个 AI“狠角色”，替打工人扛下所有](https://bestblogs.dev/article/708c111437?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [最近访谈了前 Higgsfield 创意合伙人，他也和 Ru - 即刻 App](https://bestblogs.dev/article/41532214a9?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [告别文档苦力！智能体接手用例编写，工程师回归实车测试](https://bestblogs.dev/article/db0bc80660?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Qwen FlashQLA 转述：8 卡百万 token 场景中，GDN 算子前向最高加速 4.8 倍](https://bestblogs.dev/article/798a7483bb?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [The IBM mainframe: How it runs and why it survives (2023)](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/)
+- [《持械入宋》一贯等于多少钱？当官一个月赚多少？从丫鬟到节度使全换算](https://bestblogs.dev/video/e16e82c60?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AAAI'27 | 7B 性能反超 32B！首次统一，建模 4D 占用预测与场景推理](https://bestblogs.dev/article/7165f703db?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [智谱开源 GLM-5.4：754B 循环架构全拆解](https://bestblogs.dev/article/41fc008dfd?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单](https://bestblogs.dev/article/79ad0084f0?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-25-ai-daily-podcast.mp3" type="audio/mpeg" length="9486799" />
+    </item>
     <item>
       <title>2026-12-24 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Thu, 24 Dec 2026 05:10:53 +0800</pubDate>
@@ -1607,79 +1646,6 @@
 *以上内容由 AI 整理，仅供参考。*
 ```</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-21.mp3" type="audio/mpeg" length="8757453" />
-    </item>
-    <item>
-      <title>2026-06-20 每日资讯播报</title>
-      <pubDate>Sat, 20 Jun 2026 05:05:33 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-20</guid>
-      <description>```markdown
-# 每日技术财经播客 | 2026年6月20日
-
-## 技术板块
-
-- 新法案限制政府施压平台删除合法言论，强化数字言论保护。 [原文](https://www.eff.org/deeplinks/2026/06/new-bill-takes-aim-government-pressure-silence-lawful-online-speech)
-- 企业因AI成本过高而收紧使用，多家公司开始限制或撤回AI部署，称“创造了一个怪物”。 [原文](https://www.ft.com/content/1d37cc08-e0aa-45a4-a45d-4ad282529314)
-- Amazon在宣布与OpenAI合作后，取消了Sam Altman的传记电影项目。 [原文](https://www.the-independent.com/arts-entertainment/films/news/sam-altman-biopic-amazon-openai-deal-b2999321.html)
-- 现代汽车以3.25亿美元从软银手中收购波士顿动力，加速机器人领域布局。 [原文](https://startupfortune.com/hyundai-takes-full-control-of-boston-dynamics-as-softbank-exits-for-325-million/)
-- Google Workspace威胁阻止Firefox访问，引发浏览器中立性争议。 [原文](https://tales.fromprod.com/2026/169/google-workspace-threatening-to-block-firefox.html)
-- 业余研究者声称破译米诺斯线形文字A，采用AI模式识别与语言学交叉分析。 [原文](https://aiclambake.com/clamtakes/linear-a/)
-- AlphaFold核心开发者John Jumper加入Anthropic，领导AI科学前沿研究。 [原文](https://twitter.com/JohnJumperSci/status/2068001285173834106)
-- ATProto协议摒弃传统“实例”概念，采用PDS架构实现用户自由迁移。 [原文](https://overreacted.io/there-are-no-instances-in-atproto/)
-- Project Valhalla历经十年研发，随JDK 28发布，引入值类型与原始类。 [原文](https://www.jvm-weekly.com/p/project-valhalla-explained-how-a)
-- Flexport在印尼、印度及泰国启动招聘，扩大数字物流平台运营。 [原文](https://www.flexport.com/company/careers/)
-- AirPods凭借H1芯片技术彻底改变真无线耳机行业，推动市场爆发。 [原文](https://www.theescapenewsletter.com/p/the-airpods-effect)
-- MCP引入零接触OAuth认证方案，实现企业级托管认证。 [原文](https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/)
-- ChatGPT市场份额下滑，Vercel发布AI开发工具“eve”，Replit集成Claude API。 [原文](https://tldr.tech/ai/2026-06-18)
-- Claude Fable 5发布，Gemini 3.5引入实时翻译功能，扩展测试时计算提升性能。 [原文](https://tldr.tech/ai/2026-06-10)
-- OpenAI获政府持股加强AI安全监管；谷歌达成大规模计算合作协议；微软推出Scout AI助手。 [原文](https://tldr.tech/ai/2026-06-08)
-- DeepSeek进行融资，Meta模型发布延迟，谷歌推出Gemma 4 12B模型。 [原文](https://tldr.tech/ai/2026-06-04)
-- Anthropic提交IPO文件；OpenAI将模型部署到AWS；Perplexity开源搜索代码。 [原文](https://tldr.tech/ai/2026-06-02)
-- Anthropic的Oceanus模型泄露，ChatGPT新增梦境模拟功能，递归自我改进技术突破。 [原文](https://tldr.tech/ai/2026-06-05)
-- OpenAI推出私有MCP；Cognition获260亿美元估值；ElevenLabs发布Music v2。 [原文](https://tldr.tech/ai/2026-05-28)
-- Midjourney推出医疗影像扫描工具；AWS与Nvidia在算力领域展开竞争；业界探索代理循环架构。 [原文](https://tldr.tech/tech/2026-06-19)
-- Mythos 1发布新模型；Neocloud市场爆发增长；MCP转向无状态架构。 [原文](https://tldr.tech/ai/2026-05-25)
-- xAI对Cursor工具实施使用限制；DeepSWE推出AI编程模型；中国收紧AI领域国际旅行限制。 [原文](https://tldr.tech/ai/2026-05-27)
-- SpaceX收购AI编程工具Cursor；苹果或推出带摄像头的AirPods；AWS S3新增对象注释功能。 [原文](https://tldr.tech/tech/2026-06-17)
-- SpaceX IPO获超额认购；OpenAI发起价格战；Stack Overflow推出Agent服务。 [原文](https://tldr.tech/tech/2026-06-11)
-- Elon Musk财富破万亿；Anthropic移除AI模型Fable；Meta被曝AI开发环境问题。 [原文](https://tldr.tech/tech/2026-06-15)
-- 贝佐斯团队招募AI工程师；SpaceX计划创纪录IPO；垂直智能体构建成技术亮点。 [原文](https://tldr.tech/tech/2026-06-12)
-- 苹果秘密召开AI战略会议；谷歌与SpaceX达成卫星互联网合作；“意图债务”概念引发关注。 [原文](https://tldr.tech/tech/2026-06-08)
-- Apple升级Siri AI，集成Core AI与循环工程，提升自然语言处理效率。 [原文](https://tldr.tech/tech/2026-06-09)
-- SpaceX完成IPO定价；Meta推出面向企业的AI智能体；谷歌发布笔记本电脑端大语言模型。 [原文](https://tldr.tech/tech/2026-06-04)
-- 微软发布Scout AI代理；定义AI原生角色；修复Autoresearch漏洞。 [原文](https://tldr.tech/tech/2026-06-03)
-- 苹果发布智能眼镜；英伟达推出搭载其芯片的Windows PC；探索用编码挑战替代技术面试。 [原文](https://tldr.tech/tech/2026-06-01)
-- Siri AI功能泄露；Opus 4.8模型性能提升；Claude Code推出动态工作流。 [原文](https://tldr.tech/tech/2026-05-29)
-- Jony Ive联手法拉利；华为芯片技术突破；Webwright推出AI开发工具。 [原文](https://tldr.tech/tech/2026-05-26)
-- SpaceX调整治理结构；NASA选定蓝色起源开发月球着陆器；Chrome内置AI模型。 [原文](https://tldr.tech/tech/2026-05-27)
-- 全球首个人形机器人通用小脑发布，基于2万小时人类动作数据实现零样本泛化。 [原文](https://www.qbitai.com/2026/06/436813.html)
-- AI能够将用户描述的梦境转化为可交互的虚拟体验，实现文本到3D场景实时生成。 [原文](https://www.qbitai.com/2026/06/436864.html)
-- GPT发布AI原创新成果，探索药物全自动研发路径。 [原文](https://www.qbitai.com/2026/06/436842.html)
-- GitHub上线赞助商探索功能，帮助开发者发现可赞助的开源项目。 [原文](https://github.com/sponsors/explore)
-- GitHub Trending展示热门开发者及其项目，反映技术社区最新动态。 [原文](https://github.com/trending/developers)
-- DeusData推出codebase-memory-mcp，通过MCP协议为AI模型提供代码库上下文记忆。 [原文](https://github.com/DeusData/codebase-memory-mcp)
-- Google Research开源TimesFM，时间序列预测基础模型。 [原文](https://github.com/google-research/timesfm)
-- Dependabot自动化依赖更新工具，提升项目维护效率。 [原文](https://github.com/apps/dependabot)
-- 生成式AI学习资源仓库，系统覆盖LLM、多模态等核心技术。 [原文](https://github.com/aishwaryanr/awesome-generative-ai-guide)
-- BuilderIO推出agent-native项目，简化AI agent开发流程。 [原文](https://github.com/BuilderIO/agent-native)
-- GitHub Copilot CLI将AI代码补全引入终端，降低命令行学习成本。 [原文](https://github.com/apps/github-copilot-cli)
-- chopratejas/headroom实现基于滚动方向的头部元素隐藏功能。 [原文](https://github.com/chopratejas/headroom)
-- Astro团队开源新项目flue，可能涉及前端构建或流式处理创新。 [原文](https://github.com/withastro/flue)
-- n0-computer/iroh实现去中心化点对点加密传输与内容可寻址存储。 [原文](https://github.com/n0-computer/iroh)
-
-## 财经板块
-
-- 现代汽车以3.25亿美元收购波士顿动力，加速机器人领域布局。 [原文](https://startupfortune.com/hyundai-takes-full-control-of-boston-dynamics-as-softbank-exits-for-325-million/)
-- DeepSeek进行融资，Meta模型发布延迟，谷歌推出Gemma 4 12B模型。 [原文](https://tldr.tech/ai/2026-06-04)
-- Anthropic提交IPO文件，准备上市。 [原文](https://tldr.tech/ai/2026-06-02)
-- OpenAI获政府持股加强AI安全监管。 [原文](https://tldr.tech/ai/2026-06-08)
-- SpaceX IPO获超额认购，凸显商业航天市场热度。 [原文](https://tldr.tech/tech/2026-06-11)
-- Elon Musk财富破万亿；Anthropic移除AI模型Fable。 [原文](https://tldr.tech/tech/2026-06-15)
-- SpaceX完成IPO定价；Meta推出面向企业的AI智能体；谷歌发布笔记本电脑端大语言模型。 [原文](https://tldr.tech/tech/2026-06-04)
-- 贝佐斯团队招募AI工程师；SpaceX计划创纪录IPO。 [原文](https://tldr.tech/tech/2026-06-12)
-- SpaceX收购AI编程工具Cursor，用于提升航天软件开发效率。 [原文](https://tldr.tech/tech/2026-06-17)
-- OpenAI发起价格战，降低AI服务门槛，加剧行业竞争。 [原文](https://tldr.tech/tech/2026-06-11)
-```</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-20.mp3" type="audio/mpeg" length="8165325" />
     </item>
   </channel>
 </rss>
