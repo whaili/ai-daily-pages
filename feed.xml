@@ -5,7 +5,48 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:10:30 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:13:19 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-26 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Sat, 26 Dec 2026 05:13:19 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-26-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-26)
+
+**今日重点**
+- [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) · [AI 工程/工具] Simon Willison
+- [科研人该如何应对？](https://bestblogs.dev/video/9673320e5?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️](https://tldr.tech/ai/2026-12-25) · [每日精选] TLDR AI
+- [x119/OpenIHU](https://github.com/x119/OpenIHU) · [开源/工程] GitHub Trending
+- [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) · [AI 工程/工具] Simon Willison
+- [探索 AI 的另一种可能](https://bestblogs.dev/video/1458916cb?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) · [开源/工程] GitHub Trending
+- [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/) · [AI 工程/工具] Simon Willison
+- [白杨 SEO：为什么 AI 回答总推荐同行？](https://bestblogs.dev/podcast/4d69744a4?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [pydantic/monty](https://github.com/pydantic/monty) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [ROSCon China 2026 圆桌论坛《具身智能的下一程——范式、秩序与边界》](https://bestblogs.dev/video/69f44c773?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [智能充裕之后，什么会变稀缺 | ​a16z | Big Ideas2027 | 2027 科技预测 | 人工智能 | AI 智能体 | 物理世界 | 具身智能 | 机器人 | 自我改进系统 | 科技趋势​](https://bestblogs.dev/video/6adc2a71e?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [岳飞最有名的死对头，就藏在金国这 9 个人里｜《持械入宋》第 12 季金国人物关系图](https://bestblogs.dev/video/e13b6e39c?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [腾讯云联合 MiniMax 完成 20 余项沙箱优化，为大模型强化学习提速](https://bestblogs.dev/article/de6578b447?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [卡帕西遭 Hermes 主创怒怼！Anthropic 被曝限制员工参与开放 AI 研究](https://bestblogs.dev/article/c86ac15eda?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了](https://bestblogs.dev/article/dff44e6b77?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [罕见，马斯克刚收购了一家德国公司](https://bestblogs.dev/article/63bfebb289?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [人民信源上线后，企业怎么做 AI 搜索？](https://bestblogs.dev/podcast/2bee8e38b?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [白杨 SEO：做 AI 自媒体从哪起步？怎么变现？](https://bestblogs.dev/podcast/a32d2db16?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 的“意识”问题果真如想象的那么重要吗](https://bestblogs.dev/article/336a6bc6c4?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [尝试用 6.3 Astra 做人形精细建模和动作绑定，没想到](https://bestblogs.dev/article/9bd9d87782?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Anthropic 开源系统编程语言 Rattle，让代码自带数学证明](https://bestblogs.dev/video/12067b4d4?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+- [anthropics/skills](https://github.com/anthropics/skills)
+- [BerriAI/litellm](https://github.com/BerriAI/litellm)
+- [f/prompts.chat](https://github.com/f/prompts.chat)
+- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+- [stablyai/orca](https://github.com/stablyai/orca)
+- [google-gemini/demolab](https://github.com/google-gemini/demolab)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-26-ai-daily-podcast.mp3" type="audio/mpeg" length="13482330" />
+    </item>
     <item>
       <title>2026-12-25 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Fri, 25 Dec 2026 05:10:30 +0800</pubDate>
@@ -1540,112 +1581,6 @@
 *感谢收听本期节目，我们明天见！*
 ```</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-22.mp3" type="audio/mpeg" length="4742925" />
-    </item>
-    <item>
-      <title>2026-06-21 每日资讯播报</title>
-      <pubDate>Sun, 21 Jun 2026 05:04:02 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-21</guid>
-      <description>```markdown
-# 每日科技速递 · 2026年06月21日
-
-## 📡 技术板块
-
-- **Tiny 解释型动态语言：支持内联 Go 原生函数** – Tiny 是一个解释型动态语言，允许在脚本中直接调用 Go 代码，结合动态语言的灵活性与 Go 的性能优势。  
-  [原文链接](https://github.com/confh/Tiny)
-
-- **AMD 将为 Ryzen 9000 CPU 恢复内存加密（7月 BIOS 更新）** – AMD 回应社区反馈，通过 BIOS 更新重新引入 TSME 内存加密，增强数据安全性。  
-  [原文链接](https://www.tomshardware.com/pc-components/cpus/amd-will-reinstate-memory-encryption-on-ryzen-9000-cpus-through-a-bios-update-in-july-tsme-is-coming-back-after-valuable-community-feedback)
-
-- **让 PDF 看起来像扫描件：CLI 与 WASM 浏览器端工具** – 支持命令行和基于 WASM 的浏览器端运行，无需上传文件即可本地生成扫描效果（倾斜、模糊等）。  
-  [原文链接](https://github.com/overflowy/make-look-scanned)
-
-- **Windows XP 风格在线作品集，内含可运行的 Game Boy 和 iPod 模拟器** – 作者通过经典操作系统视觉与复古设备模拟器，打造沉浸式怀旧作品展示。  
-  [原文链接](https://mitchivin.com/)
-
-- **PostgresBench：可复现的 Postgres 服务基准测试方案** – 标准化测试流程与结果复现，帮助用户客观对比不同托管 Postgres 服务性能。  
-  [原文链接](https://clickhouse.com/blog/postgresbench)
-
-- **Bun 提交 PR 为 JavaScriptCore 添加共享内存线程支持** – 有望大幅提升 JavaScript 并发性能，影响 Web 与服务器端 JS 应用效率。  
-  [原文链接](https://github.com/oven-sh/WebKit/pull/249)
-
-- **UHF X11：为 VisionOS 和 Apple Vision Pro 打造的 X11 窗口系统** – 让传统 X11 应用适配空间计算平台，推动桌面应用进入 AR/VR 领域。  
-  [原文链接](https://www.lispm.net/apps/uhf-x11/)
-
-- **哺乳动物肢体再生能力并未丢失，而是处于休眠状态** – 研究识别关键分子机制，有望激活再生能力，推动创伤修复与器官再生。  
-  [原文链接](https://www.sciencedaily.com/releases/2026/06/260617032207.htm)
-
-- **SMPTE 将全部标准免费开放给全球媒体技术社区** – 取消付费壁垒，降低技术门槛，推动媒体技术标准化与协作创新。  
-  [原文链接](https://www.smpte.org/blog/smpte-makes-its-standards-freely-accessible-openingstandards-library-to-the-global-media-technology-community)
-
-- **Ember：专为无障碍设计的原生 iOS Hacker News 阅读器** – 核心围绕无障碍访问，提升视障等用户群体的浏览体验。  
-  [原文链接](https://github.com/DatanoiseTV/ember-hackernews)
-
-- **StartupWiki：免费初创公司数据库，Crunchbase 替代品** – 无需账号或订阅，支持搜索筛选与 API，降低行业信息获取门槛。  
-  [原文链接](https://startupwiki.tech/)
-
-- **揭露 Obscure Sorrows 系统性剽窃事件** – 自动化工具大规模抄袭原创内容，引发对 AI 辅助侵权的讨论。  
-  [原文链接](https://waxy.org/2026/06/the-wholesale-plagiarism-of-obscure-sorrows/)
-
-- **VAWAA：艺术家工作室的迷你学徒体验** – 边度假边学习艺术创作，创新艺术教育模式，推动文化旅游。  
-  [原文链接](https://vawaa.com/)
-
-- **DOS 游戏《F-15 Strike Eagle II》逆向工程招募测试飞行员** – 深入解析 16 位 x86 汇编，为经典游戏保存与开源重制提供参考。  
-  [原文链接](https://neuviemeporte.github.io/f15-se2/2026/06/20/needyou.html)
-
-- **Windows 11 新版媒体播放器：RAM 占用增加 3.5 倍，热门编解码器收费** – 引发用户对资源优化与付费模式的争议。  
-  [原文链接](https://www.extremetech.com/computing/windows-11s-new-media-player-uses-35x-more-ram-charges-for-popular-video)
-
-- **在 PDA 设备上使用网页浏览器的实践与优化** – 探讨如何在有限资源硬件上运行浏览器，对移动端技术有参考意义。  
-  [原文链接](https://vale.rocks/posts/pda-browsers)
-
-- **后训练渗透测试模型：AI 替代人工做安全扫描** – 结合 CTF 数据训练，提供只读扫描与主动渗透两种模式，使中小企业获得 AI 安全能力。  
-  [原文链接](https://www.argusred.com/cli)
-
-- **Cloudflare 为 AI 代理推出临时账户功能** – 支持自动化创建与销毁，提升安全性与资源隔离，降低运维成本。  
-  [原文链接](https://blog.cloudflare.com/temporary-accounts/)
-
-- **英伟达自主研究机器人，推动 AI 算力消耗** – 通过机器人应用扩大 token 需求，引领行业新增长。  
-  [原文链接](https://www.qbitai.com/2026/06/437041.html)
-
-- **从 PGP 到 Mythos：加密出口管制历史回顾** – 管制从未真正阻止技术传播，加密与间谍软件持续进化。  
-  [原文链接](https://techcrunch.com/2026/06/19/encryption-spyware-and-now-mythos-history-shows-why-cyber-export-control-doesnt-work/)
-
-- **陶哲轩 12 年前预言被 AI 兑现：数学证明新范式** – AI 实现复杂推理突破，推动数学研究范式转变。  
-  [原文链接](https://www.qbitai.com/2026/06/437023.html)
-
-- **3 名 00 后用 2 个月造出史上最快流式音视频社交模型** – 推理速度比 Veo 3 快 7 倍，成本仅为 1/2000，降低实时社交应用门槛。  
-  [原文链接](https://www.qbitai.com/2026/06/436996.html)
-
-- **Meta 员工士气跌至 20 年谷底，CTO 承认 AI 重组糟糕** – 内部冲突加剧，可能影响人才竞争力和行业地位。  
-  [原文链接](https://www.qbitai.com/2026/06/436966.html)
-
-- **Penpot：开源设计工具，Figma 替代品** – SVG 原生支持与插件系统，推动设计工具开放生态。  
-  [原文链接](https://github.com/penpot/penpot)
-
-- **Turso：SQLite 兼容的边缘数据库** – 为实时应用提供低延迟数据访问，推动边缘计算与数据库融合。  
-  [原文链接](https://github.com/tursodatabase/turso)
-
-- **Kong/insomnia：开源 API 客户端** – 支持 REST 与 GraphQL 调试、可视化设计与团队协作。  
-  [原文链接](https://github.com/Kong/insomnia)
-
-- **tw93 赞助者项目登上 GitHub Trending** – 展示其在开源社区的活跃度与价值。  
-  [原文链接](https://github.com/sponsors/tw93)
-
-- **VoiceBox：语音生成与处理开源项目** – 反映出开源社区对语音工具的需求。  
-  [原文链接](https://github.com/jamiepine/voicebox)
-
-- **Pake：Rust 编写的轻量级桌面应用打包工具** – 将网页快速转换为跨平台桌面 App，体积小、启动快，替代 Electron。  
-  [原文链接](https://github.com/tw93/Pake)
-
-## 💰 财经板块
-
-- *暂无今日财经相关资讯。*
-
----
-
-*以上内容由 AI 整理，仅供参考。*
-```</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-21.mp3" type="audio/mpeg" length="8757453" />
     </item>
   </channel>
 </rss>
