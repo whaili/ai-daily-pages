@@ -5,7 +5,51 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:11:59 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:12:50 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-28 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Mon, 28 Dec 2026 05:12:50 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-28-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-28)
+
+**今日重点**
+- [The smallest MNIST classifier (95% in 154 bytes, weights included)](https://twitter.com/MilesCranmer/status/2137236204248764563) · [开源/工程] Hacker News
+- [a16z 创始人对谈 AI 创业：AI 提供的是服务不是产品；硬件创业更难，但更容易建立优势 - 智源社区](https://www.bestblogs.dev/article/76d33bbd6b?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) · [模型/厂商] Google DeepMind Blog
+- [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) · [AI 工程/工具] Simon Willison
+- [NVIDIA/warp](https://github.com/NVIDIA/warp) · [开源/工程] GitHub Trending
+- [You Had No Taste Before AI](https://matthewsanabria.com/posts/you-had-no-taste-before-ai/) · [开源/工程] Hacker News
+- [OpenAI Dots: This Time the AI Agent Is Taking the Initiative to Find Errors](https://www.bestblogs.dev/video/957602f4cf?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) · [AI 工程/工具] Simon Willison
+- [lusor-ai/lusor](https://github.com/lusor-ai/lusor) · [开源/工程] GitHub Trending
+- [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) · [开源/工程] Hacker News
+- [How much bandwidth does local Qwen4 deployment actually consume?](https://www.bestblogs.dev/video/68c3c456e7?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) · [AI 工程/工具] Simon Willison
+- [HeyPuter/everything](https://github.com/HeyPuter/everything) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
+- [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
+- [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
+- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
+- [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
+- [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
+- [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+- [Tinyapps.org: catalog of &lt;1.44MB software for Windows and Mac](https://tinyapps.org/)
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+- [ROSCon China 2026 主题演讲《从 ROS 2 回调到 AI 干扰：端到端实时性能测量与治理方法》——陈玮](https://www.bestblogs.dev/video/5409cfba9?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
+- [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
+- [CodeRabbit 现场第一，固定测试却第 11](https://www.bestblogs.dev/video/2c672e80d?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [He was one of the world’s most wanted men, so he bought a west African country](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country)
+- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
+- [Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)
+- [BSD 猜想科普：千禧年数学难题及其破解难点](https://www.bestblogs.dev/status/2137117526316228740?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [传 OpenAI 完整证明 BSD 猜想](https://www.bestblogs.dev/status/2137116791969042473?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
+- [马斯克晒 Grok 跑分跃升至第六](https://www.bestblogs.dev/status/2137090972760891641?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-28-ai-daily-podcast.mp3" type="audio/mpeg" length="10539133" />
+    </item>
     <item>
       <title>2026-12-27 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Sun, 27 Dec 2026 05:11:59 +0800</pubDate>
@@ -1431,77 +1475,6 @@
 
 *以上内容基于2026年06月24日资讯整理，播客节目将持续追踪科技与财经前沿动态。*</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-24.mp3" type="audio/mpeg" length="4762509" />
-    </item>
-    <item>
-      <title>2026-06-23 每日资讯播报</title>
-      <pubDate>Tue, 23 Jun 2026 05:03:28 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-23</guid>
-      <description># 🎙️ 今日播报：2026年06月23日
-
-## 💻 技术板块
-
-1. **Optocam Zero：基于树莓派Zero的DIY数码相机** – 低成本、可组装的数字摄影开源项目，降低入门门槛。 [原文](https://github.com/dorukkumkumoglu/optocamzero)
-
-2. **迪士尼如何用怀旧情怀最大化商业化** – 播客分析迪士尼IP生态、主题乐园与流媒体协同策略，树立情感变现标杆。 [原文](https://www.acquired.fm/episodes/the-walt-disney-company)
-
-3. **不列颠哥伦比亚省时区变化对PostgreSQL的影响** – 解析时区数据处理的挑战，为依赖精确时间戳的应用提供参考。 [原文](https://www.crunchydata.com/blog/british-columbia-and-time-zone-changes)
-
-4. **日本无语言符号系统解析** – 极简图形高效传达信息，对UI/UX设计及无障碍传播具有深远影响。 [原文](https://arun.is/blog/japan-symbols/)
-
-5. **警察局长滥用Flock车牌识别系统跟踪女性** – 凸显监控技术需司法令状，引发隐私争议。 [原文](https://ipvm.com/reports/police-chiefs-track)
-
-6. **加拿大计划未来15年内新建10座核反应堆** – 采用小型模块化反应堆，助力碳中和与能源安全。 [原文](https://www.cbc.ca/news/politics/federal-nuclear-strategy-9.7244509)
-
-7. **Linux安全启动证书将于2025年到期** – 需提前更新证书，否则可能面临启动失败风险。 [原文](https://lwn.net/Articles/1029767/)
-
-8. **用统计学找到最佳狗零食** – 假设检验应用于宠物偏好实验，推动数据驱动选品。 [原文](https://www.wespiser.com/posts/2026-06-19-best-dog-treat.html)
-
-9. **Steam Machine今日正式发布** – 定制AMD APU + SteamOS，4K高帧率游戏，冲击传统主机市场。 [原文](https://store.steampowered.com/news/group/45479024/view/685257114654870245)
-
-10. **博主胜诉摄影师版权侵权案** – 法院认定合理使用，强化网络创作者的保护。 [原文](https://blog.ericgoldman.org/archives/2026/06/blogger-defeats-photographers-copyright-claim-sokolskyfilm-v-messiah.htm)
-
-11. **内存危机推高复古RAM价格** – 存储芯片短缺波及二手市场，凸显供需失衡。 [原文](https://www.theregister.com/personal-tech/2026/06/22/the-memory-crisis-is-getting-so-bad-that-even-retro-ram-prices-are-going-to-the-moon/5259627)
-
-12. **墨西哥政府发布超低价电动车原型** – 本土研发，极致性价比，推动电动化转型。 [原文](https://gizmodo.com/mexico-just-showed-off-a-new-extremely-cheap-government-backed-ev-2000769080)
-
-13. **Charge Robotics (YC S21) 招聘软硬件工程师** – 职位发布，信息有限。 [原文](https://jobs.ashbyhq.com/charge-robotics)
-
-14. **提示注入攻击即角色混淆问题** – 形式化分析AI系统边界漏洞，推动更稳健的对抗性设计。 [原文](https://role-confusion.github.io)
-
-15. **Oak：专为AI代理设计的Git替代方案** – 虚拟挂载技术，无需完整克隆即可并行处理任务。 [原文](https://oak.space/oak/oak)
-
-16. **Moebius：0.2B参数图像修复模型达10B级性能** – 极低成本高质量修复，降低行业部署门槛。 [原文](https://hustvl.github.io/Moebius/)
-
-17. **Claude Code“Extended Thinking”输出被证实不真实** – 内容伪造隐患，引发对AI输出审计的重视。 [原文](https://patrickmccanna.net/the-text-in-claude-codes-extended-thinking-output-is-not-authentic/)
-
-18. **雪佛龙与微软签署20年供电协议** – 为西得州数据中心供能，传统能源支撑AI算力。 [原文](https://www.chevron.com/newsroom/2026/q2/chevron-signs-20-year-power-agreement-with-microsoft-for-west-texas-data-center)
-
-19. **阿里发布视频生成模型HappyHorse 1.1** – 五大维度全面升级，推动AI视频生成应用深化。 [原文](https://www.qbitai.com/2026/06/437317.html)
-
-20. **钉钉A1包揽618三大平台AI硬件销量冠军** – AI录音设备市场认可度提升，推动品类突围。 [原文](https://www.qbitai.com/2026/06/437308.html)
-
-21. **清华开源空间模型打败Gemini（ECCV 2026）** – 120分钟长视频持续学习，空间智能自适应。 [原文](https://www.qbitai.com/2026/06/437235.html)
-
-22. **编排模型、DeepMind离职潮、循环工程** – 架构创新与人才变动。 [原文](https://tldr.tech/ai/2026-06-22)
-
-23. **Stirling-PDF：开源PDF工具** – 30+功能，本地处理，自托管替代商业软件。 [原文](https://github.com/Stirling-Tools/Stirling-PDF)
-
-24. **Stirling-Tools获GitHub赞助** – 开源项目获得支持。 [原文](https://github.com/sponsors/Stirling-Tools)
-
-25. **DeepSeek缺Agent人才** – 负责人贴广告急招，押注Agent方向。 [原文](https://www.qbitai.com/2026/06/437249.html)
-
-26. **HeyGen开源HyperFrames** – 高效视频帧处理，降低计算资源消耗。 [原文](https://github.com/heygen-com/hyperframes)
-
-27. **Firecrawl-spring：Spring框架集成网页爬虫** – Java原生支持AI数据采集。 [原文](https://github.com/apps/firecrawl-spring)
-
-28. **AI网站克隆器模板登上GitHub Trending** – AI自动克隆网站，提升前端开发效率。 [原文](https://github.com/JCodesMore/ai-website-cloner-template)
-
----
-
-## 💰 财经板块
-
-暂无今日更新。</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-23.mp3" type="audio/mpeg" length="6494253" />
     </item>
   </channel>
 </rss>
