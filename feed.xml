@@ -5,7 +5,48 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:12:50 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:13:02 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-29 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Tue, 29 Dec 2026 05:13:02 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-29-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-29)
+
+**今日重点**
+- [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation) · [开源/工程] Hacker News
+- [一个人的医疗咨询公司：客户买的是行业经验，不是 AI](https://www.bestblogs.dev/podcast/e62a8ad83?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️](https://tldr.tech/ai/2026-12-28) · [每日精选] TLDR AI
+- [NVIDIA/warp](https://github.com/NVIDIA/warp) · [开源/工程] GitHub Trending
+- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) · [开源/工程] Hacker News
+- [【AI 就业公开课】AI 时代求职:4 步带你找对工作](https://www.bestblogs.dev/video/c3f6f3c46?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [lusor-ai/lusor](https://github.com/lusor-ai/lusor) · [开源/工程] GitHub Trending
+- [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck) · [开源/工程] Hacker News
+- [【AI 就业公开课】势局人事：AI 时代的择业方法论](https://www.bestblogs.dev/video/649a2058f?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [agegr/pi-web](https://github.com/agegr/pi-web) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [Time to DeClaude](https://de-claude.net/)
+- [Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app)
+- [RedClaw, an open-source red team for AI agents](https://github.com/1clawAI/redclaw)
+- [A font that turns everything into asterisks, except hunter2](https://github.com/m8urnett/hunter2)
+- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+- [Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184)
+- [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
+- [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
+- [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+- [Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
+- [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
+- [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/)
+- [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
+- [Claymation with Three.js](https://github.com/fournarin/claymation)
+- [Geoffrey Hinton wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban)
+- [QBasically](https://www.qbasically.com/)
+- [OpenSSH 10.7](https://www.openssh.org/releasenotes.html)
+- [搜名字和搜问题都能找到你吗](https://www.bestblogs.dev/podcast/c2dc7aacb?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [不会写代码，也能用 AI 做出这样的短片？【MiniMax Code 官方教程】](https://www.bestblogs.dev/video/98d89e817?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [做 AI 硬件，很多团队一上来最焦虑的是“硬件供应链”](https://www.bestblogs.dev/article/349579c39e?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-29-ai-daily-podcast.mp3" type="audio/mpeg" length="9986384" />
+    </item>
     <item>
       <title>2026-12-28 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Mon, 28 Dec 2026 05:12:50 +0800</pubDate>
@@ -1422,59 +1463,6 @@
 
 &gt; 今日暂无财经类资讯。</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-25.mp3" type="audio/mpeg" length="8506029" />
-    </item>
-    <item>
-      <title>2026-06-24 每日资讯播报</title>
-      <pubDate>Wed, 24 Jun 2026 05:03:36 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-24</guid>
-      <description># 🎙️ 每日科技财经播报 | 2026年06月24日
-
----
-
-## 💻 技术板块
-
-- 斯坦福研究显示，AI招聘工具存在系统性种族偏见：黑人求职者被拒率达26%，亚裔为15%。技术未能消除歧视，反而放大不公平，引发对HR科技伦理的行业反思与监管呼吁。 [原文](https://hai.stanford.edu/news/ai-hiring-tools-can-yield-racial-bias-and-systemic-rejection)
-- Swift Package Index正式加入苹果，成为官方支持的包索引服务。此举将整合Swift包管理生态，提升开发者的包发现与集成体验，强化苹果在Swift生态中的主导地位。 [原文](https://swiftpackageindex.com/blog/swift-package-index-joins-apple)
-- 自1963年起，一人持续手绘虚构世界地图，展现数十年如一日的手工制图毅力与想象力，虽无直接技术突破，但凸显了个人长期创作对地图艺术与社区文化的影响。 [原文](http://www.jerrysmap.com/the-map)
-- FUTO Swipe 发布了新的滑行输入模型，通过改进手势识别算法提升打字准确性与速度，旨在为移动端输入法市场提供开源替代方案。 [原文](https://swipe.futo.tech/)
-- 一个网站展示了1970年代圣地亚哥的摄影日志，通过数字化处理保存历史影像。技术亮点是高精度扫描与地理信息标注，方便对比城市变迁。该数据集对历史研究、城市规划及公众档案数字化有参考价值。 [原文](https://www.beautifulpublicdata.com/san-diego-photologs-from-the-1970s/)
-- F3（Future File Format）是一个开源项目，旨在定义下一代文件格式标准，提升数据兼容性与未来可扩展性。目前尚未公布具体技术亮点，但其在Hacker News引发广泛讨论（518分、121条评论），显示出行业对新一代文件格式规范的关注。 [原文](https://github.com/future-file-format/f3)
-- 一个交互式地图，展示了AI建设中的经济和物理约束，包含393个节点和562条边，涵盖宏观驱动因素、工业瓶颈及市场表现。免费使用，无需注册。有助于理解AI发展中的资源限制与产业影响。 [原文](https://atomprophet.io/tools/cascade/)
-- 提出Lift4D方法，从单张视图实现野外4D重建（动态3D）。技术亮点在于协调单视图3D估计与时间一致性，无需多视角输入。该工作有望降低动态3D内容生成门槛，推动AR/VR、影视等领域的自动化重建应用。 [原文](https://lift4d.github.io/)
-- 开源TikZ编辑器，支持拖拽调整元素实现WYSIWYG编辑，源码与渲染图实时同步。技术亮点：精确追踪对象源码位置，拖拽时仅修改坐标数字。行业影响：大幅提升LaTeX绘图效率，是首个同步源码与可视化编辑的工具，展示了AI编码代理的潜力。 [原文](https://tikz.dev/editor/)
-- Bun-sqlgen 是一款为 Bun 运行时设计的类型安全原始 SQL 库，无需 ORM。它通过自动生成 TypeScript 类型，让开发者直接书写 SQL 时获得编译时校验，提升开发体验与安全性。该工具填补了 Bun 生态中轻量级数据库类型安全层的空白，有望吸引更多开发者采用原生 SQL 模式。 [原文](https://github.com/ilbertt/bun-sqlgen)
-- MSG利用人脸识别技术追踪并制作反对该技术的活动人士档案。此举暴露了企业滥用生物识别监控的隐私风险，引发对技术伦理与公民权利的行业争议。 [原文](https://www.404media.co/madison-square-garden-made-dossier-on-activists-who-opposed-facial-recognition/)
-- Claude多个模型出现错误率升高，影响服务稳定性，引发社区广泛讨论（Hacker News获190分、241条评论）。相关状态页面已更新，但未披露具体技术细节。 [原文](https://status.claude.com/incidents/jbhf20wjmzrf)
-- 《艾尔登法环》采用低技术AI设计，通过有限状态机与简单感官系统实现复杂行为，摒弃现代强化学习。其亮点在于利用有限计算资源营造自然战斗节奏与敌人个性，证明传统AI方法在开放世界中的高效性，影响行业重新思考游戏AI成本与效果平衡。 [原文](https://nega.tv/posts/low-tech-ai-of-elden-ring.html)
-- 百度开源Unlimited OCR，实现单次长时序解析。技术亮点在于无需多轮处理即可完成超长文档的逐行识别，突破传统OCR的序列长度限制。该研究有望提升档案数字化、表格解析等场景的效率，推动OCR技术向高鲁棒性演进。 [原文](https://github.com/baidu/Unlimited-OCR)
-- 正行创新完成近亿美元天使轮融资，由正大集团、华勤技术等多家上市企业联合加持。其技术亮点为“数据—模型—基础设施”系统性协同，致力于通往物理智能。该融资规模及投资方阵容彰显行业对物理智能赛道的高度关注与信心。 [原文](https://www.qbitai.com/2026/06/437694.html)
-- Nvidia发布新型机器人平台，技术亮点是集成AI加速计算与仿真；Instagram新增视频播放功能，优化用户体验；optimal slop技术提升生成内容质量。行业影响：推动机器人、社交与AI内容生成领域技术创新。 [原文](https://tldr.tech/tech/2026-06-23)
-- 云计算一哥通过Agentic AI技术，助力小鹏、Kimi和猎豹实现性能飞跃，标志AI代理爆发拐点来临，推动行业智能化升级。 [原文](https://www.qbitai.com/2026/06/437672.html)
-- 豆包2.1发布，其Agent自主运行18小时完成芯片设计代码编写，编程能力比肩Opus 4.7，显著提升开发效率，对芯片行业自动化设计带来重要影响。 [原文](https://www.qbitai.com/2026/06/437503.html)
-- 苹果重新设计产品线，特斯拉发布Megapod储能系统，开发者引入agent hook防护机制。技术亮点包括极简美学、大规模能源管理、安全护栏。行业影响：推动消费电子设计革新，加速清洁能源部署，强化AI安全规范。 [原文](https://tldr.tech/tech/2026-06-22)
-- 一位华人博士历经57场面试加入OpenAI，开源了包含面试经验与AI技术问题的“AI面经”，覆盖大模型、系统设计等核心领域，为求职者提供实战参考，推动技术社区知识共享。 [原文](https://www.qbitai.com/2026/06/437425.html)
-- 英伟达推出机器人全栈操作系统，定位“具身版安卓”。技术亮点在于不造机器人，而是提供底层平台赋能企业。行业影响：降低开发门槛，加速具身智能机器人产业化。 [原文](https://www.qbitai.com/2026/06/437382.html)
-- 特斯拉注册新商标，计划推出“算力积木”式AI基建产品，通过模块化算力硬件降低企业部署门槛，有望重塑边缘计算与分布式算力市场格局。 [原文](https://www.qbitai.com/2026/06/437340.html)
-- 雷鸟创新在2026上半年618大促中实现销量五连冠，并获得三大机构认证第一，彰显其在消费级AR市场的领先地位。 [原文](https://www.qbitai.com/2026/06/437489.html)
-- 可口可乐世界杯TVC由AI prompt生成，实现24小时在线、2秒回话陪聊球，技术创新降低了制作成本，推动广告创意自动化，影响行业内容生产模式。 [原文](https://www.qbitai.com/2026/06/437381.html)
-- Meta紧急叫停“蒸馏员工”计划，该计划试图利用员工私聊数据训练AI模型，引发严重隐私泄露风险。技术亮点在于数据蒸馏方法，但滥用员工通讯记录暴露监管漏洞，行业警示数据合规与隐私保护底线。 [原文](https://www.qbitai.com/2026/06/437330.html)
-- Anthropic 发布 Claude 官方插件仓库，提供插件框架以扩展 Claude 的能力，支持工具调用和 API 集成，推动 AI 助手生态标准化。 [原文](https://github.com/anthropics/claude-plugins-official)
-- 该仓库提供了使用Claude进行代码开发的最佳实践指南，包含提示词技巧与案例。技术亮点在于系统化整理Claude的编码能力，提升开发效率。其登上GitHub Trending，反映了AI辅助编程实践在开发者社区中的广泛关注与需求。 [原文](https://github.com/shanraisshan/claude-code-best-practice)
-- Claude相关项目apps/claude登上GitHub Trending，展示了其在AI应用开发领域的技术热度，推动行业对对话式AI的关注与集成。 [原文](https://github.com/apps/claude)
-- garrytan的gstack项目登上GitHub Trending，但文章未说明其具体功能、技术亮点及行业影响。 [原文](https://github.com/garrytan/gstack)
-- revfactory/harness项目登上GitHub Trending榜单，具体功能、技术亮点及行业影响需查阅仓库详情。 [原文](https://github.com/revfactory/harness)
-- 该GitHub项目“English-level-up-tips”登上Trending，提供系统化的英语学习技巧、资源与方法论。技术亮点在于结构化学习路径与高效策略，旨在帮助非母语者突破瓶颈。行业影响显著，成为语言学习领域热门参考，吸引大量开发者与学习者关注。 [原文](https://github.com/byoungd/English-level-up-tips)
-
----
-
-## 📈 财经板块
-
-- 英国脱欧公投十周年之际，经济受长期创伤，贸易壁垒增加、投资萎缩、劳动力短缺。科技行业面临监管不确定性与人才流失，影响全球供应链布局。 [原文](https://www.reuters.com/world/uk/scars-mark-britains-economy-10-years-after-brexit-vote-2026-06-23/)
-
----
-
-*以上内容基于2026年06月24日资讯整理，播客节目将持续追踪科技与财经前沿动态。*</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-24.mp3" type="audio/mpeg" length="4762509" />
     </item>
   </channel>
 </rss>
