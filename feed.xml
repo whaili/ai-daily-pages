@@ -5,7 +5,49 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:13:02 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:11:45 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-30 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Wed, 30 Dec 2026 05:11:45 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-30-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-30)
+
+**今日重点**
+- [3D globe showing where 12,000 movies were filmed](https://tenthrow.com/places/) · [开源/工程] Hacker News
+- [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) · [AI 工程/工具] Simon Willison
+- [Paseo 架构经验分享：轻量简洁的 Agent 编排方案](https://www.bestblogs.dev/status/2137948729605075168?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [DeepSeek dev reflections ðŸ‹, Opus 5.6 troubles ðŸ¤”, Learner 1 ðŸ§](https://tldr.tech/ai/2026-12-29) · [每日精选] TLDR AI
+- [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) · [开源/工程] GitHub Trending
+- [AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643) · [开源/工程] Hacker News
+- [无限 Token 下的 AI 决策自主性探讨](https://www.bestblogs.dev/status/2137925902281609267?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) · [开源/工程] GitHub Trending
+- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai) · [开源/工程] Hacker News
+- [蚂蚁开源全双工语音模型 LLaDA3.0-Live 实现语音操控电脑](https://www.bestblogs.dev/status/2137912860865122475?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+- [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
+- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
+- [Well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading](https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading)
+- [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0)
+- [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
+- [Discovery of radio emission from the exoplanet β Pictoris b](https://arxiv.org/abs/2609.16720)
+- [Cybersecurity's Holiday from Hell](https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout)
+- [Anthropic: The Terrible, Horrible, No Good, Bad Company](https://osano.ai/words/anthropic-is-evil)
+- [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
+- [Europe's Electricity, Live](https://380kv.eu/)
+- [TSMC is looking to raise prices by 5% to 10% next year](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/)
+- [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
+- [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
+- [F/OSS Comics #18: The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
+- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
+- [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)
+- [用 Codex 构建可互动的 Agent 宠物，捏人最难：如何看都觉得丑陋](https://www.bestblogs.dev/status/2137889148195455482?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [SpaceX 拟在月球轨道部署 288 颗卫星的卫星互联网计划](https://www.bestblogs.dev/status/2137886766959145238?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [小冰从微软分拆后发生了什么？李笛离任与公司治理争议](https://www.bestblogs.dev/video/411762abf?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-30-ai-daily-podcast.mp3" type="audio/mpeg" length="8810341" />
+    </item>
     <item>
       <title>2026-12-29 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Tue, 29 Dec 2026 05:13:02 +0800</pubDate>
@@ -1405,64 +1447,6 @@
 
 &gt; 📌 更多深度解读，欢迎收听本期完整播客节目。</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-26.mp3" type="audio/mpeg" length="4113453" />
-    </item>
-    <item>
-      <title>2026-06-25 每日资讯播报</title>
-      <pubDate>Thu, 25 Jun 2026 05:03:43 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-25</guid>
-      <description># 播客节目简介 – 2026年06月25日
-
-**节目标题：** 开源生态变迁 &amp; AI芯片新战局  
-**今日日期：** 2026年06月25日
-
----
-
-## 🧪 技术板块
-
-- 批评 crates.io 对 GitHub 的过度依赖，主张去中心化改进以降低单点故障风险 [原文](https://infosec.exchange/@mttaggart/116806641273303255)
-- Thomann 对 Fender 提起法律诉讼，涉及乐器行业分销/定价争议，或重塑音乐器材市场竞争格局 [原文](https://www.thomann.de/blog/en/inside/thomann-takes-legal-action-against-fender/)
-- 重写 PostHog 的 SQL 解析器，实现 70 倍性能提升，几乎无需改动原有代码，显著提升数据分析效率 [原文](https://posthog.com/blog/sql-parser)
-- 维基百科员工计划寻求工会认可，旨在保障编辑与工作人员权益，或影响开源协作平台的治理标准 [原文](https://www.cwu.org/press_release/wikipedia-workers-to-seek-union-recognition/)
-- OpenAI 发布首款定制推理芯片“Jalapeño”，由博通代工，旨在降低对英伟达 GPU 的依赖，推动 AI 芯片供应链转型 [原文](https://techcrunch.com/2026/06/24/openai-unveils-its-first-custom-chip-built-by-broadcom/)
-- 通过 Docker Compose 实现零停机部署，无需 Kubernetes，为中小团队提供轻量级持续部署替代方案 [原文](https://statusdude.com/blog/zero-downtime-docker-compose)
-- Google 在 Gemini 3.5 Flash 中引入计算机使用能力，支持 AI 直接操作屏幕、点击、输入，推动 AI Agent 从对话走向具身交互 [原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash/)
-- AI 实验室（如 OpenAI、DeepMind）正招聘哲学家，将伦理与意识哲学融入 AI 系统设计，解决价值对齐与伦理风险 [原文](https://www.economist.com/science-and-technology/2026/06/24/why-big-ai-labs-are-hiring-so-many-philosophers)
-- 安全研究人员发现并利用强生 Web 应用多个漏洞（SQL 注入、XSS），可导致患者医疗数据泄露，警示医疗行业加强安全审计 [原文](https://eaton-works.com/2026/06/24/jnj-webapp-hacks/)
-- 作者通过实验让一个桶“学会”Git，实现对象存储与版本控制结合，对 IoT 和边缘计算交互设计有启发意义 [原文](https://www.tigrisdata.com/blog/objgit/)
-- RubyLLM 推出统一 Ruby 框架，支持所有主流 AI 提供商，降低 Ruby 生态接入 AI 的门槛 [原文](https://rubyllm.com/)
-- John Carmack 回顾早期开发失误的推特与 Hacker News 讨论（415 分，207 评） [原文](https://twitter.com/ID_AA_Carmack/status/2069799283369345247)
-- Nub 发布面向 Node.js 的一体化工具包（类似 Bun），集成运行时、打包、测试等功能 [原文](https://github.com/nubjs/nub)
-- 在 Astral OS（业余操作系统）上成功通过 Wine 运行 Windows 游戏，展示轻量级系统兼容 Windows 应用的潜力 [原文](https://astral-os.org/posts/2026/04/03/wine-on-astral.html)
-- 高通宣布收购 AI 基础设施初创公司 Modular，整合 Mojo 语言与 MAX 引擎，强化端侧 AI 计算能力 [原文](https://www.reuters.com/business/qualcomm-buy-ai-startup-modular-2026-06-24/)
-- LookAway 发布 macOS 原生休息提醒应用，具备上下文感知能力，能智能识别会议、视频等场景自动暂停，资源占用极低 [原文](https://lookaway.com)
-- 文章指出 PR 垃圾邮件泛滥模式与 2000 年代初的垃圾邮件相似，提出类似反垃圾邮件的过滤思路 [原文](https://www.greptile.com/blog/prs-on-openclaw)
-- CRAN 因 R 包提交量激增面临审核瓶颈，社区讨论通过自动化与流程优化缓解维护压力 [原文](https://rworks.dev/posts/too-many-R-packages/)
-- 百度智能云发布千帆 Token Plan 企业版，率先适配智谱 GLM-5.2 模型，提供灵活 token 计费方案 [原文](https://www.qbitai.com/2026/06/438174.html)
-- 探讨在技术开发中“偷师”他人代码与思想的技巧，强调高效借鉴而非抄袭 [原文](https://ben-mini.com/2026/stealing-is-a-skill)
-- Claude 推出标签功能，Seedance 2.5 升级视频生成，Mistral OCR 4 提升文档识别准确率 [原文](https://tldr.tech/ai/2026-06-24)
-- 175 个早期 AI 项目亮相 WAIC2026，意在发掘下一个行业巨头 [原文](https://www.qbitai.com/2026/06/438157.html)
-- HIL-ResRL 提出即插即用方法，1 小时真机强化学习微调使 VLA 模型成功率突破 95% [原文](https://www.qbitai.com/2026/06/438166.html)
-- 阿里 QoderWork 推出“峰谷 Token”计费模式，夜间使用 Qwen3.7 低至 2 折，降低中小企业 AI 使用门槛 [原文](https://www.qbitai.com/2026/06/437834.html)
-- 华为天才少年一作，港大 MaRS Lab 获 IEEE TRO 傅京孙纪念最佳论文奖，相关开源项目 4.2k Star [原文](https://www.qbitai.com/2026/06/437833.html)
-- 物理 AI 在公路货运率先跑通商业化闭环，申通安能实际付费应用 [原文](https://www.qbitai.com/2026/06/437853.html)
-- 周鸿祎在 ISC 大会宣布打造中国版 Mythos，联合信创巨头发起“磐石之盾”安全协作计划 [原文](https://www.qbitai.com/2026/06/437838.html)
-- 2026 世界人工智能大会发布 SAIL 奖 TOP30 及青年优秀论文奖 TOP20 [原文](https://www.qbitai.com/2026/06/437698.html)
-- Claude Code 大升级，A 社约 65% 产品代码由 Claude Tag 参与完成，卡帕西称其为 LLM 第三次变革 [原文](https://www.qbitai.com/2026/06/437734.html)
-- 高通从智能座舱转向物理 AI，不追求最强算力，实现无处不在的智能 [原文](https://www.qbitai.com/2026/06/432494.html)
-- InterviewStreet 推出 Hiring Agent，通过自动化编程挑战评估候选人，简化技术招聘 [原文](https://github.com/interviewstreet/hiring-agent)
-- Google Gemini Code Assist 凭借 Gemini 模型提供智能代码补全、调试等功能，与 Copilot 竞争 [原文](https://github.com/apps/gemini-code-assist)
-- headunit-revived 开源项目旨在复活车载信息娱乐系统，支持运行 Android Auto [原文](https://github.com/andreknieriem/headunit-revived)
-- Flutter 框架跨平台 UI 开发技术持续受关注，加速多端统一开发模式普及 [原文](https://github.com/flutter/flutter)
-- Flowseal/zapret-discord-youtube 通过深度包检测绕过技术帮助访问被封服务 [原文](https://github.com/Flowseal/zapret-discord-youtube)
-- Stability AI 推出 Orca 开源文本生成图像模型，采用改进扩散架构提升速度与质量 [原文](https://github.com/stablyai/orca)
-- NousResearch/hermes-agent 项目登上 GitHub Trending（具体技术细节未披露） [原文](https://github.com/NousResearch/hermes-agent)
-- kunchenguid/no-mistakes 项目登上 GitHub Trending（可能为代码纠错工具） [原文](https://github.com/kunchenguid/no-mistakes)
-- calesthio 项目出现在 GitHub Trending 中（具体内容未说明） [原文](https://github.com/sponsors/calesthio)
-
-## 💰 财经板块
-
-&gt; 今日暂无财经类资讯。</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-25.mp3" type="audio/mpeg" length="8506029" />
     </item>
   </channel>
 </rss>
