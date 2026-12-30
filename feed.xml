@@ -5,7 +5,49 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:11:45 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:13:02 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-31 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Thu, 31 Dec 2026 05:13:02 +0800</pubDate>
+      <guid isPermaLink="false">2026-12-31-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2026-12-31)
+
+**今日重点**
+- [七日战役：罗斯沙的决定性战役](https://www.bestblogs.dev/status/2138351546962481390?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) · [AI 工程/工具] Simon Willison
+- [Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮](https://tldr.tech/ai/2026-12-30) · [每日精选] TLDR AI
+- [2026 Interconnects year in review](https://www.interconnects.ai/p/2026-interconnects-year-in-review) · [深度观点] Interconnects
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · [开源/工程] GitHub Trending
+- [Yetone 工作流与 loop 效果对比：人工审查 PR 的价值](https://www.bestblogs.dev/status/2138343685464948914?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) · [AI 工程/工具] Simon Willison
+- [HeyPuter/everything](https://github.com/HeyPuter/everything) · [开源/工程] GitHub Trending
+- [SpaceX 通过蒸馏克隆 Claude 训练 Grok，Anthropic 需每月向 SpaceX 付 30 亿美元算力费](https://www.bestblogs.dev/status/2138332476934123831?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) · [AI 工程/工具] Simon Willison
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [谨慎对待“Gemini 4 Carbon”假消息 警惕凭证安全风险](https://www.bestblogs.dev/status/2138319208727671100?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [游戏越来越不好玩的本质分析](https://www.bestblogs.dev/status/2138314254990319898?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Grok 蒸馏 Claude 的背后真相](https://www.bestblogs.dev/status/2138313868204187895?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [使用开源工具 VTracer 将 AI 游戏图标转换为可编辑矢量图](https://www.bestblogs.dev/status/2138313475881672767?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [情感纠葛与自我反思：一段逐渐走向终结的感情纠葛](https://www.bestblogs.dev/status/2138312003567624446?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [CMU 机械工程实验室开源 AI Skill：lattice-inverse-design 实现材料逆向设计](https://www.bestblogs.dev/status/2138310388181860862?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [GAIN-GS 开源实现 3DGS 场景物体精准编辑](https://www.bestblogs.dev/status/2138309836899229778?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [GPT 词表负热词问题解析](https://www.bestblogs.dev/status/2138309576646906287?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [NVlabs 开源 StreamRender-H3，实时将游戏色块转为 3A 赛车大片](https://www.bestblogs.dev/status/2138307571333370118?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [RL 后训练是否真优于 SFT：实验严谨评估](https://www.bestblogs.dev/status/2138307039269191816?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [姚顺雨实验数据泄漏导致论文可信度严重受损](https://www.bestblogs.dev/status/2138302288154468651?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI Coding Agent 大项目实践：600 小时自费完成 419 子 Agent 开发](https://www.bestblogs.dev/status/2138298915384635475?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [椭圆曲线加密技术新突破疑虑数字签名安全性](https://www.bestblogs.dev/status/2138297876950491190?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [YiMu v1 开源实现实时交互数字人，边播边改动作换装](https://www.bestblogs.dev/status/2138292559516672176?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [字节跳动发布可编程世界模型 SeedWorld 1.0 Preview](https://www.bestblogs.dev/status/2138291929872031780?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [搭建 3D 人物模型的工作流指南](https://www.bestblogs.dev/status/2138291756190114113?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [埃隆·马斯克：AI 模型变聪明的秘密——宇宙压缩与解压原理](https://www.bestblogs.dev/status/2138290285087953405?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [碳纤维链游加工的商业价值洞察](https://www.bestblogs.dev/status/2138289923572859096?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [浙大求是潮开源课程攻略库 zju-icicles](https://www.bestblogs.dev/status/2138282459343315044?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Seedance 推理使用的老芯片背后的技术原因与显存挑战分析](https://www.bestblogs.dev/status/2138280526498894281?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-12-31-ai-daily-podcast.mp3" type="audio/mpeg" length="13468167" />
+    </item>
     <item>
       <title>2026-12-30 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Wed, 30 Dec 2026 05:11:45 +0800</pubDate>
@@ -1344,109 +1386,6 @@
 
 ```</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-27.mp3" type="audio/mpeg" length="7966893" />
-    </item>
-    <item>
-      <title>2026-06-26 每日资讯播报</title>
-      <pubDate>Fri, 26 Jun 2026 05:02:45 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-26</guid>
-      <description># 📡 今日播报：2026年6月26日
-
-**节目标题**：AI 开源新星、3D 生成革命、苹果涨价与密码泄露——今日科技与财经快报
-
----
-
-## 🧪 技术板块
-
-- **OpenKnowledge**：开源 AI 优先的 Markdown 编辑器，支持所见即所得编辑、集成 Claude/Codex，以及团队共享与 AI Agent 协作。  
-  [原文](https://github.com/inkeep/open-knowledge)
-
-- **Besimple AI（YC P25）招聘**：音频数据方向战略项目负责人岗位开放。  
-  [原文](https://www.ycombinator.com/companies/besimple-ai/jobs/yWfhhOR-strategic-projects-lead-audio-data)
-
-- **Windows 10 获得额外一年支持**：微软悄然宣布延长安全更新至 2026 年 10 月，为未升级 Win11 用户提供过渡缓冲。  
-  [原文](https://www.neowin.net/news/windows-10-quietly-gets-one-more-year-of-support-and-updates/)
-
-- **赫库兰尼姆卷轴首次被完整阅读**：利用 AI 与 X 射线成像技术，成功解读炭化古卷，有望开启大量古典文献新研究。  
-  [原文](https://scrollprize.org/firstscroll)
-
-- **Zig 更新 bitCast 语义与 LLVM 后端改进**：明确类型转换规则、提升代码生成效率，增强系统编程安全性与性能。  
-  [原文](https://ziglang.org/devlog/2026/#2026-06-25)
-
-- **Hacker News 趋势分析工具**：索引 18 年评论，提供类似 Google Trends 的话题热度查询。  
-  [原文](https://hackernewstrends.com)
-
-- **OS9Map**：让经典 Mac OS 9 重新运行地图应用，推动复古计算与数字遗产保护。  
-  [原文](https://yllan.org/software/OS9Map/)
-
-- **LingoChunk：母语音频转闪卡与影子练习**：支持 15 种输入语言，利用词级时间戳与 AI 解释，高效定制语言学习流程。  
-  [原文](https://lingochunk.com/try)
-
-- **LastPass 再次发生数据泄露**：密码管理器安全漏洞持续侵蚀用户信任，行业安全性再受挑战。  
-  [原文](https://9to5mac.com/2026/06/23/lastpass-notifies-users-of-yet-another-data-breach/)
-
-- **Half-Life 2 在浏览器中运行**：通过 WebAssembly 实现复杂 3D 游戏流畅运行，展现 Web 平台潜力。  
-  [原文](https://hl2.slqnt.dev/)
-
-- **Cloudflare 推出“OAuth for all”**：通用身份验证服务，简化 API 授权，降低零信任架构实施门槛。  
-  [原文](https://blog.cloudflare.com/oauth-for-all/)
-
-- **OpenAI 自研 AI 芯片 + 特斯拉虚拟电厂 + 编程 Token 成本**：TLDR 综合盘点。  
-  [原文](https://tldr.tech/tech/2026-06-25)
-
-- **WAIC UP! 聚焦场景与伦理**：7月17-20日举办，不聊参数，关注 AI 应用落地与产业实效。  
-  [原文](https://www.qbitai.com/2026/06/438364.html)
-
-- **三体联名 AI 全感穿戴设备**：光帆科技与三体宇宙联合发布，沉浸式科幻体验推动文化消费跨界。  
-  [原文](https://www.qbitai.com/2026/06/438658.html)
-
-- **科大讯飞 Claw 平台**：一句话完成需求到方案全流程，自然语言驱动企业服务效率。  
-  [原文](https://www.qbitai.com/2026/06/438638.html)
-
-- **4 秒生成百万面 3D 模型**：突破千万面精度与 12K 高清贴图，推动实时高清 3D 内容创作革命。  
-  [原文](https://www.qbitai.com/2026/06/438468.html)
-
-- **Nature研究：与AI聊天机器人建立情感关系影响心理**：高度拟人化交互引发对人机边界与认知风险的思考。  
-  [原文](https://www.qbitai.com/2026/06/438365.html)
-
-- **GitHub Trending 项目一览**：
-  - **TREK** — 未提供详细描述的项目。  
-    [原文](https://github.com/mauriceboe/TREK)
-  - **open-seo** — 开源 SEO 方案，自动化元数据与结构化数据优化。  
-    [原文](https://github.com/every-app/open-seo)
-  - **agent-toolkit-for-aws** — AWS 官方 AI Agent 工具集。  
-    [原文](https://github.com/aws/agent-toolkit-for-aws)
-  - **copilot-swe-agent** — 基于 Copilot 的软件工程智能体。  
-    [原文](https://github.com/apps/copilot-swe-agent)
-  - **page-agent** — 阿里巴巴开源页面智能代理，支持网页自动化交互。  
-    [原文](https://github.com/alibaba/page-agent)
-  - **allcontributors** — 自动识别并列出项目所有贡献者的 GitHub App。  
-    [原文](https://github.com/apps/allcontributors)
-  - **CasaOS** — 轻量级家庭云操作系统，推动个人私有云与智能家居开源生态。  
-    [原文](https://github.com/IceWhaleTech/CasaOS)
-
----
-
-## 💰 财经板块
-
-- **苹果上调 MacBook 与 iPad 售价**：成本压力或市场策略调整，直接冲击消费者购买成本与竞品定价。  
-  [原文](https://www.reuters.com/world/asia-pacific/apple-raises-prices-macbooks-ipads-memory-costs-skyrocket-2026-06-25/)
-
-- **马斯克预测 GLM 明年 Q1 追平 Fable，智谱唐杰回应更快**：国产大模型能力快速提升，竞争格局加速。  
-  [原文](https://www.qbitai.com/2026/06/438351.html)
-
-- **中国 AI 应用首现 3 亿美元 ARR 独角兽**：不依赖单款爆款，腾讯、顺为、红杉持续加码。  
-  [原文](https://www.qbitai.com/2026/06/438336.html)
-
-- **豆包专业版开启付费模式**：AI 助手从免费竞争转向商业化变现，用户充值情绪复杂。  
-  [原文](https://www.qbitai.com/2026/06/438204.html)
-
-- **Momenta 率先冲刺 IPO**：世界模型驱动自动驾驶，AI 司机业务 3 年增长 42 倍，加速行业商业化。  
-  [原文](https://www.qbitai.com/2026/06/438179.html)
-
----
-
-&gt; 📌 更多深度解读，欢迎收听本期完整播客节目。</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-26.mp3" type="audio/mpeg" length="4113453" />
     </item>
   </channel>
 </rss>
