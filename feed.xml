@@ -5,7 +5,45 @@
     <description>每日精选技术与财经资讯，AI 生成播报脚本，TTS 合成音频，通勤路上轻松收听。</description>
     <link>https://your-podcast-homepage.com</link>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:13:02 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:12:01 +0800</lastBuildDate>
+    <item>
+      <title>2027-01-01 AI 全栈每日播报（NotebookLM）</title>
+      <pubDate>Fri, 01 Jan 2027 05:12:01 +0800</pubDate>
+      <guid isPermaLink="false">2027-01-01-ai-daily-podcast</guid>
+      <description>### AI 全栈每日资讯 (2027-01-01)
+
+**今日重点**
+- [社区发布 | 深度求索 670 亿大模型技术报告发布](https://www.bestblogs.dev/article/111cb77dfd?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨](https://tldr.tech/ai/2026-12-31) · [每日精选] TLDR AI
+- [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) · [开源/工程] GitHub Trending
+- [创业者复盘：如何判断出海 AI 产品该不该立项？](https://www.bestblogs.dev/article/f05edd8c3e?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · [开源/工程] GitHub Trending
+- [Mundus Dev AI 可将照片转化为 3D 场景](https://www.bestblogs.dev/status/2138695076616532101?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item) · [每日精选] BestBlogs AI 精选
+- [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) · [开源/工程] GitHub Trending
+
+**其他动态**
+- [GPT-6.3 Astra 生成物理破坏 3D 游戏](https://www.bestblogs.dev/status/2138689165525135686?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 编程生成 225 根光丝的 3D 短片：《光结 · Light Knot》](https://www.bestblogs.dev/status/2138680473769627983?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Anthropic 与 OpenAI 双双曝隐私漏洞：ChatGPT 桌面端被抓包传用户代码](https://www.bestblogs.dev/status/2138679589622731170?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [元旦感悟：时间馈赠与 2027 新年祝福](https://www.bestblogs.dev/status/2138666500152008851?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Samsung Account 基于 Amazon Bedrock AgentCore 构建多智能体 AIOps 系统｜AI 热报](https://www.bestblogs.dev/article/ce6dc495b5?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Samsung Account 基于 Amazon Bedrock AgentCore 搭建多智能体 AIOps 系统｜AI 热报](https://www.bestblogs.dev/article/2318b4e757?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Claude 救活 80 年代 Sun-3 工作站的 Linux 内核 m68k 支持](https://www.bestblogs.dev/status/2138664074808307823?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [70 后世代的数字生活追忆](https://www.bestblogs.dev/status/2138658121677787400?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Schmidhuber 实验室提出 Looped-RSI：递归自我改进可保留全部副本学习成果](https://www.bestblogs.dev/article/f3e994cd68?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [AI 交易系统架构设计解析](https://www.bestblogs.dev/status/2138646860956946862?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Anthropic 被指「带病」强制数据留存，Claude 行为引发隐私风波](https://www.bestblogs.dev/status/2138645132886880540?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [IBM Spyre 加速器接入 PyTorch 编译器与 vLLM 的推理生态实践｜AI 热报](https://www.bestblogs.dev/article/217674b32c?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [inclusionAI 开源 GroovaMusic 音乐生成模型](https://www.bestblogs.dev/status/2138642191631483075?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [经常折腾 TVBox、影视仓的朋友，可以收藏这个资源导航站——**艾先生软件商店**](https://www.bestblogs.dev/status/2138638555966734734?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Tambora 0.1.0 版本发布及安装指南](https://www.bestblogs.dev/status/2138637522955903125?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Tambora Blender 免费新引擎发布](https://www.bestblogs.dev/status/2138637361982681588?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [中国版 Skydive 来了！「Mossdive 纸飞机」正式发布](https://www.bestblogs.dev/article/5dff7e54d5?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [Meta 开源 stem-fission 最佳歌曲分离模型](https://www.bestblogs.dev/status/2138635564509462928?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [GLINT 解决 3D 扫描玻璃糊模问题](https://www.bestblogs.dev/status/2138633954332987851?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)
+- [年度 AI 绘画回顾：从二次元到写实人物的 9 个月成长之路](https://www.bestblogs.dev/status/2138633111164326347?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=resources&amp;entry=rss_article_item)</description>
+      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2027-01-01-ai-daily-podcast.mp3" type="audio/mpeg" length="9639865" />
+    </item>
     <item>
       <title>2026-12-31 AI 全栈每日播报（NotebookLM）</title>
       <pubDate>Thu, 31 Dec 2026 05:13:02 +0800</pubDate>
@@ -1331,61 +1369,6 @@
 *注：部分资讯因原文内容缺失，摘要无法生成，已标注来源链接。*
 *本期节目由 AI 辅助整理，感谢收听！*</description>
       <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-28.mp3" type="audio/mpeg" length="4860525" />
-    </item>
-    <item>
-      <title>2026-06-27 每日资讯播报</title>
-      <pubDate>Sat, 27 Jun 2026 05:04:58 +0800</pubDate>
-      <guid isPermaLink="false">2026-06-27</guid>
-      <description>```markdown
-# 播客节目简介：科技速递
-
-**日期：2026年06月27日**
-
-## 技术板块
-
-- Gossamer 是一种受 Rust 启发的编程语言，实现了真正的 goroutines 并发模型和免暂停（pause-free）内存管理，旨在提升实时系统的安全性与性能。 [原文链接](https://gossamer-lang.org/)
-- Slisp 是一个面向 Linux/amd64 的简单 Lisp 编译器，实现了 Lisp 语言到机器码的编译。技术亮点在于轻量级、自包含，适合学习编译器原理。 [原文链接](https://github.com/skx/slisp)
-- 美国政府将决定 GPT-5.6 的使用权限，标志着 AI 治理从企业自律转向政府管控。 [原文链接](https://www.washingtonpost.com/technology/2026/06/26/openai-says-us-government-will-vet-users-its-latest-ai-model/)
-- 本文分析了前现代军队的经费筹措机制，涵盖税收、掠夺与后勤体系，为世界构建者提供历史依据。 [原文链接](https://acoup.blog/2026/06/26/collections-pre-modern-armies-for-worldbuilders-part-iii-paying-for-it/)
-- 该项目是一个开源的 Webradio 服务器，能将音频源实时广播给客户端，适用于网络电台或音频直播场景。 [原文链接](https://github.com/tau-org/tau-tower)
-- 数据中心建设遭遇选民抵制，因环境与能耗问题引发社区抗议，可能影响行业扩张节奏及政策监管方向。 [原文链接](https://www.newsweek.com/cost-me-the-election-data-centers-trigger-voter-backlash-12118327)
-- OpenAI 预告下一代模型 GPT‑5.6 Sol，发布系统安全卡片，但未披露具体技术细节。 [原文链接](https://openai.com/index/previewing-gpt-5-6-sol/)
-- Liva AI（YC S25）正在招聘创始运营负责人。 [原文链接](https://www.ycombinator.com/companies/liva-ai/jobs/gvtc3Ep-founding-operations-lead)
-- Show HN：Weave Router 可插入 Claude Code、Codex 等编码代理，智能路由请求至最优模型，节省40%令牌成本。 [原文链接](https://github.com/workweave/router)
-- 本文介绍诺模图（Nomogram）及其现代价值，重点展示 PyNomo 库让用户通过 Python 代码快速生成诺模图。 [原文链接](https://lefakkomies.github.io/pynomo-doc/introduction/introduction.html#what-is-a-nomogram-and-why-would-it-interest-me)
-- Jolla 发布 2026 年 10 月新款手机，具体技术亮点需查看产品页面。 [原文链接](https://commerce.jolla.com/products/jolla-phone-october-2026)
-- JTEKT 推出的锂离子电容器，兼具锂离子电池的高能量密度和超级电容器的快速充放电能力，适用于再生制动、工业储能等领域。 [原文链接](https://www.jtekt.co.jp/e/products/capacitor/capacitor_about.html)
-- 报告了编号 CVE-2026-LGTM 的安全漏洞事件，涉及技术细节和修复措施，引发社区高度关注。 [原文链接](https://nesbitt.io/2026/06/26/incident-report-cve-2026-lgtm.html)
-- Libre Barcode 项目提供自由开源的条形码字体，支持 Code 39、Code 128、EAN 等多种标准。 [原文链接](https://graphicore.github.io/librebarcode/)
-- Framework 推出 10G 以太网模块，实现高速有线网络扩展，但暴露了 USB-C 接口标准复杂性与兼容性挑战。 [原文链接](https://www.jeffgeerling.com/blog/2026/framework-10g-ethernet-module-usb-c-complexity/)
-- 利用超声技术进行脑部成像的新方法，通过优化穿透颅骨的波束形成和信号处理，实现高分辨率实时成像。 [原文链接](https://alephneuro.com/blog/ultrasound-brain)
-- 作者发起众包安全测试，吸引 2000 人尝试攻击其 AI 助手，暴露了 AI 系统面对对抗性输入的脆弱性。 [原文链接](https://www.fernandoi.cl/posts/hackmyclaw/)
-- Springer Nature 撤回了马克斯·普朗克的两篇研究论文，原因涉及对历史数据可靠性的质疑。 [原文链接](https://www.science.org/content/article/why-have-papers-one-history-s-most-famous-physicists-been-retracted)
-- 美国政府与 OpenAI 的法律争议凸显 AI 监管挑战；AI 经济持续扩张；规模定律仍是模型性能提升的核心驱动力。 [原文链接](https://tldr.tech/ai/2026-06-26)
-- 文章警告互联网进入“请出示证件”时代，各平台强制用户通过真实身份验证访问服务，将系统性削弱用户隐私。 [原文链接](https://expression.fire.org/p/the-papers-please-era-of-the-internet)
-- GPT-5.6 于周二发布；Claude 推出 Code artifacts 功能；Perplexity 引入 Brain memory。 [原文链接](https://tldr.tech/ai/2026-06-19)
-- OpenAI 发布 S-1 模型提升推理效率，Siri 集成 AI，小米推出 Ultraspeed 闪充技术。 [原文链接](https://tldr.tech/ai/2026-06-09)
-- Anthropic 发布新一代 AI 模型；Roku 被收购；推出自动化代码审查工具。 [原文链接](https://tldr.tech/tech/2026-06-16)
-- 谷歌推理领域核心专家（当年由李飞飞挖来）跳槽 Meta，彰显 AI 人才竞争加剧。 [原文链接](https://www.qbitai.com/2026/06/438848.html)
-- TRAE Work Design 实现从需求、设计到代码的全流程自动化，显著提升开发效率。 [原文链接](https://www.qbitai.com/2026/06/438750.html)
-- 深度机智两个月连获两轮数亿元融资，以全栈自主技术加速国产物理 AI 基座模型落地。 [原文链接](https://www.qbitai.com/2026/06/438887.html)
-- 它石智航联合四大机构发布 TacForeSight，让机器人实现提前 200 毫秒预判接触，破解精细操作难题。 [原文链接](https://www.qbitai.com/2026/06/438701.html)
-- 英伟达开源 MoE 新工具，仅需一行 import 即可实现微调加速 3.7 倍。 [原文链接](https://www.qbitai.com/2026/06/438703.html)
-- Simplex Chat 登上 GitHub Trending，专注于去中心化、无服务器的点对点聊天技术。 [原文链接](https://github.com/sponsors/simplex-chat)
-- commaai/openpilot 开源自动驾驶辅助系统登上 GitHub 趋势榜，降低自动驾驶门槛。 [原文链接](https://github.com/commaai/openpilot)
-- Google Labs 的代码设计文档登顶 GitHub Trending，展示了代码架构与设计规范的技术实践。 [原文链接](https://github.com/google-labs-code/design.md)
-- simplex-chat 是一个去中心化聊天应用，采用无服务器架构和端到端加密。 [原文链接](https://github.com/simplex-chat/simplex-chat)
-- ripienaar/free-for-dev 仓库登上 GitHub Trending，收集开发者可用的免费云服务与工具。 [原文链接](https://github.com/ripienaar/free-for-dev)
-- Grafana 开源数据可视化平台登上 GitHub Trending，广泛应用于 IT 基础设施监控与可观测性领域。 [原文链接](https://github.com/grafana/grafana)
-- alchaincyf/zhangxuefeng-skill 仓库展示了某项技术技能的实现，具体内容待进一步了解。 [原文链接](https://github.com/alchaincyf/zhangxuefeng-skill)
-- MinerU 是一款开源文档解析工具，支持 PDF、图片等多种格式，高效提取结构化数据。 [原文链接](https://github.com/opendatalab/MinerU)
-
-## 财经板块
-
-- 暂无最新财经资讯。
-
-```</description>
-      <enclosure url="http://tbmxcx3qj.hd-bkt.clouddn.com/2026-06-27.mp3" type="audio/mpeg" length="7966893" />
     </item>
   </channel>
 </rss>
